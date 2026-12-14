@@ -1,0 +1,147 @@
+"""
+Training neural networks by enforcing discrete Ricci flow on their feature geometry.
+
+For consecutive layers l -> l+1 we build the k-nearest-neighbour graph G_l on the
+(detached) layer-l features, compute an edge curvature kappa_l on G_l, and penalise the
+mismatch between the change of Euclidean edge lengths and the discrete Ricci flow
+
+    log d_{l+1}(e) - log d_l(e)  ~  -eta * kappa_l(e)       for every edge e of G_l,
+
+with distances normalised by their mean over the edges of G_l (so a global rescaling
+of the features is not rewarded or punished). Curvature is evaluated, not optimised: it
+is the "driver" of the flow, exactly as Ric is in dg/dt = -2 Ric. Gradients only flow
+through the edge lengths.
+"""
+import numpy as np
+import torch
+import torch.nn as nn
+import torch.nn.functional as F
+
+
+# ----------------------------------------------------------------------------- graphs
+@torch.no_grad()
+def knn_adjacency(h, k):
+    """Symmetric (undirected) kNN adjacency as a dense float matrix, built like the repo
+    (sklearn kneighbors_graph followed by A = max(A, A^T))."""
+    n = h.shape[0]
+    D = torch.cdist(h, h)
+    D.fill_diagonal_(float("inf"))
+    idx = D.topk(k, dim=1, largest=False).indices
+    A = torch.zeros(n, n, device=h.device)
+    A.scatter_(1, idx, 1.0)
+    return torch.maximum(A, A.T)
+
+
+@torch.no_grad()
+def edge_curvature(A, kind):
+    """Dense edge-curvature matrix (zero off the edges), vectorised versions of
+    Ricci_Curvature_Calculator.augmented_forman_ricci / approx_ollivier_ricci / forman_ricci."""
+    deg = A.sum(1)
+    di, dj = deg[:, None], deg[None, :]
+    if kind == "forman":
+        K = 4 - di - dj
+    elif kind == "aug_forman":
+        T = A @ A
+        K = 4 - di - dj + 3 * T
+    elif kind == "approx_orc":
+        T = A @ A
+        mx = torch.maximum(di, dj).clamp(min=1)
+        mn = torch.minimum(di, dj).clamp(min=1)
+        base = 1 - 1 / di.clamp(min=1) - 1 / dj.clamp(min=1)
+        K = 0.5 * T / mx - 0.5 * (F.relu(base - T / mn) + F.relu(base - T / mx) - T / mx)
+    else:
+        raise ValueError(kind)
+    return K * A
+
+
+# ----------------------------------------------------------------------------- loss
+def flow_loss(h_l, h_next, k, curv="approx_orc", eta=0.5, mode="flow", y=None,
+              eps=1e-3, return_stats=False):
+    """Discrete Ricci-flow loss for one layer transition.
+
+    Args:
+        h_l, h_next: features (n, d_l), (n, d_{l+1}); gradients flow through both.
+        k: neighbours for the kNN graph on h_l.
+        curv: 'approx_orc', 'aug_forman' or 'forman'.
+        eta: flow step (in units of curvature standard deviations) for mode='flow'.
+        mode: 'flow' -> MSE to the flow step; 'corr' -> Pearson(kappa, Delta) (minimised to -1).
+        y: optional labels; if given, between-class edges get the minimum curvature of the
+           graph (label-informed curvature target).
+    """
+    A = knn_adjacency(h_l.detach(), k)
+    K = edge_curvature(A, curv)
+    node_level = mode.startswith("node_")
+    if node_level:
+        mode = mode[5:]
+        i, j = A.nonzero(as_tuple=True)  # both directions
+    else:
+        i, j = torch.triu(A, diagonal=1).nonzero(as_tuple=True)
+    kappa = K[i, j]
+    if y is not None:
+        between = y[i] != y[j]
+        kappa = torch.where(between, kappa.min(), kappa)
+
+    d0 = (h_l[i] - h_l[j]).norm(dim=1)
+    d1 = (h_next[i] - h_next[j]).norm(dim=1)
+    d0 = d0 / (d0.mean().detach() + 1e-12)
+    d1 = d1 / (d1.mean() + 1e-12)
+    if node_level:
+        # paper's local quantities: scalar curvature of x = mean curvature of its edges,
+        # expansion of x = mean change of (normalised) distance to its graph neighbours
+        n = h_l.shape[0]
+        deg = A.sum(1)
+        kappa = torch.zeros(n, device=h_l.device).index_add_(0, i, kappa) / deg
+        delta = torch.zeros(n, device=h_l.device).index_add_(0, i, d1 - d0) / deg
+    else:
+        delta = torch.log(d1 + eps) - torch.log(d0 + eps)
+    kappa = (kappa - kappa.mean()) / (kappa.std() + 1e-8)
+
+    if mode == "flow":
+        loss = ((delta + eta * kappa) ** 2).mean()
+    elif mode == "corr":
+        dc = delta - delta.mean()
+        loss = (dc * kappa).mean() / (dc.std() + 1e-8)
+    else:
+        raise ValueError(mode)
+    if return_stats:
+        with torch.no_grad():
+            dc = delta - delta.mean()
+            corr = ((dc * kappa).mean() / (dc.std() + 1e-8)).item()
+        return loss, corr
+    return loss
+
+
+def ricci_loss(feats, k, curv="approx_orc", eta=0.5, mode="flow", y=None):
+    """Average flow loss over all consecutive pairs of a list [x, h_1, ..., h_L]."""
+    losses = [flow_loss(feats[l], feats[l + 1], k, curv, eta, mode, y)
+              for l in range(len(feats) - 1)]
+    return torch.stack(losses).mean()
+
+
+# ----------------------------------------------------------------------------- model
+class FlowMLP(nn.Module):
+    """Same architecture as neural_networks.DNN (width x depth ReLU MLP + 1 logit), but
+    exposes the hidden features as torch tensors for the flow loss."""
+
+    def __init__(self, input_dimension=2, hidden_units=25, depth=8):
+        super().__init__()
+        dims = [input_dimension] + [hidden_units] * depth
+        self.hidden = nn.ModuleList(nn.Linear(a, b) for a, b in zip(dims[:-1], dims[1:]))
+        self.head = nn.Linear(hidden_units, 1)
+
+    def hidden_features(self, x):
+        x = x.flatten(1)
+        feats = [x]
+        for layer in self.hidden:
+            x = F.relu(layer(x))
+            feats.append(x)
+        return feats
+
+    def forward(self, x):
+        return self.head(self.hidden_features(x)[-1]).squeeze(-1)
+
+    # interface used by ricci_coefficients.Ricci_Coefficients / community_structure:
+    # input + hidden layers only (the 1-d output is untrained in the Ricci-only arms)
+    @torch.no_grad()
+    def features(self, x):
+        return [f.detach().cpu().numpy() for f in self.hidden_features(x)]

@@ -1,0 +1,193 @@
+"""
+One run of the "train by Ricci flow" experiment (binary classification).
+
+Arms
+  ce           standard supervised training (paper setup: BCE, Adam 1e-3, until 99% train acc)
+  ricci        Ricci-flow loss only, no labels; evaluated by frozen linear probes
+  ricci_label  Ricci-flow loss only, between-class edges get minimal curvature (labels enter
+               only through the curvature target); no cross-entropy
+  ce_ricci     BCE + lam * Ricci-flow loss
+  random       untrained network (probe baseline)
+
+Writes results/ricci_training/<dataset>/<tag>/seed<seed>.json
+"""
+import argparse, json, os, sys, time, warnings
+
+import numpy as np
+import torch
+import torch.nn as nn
+from sklearn.linear_model import LogisticRegression
+from sklearn.neighbors import KNeighborsClassifier
+from sklearn.preprocessing import StandardScaler
+
+ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), "..", ".."))
+sys.path.insert(0, ROOT)
+from datasets import DatasetFactory
+from ricci_training import FlowMLP, ricci_loss, flow_loss
+from ricci_coefficients import Ricci_Coefficients
+from community_structure import CommunityStructure
+
+warnings.filterwarnings("ignore")
+
+
+def load(name, seed):
+    np.random.seed(seed)
+    torch.manual_seed(seed)
+    if name in ("circles", "4circles", "cylinders", "tori"):
+        fn = {"circles": lambda: DatasetFactory.make_circles(noise=0.03),
+              "4circles": DatasetFactory.make_4circles,
+              "cylinders": DatasetFactory.make_cylinders,
+              "tori": DatasetFactory.make_tori}[name]
+        Xtr, ytr = fn()
+        Xte, yte = fn()
+    elif name.startswith("mnist"):  # e.g. mnist17
+        cwd = os.getcwd(); os.chdir(ROOT)
+        Xtr, ytr, Xte, yte = DatasetFactory.load_MNIST(digits=(int(name[5]), int(name[6])))
+        os.chdir(cwd)
+    elif name.startswith("fmnist"):  # e.g. fmnist57
+        cwd = os.getcwd(); os.chdir(ROOT)
+        Xtr, ytr, Xte, yte = DatasetFactory.load_fMNIST((int(name[6]), int(name[7])))
+        os.chdir(cwd)
+    else:
+        raise ValueError(name)
+    return Xtr.flatten(1).float(), ytr.float(), Xte.flatten(1).float(), yte.float()
+
+
+def train(model, arm, Xtr, ytr, a, log):
+    opt = torch.optim.Adam(model.parameters(), lr=a.lr)
+    bce = nn.BCEWithLogitsLoss()
+    n = len(Xtr)
+    hist, reached = [], None
+    for step in range(a.steps):
+        if n > a.batch:
+            idx = torch.randperm(n)[: a.batch]
+            xb, yb = Xtr[idx], ytr[idx]
+        else:
+            xb, yb = Xtr, ytr
+        feats = model.hidden_features(xb)
+        loss = 0.0
+        if arm in ("ce", "ce_ricci"):
+            loss = loss + bce(model.head(feats[-1]).squeeze(-1), yb)
+        if arm in ("ricci", "ricci_label", "ce_ricci"):
+            r = ricci_loss(feats, a.k_train, a.curv, a.eta, a.mode,
+                           y=yb if arm == "ricci_label" else None)
+            loss = loss + (a.lam if arm == "ce_ricci" else 1.0) * r
+        opt.zero_grad(); loss.backward(); opt.step()
+
+        if step % a.eval_every == 0 or step == a.steps - 1:
+            rec = {"step": step, "loss": float(loss)}
+            if arm in ("ce", "ce_ricci"):
+                with torch.no_grad():
+                    acc = ((model(Xtr) > 0).float() == ytr).float().mean().item() * 100
+                rec["train_acc"] = acc
+                if acc >= a.stop_acc and reached is None:
+                    reached = step
+            hist.append(rec)
+            log(rec)
+            if reached is not None:
+                break
+    return hist, reached
+
+
+@torch.no_grad()
+def evaluate(model, arm, Xtr, ytr, Xte, yte, a):
+    out = {}
+    ftr = model.hidden_features(Xtr[: a.probe_n])
+    fte = model.hidden_features(Xte)
+    ytr_np, yte_np = ytr[: a.probe_n].numpy(), yte.numpy()
+    probe = []
+    for l, (A, B) in enumerate(zip(ftr, fte)):
+        sc = StandardScaler().fit(A.numpy())
+        clf = LogisticRegression(max_iter=3000).fit(sc.transform(A.numpy()), ytr_np)
+        probe.append(clf.score(sc.transform(B.numpy()), yte_np) * 100)
+    out["probe_acc_per_layer"] = probe
+    out["probe_acc_last"] = probe[-1]
+    out["knn_acc_last"] = KNeighborsClassifier(10).fit(ftr[-1].numpy(), ytr_np).score(fte[-1].numpy(), yte_np) * 100
+    out["head_acc"] = ((model(Xte) > 0).float() == yte).float().mean().item() * 100 if arm in ("ce", "ce_ricci") else None
+    last = fte[-1]
+    out["dead_frac_last"] = float((last.abs().sum(0) == 0).float().mean())
+    s = torch.linalg.svdvals(last - last.mean(0))
+    p = s / (s.sum() + 1e-12)
+    out["eff_rank_last"] = float(torch.exp(-(p * torch.log(p + 1e-12)).sum()))
+    # Euclidean flow correlation (the quantity the loss acts on), per transition
+    out["flow_corr_per_layer"] = [flow_loss(fte[l], fte[l + 1], a.k_eval, a.curv, return_stats=True)[1]
+                                  for l in range(len(fte) - 1)]
+    out["node_flow_corr_per_layer"] = [flow_loss(fte[l], fte[l + 1], a.k_eval, a.curv, mode="node_corr",
+                                                 return_stats=True)[1] for l in range(len(fte) - 1)]
+    # Paper's metrics (hop distances, k=k_eval) on the test set; may fail on collapsed features
+    try:
+        out["layer_ricci_coef"] = Ricci_Coefficients(model, Xte, a.k_eval).layer_ricci_coefficient(
+            curv="Approx-Ollivier-Ricci").tolist()
+    except Exception as e:
+        out["layer_ricci_coef"] = None; out["layer_ricci_coef_error"] = repr(e)[:200]
+    cs = CommunityStructure(model)
+    try:
+        out["curvature_gap"] = [float(v) for v in cs.curvature_gap(Xte, yte.numpy(), "Approx-Ollivier-Ricci", a.k_eval)]
+    except Exception as e:
+        out["curvature_gap"] = None; out["curvature_gap_error"] = repr(e)[:200]
+    try:
+        out["modularity"] = [float(v) for v in cs.modularity(Xte, yte.numpy(), a.k_eval)]
+    except Exception as e:
+        out["modularity"] = None
+    return out
+
+
+def main():
+    p = argparse.ArgumentParser()
+    p.add_argument("--dataset", default="circles")
+    p.add_argument("--arm", default="ricci", choices=["ce", "ricci", "ricci_label", "ce_ricci", "random"])
+    p.add_argument("--seed", type=int, default=0)
+    p.add_argument("--depth", type=int, default=8)
+    p.add_argument("--width", type=int, default=25)
+    p.add_argument("--k_train", type=int, default=20)
+    p.add_argument("--k_eval", type=int, default=50)
+    p.add_argument("--curv", default="approx_orc", choices=["approx_orc", "aug_forman", "forman"])
+    p.add_argument("--eta", type=float, default=0.5)
+    p.add_argument("--mode", default="flow", choices=["flow", "corr", "node_flow", "node_corr"])
+    p.add_argument("--lam", type=float, default=0.1)
+    p.add_argument("--lr", type=float, default=1e-3)
+    p.add_argument("--steps", type=int, default=3000)
+    p.add_argument("--batch", type=int, default=1024)
+    p.add_argument("--stop_acc", type=float, default=99.0)
+    p.add_argument("--eval_every", type=int, default=100)
+    p.add_argument("--probe_n", type=int, default=5000)
+    p.add_argument("--threads", type=int, default=4)
+    p.add_argument("--tag", default=None)
+    p.add_argument("--out", default=os.path.join(ROOT, "results", "ricci_training"))
+    p.add_argument("--quiet", action="store_true")
+    a = p.parse_args()
+    torch.set_num_threads(a.threads)
+
+    tag = a.tag or {
+        "ce": f"ce_d{a.depth}",
+        "random": f"random_d{a.depth}",
+        "ricci": f"ricci_{a.curv}_{a.mode}_eta{a.eta}_k{a.k_train}_d{a.depth}",
+        "ricci_label": f"ricciL_{a.curv}_{a.mode}_eta{a.eta}_k{a.k_train}_d{a.depth}",
+        "ce_ricci": f"ceR_lam{a.lam}_{a.curv}_{a.mode}_eta{a.eta}_k{a.k_train}_d{a.depth}",
+    }[a.arm]
+    path = os.path.join(a.out, a.dataset, tag, f"seed{a.seed}.json")
+    if os.path.exists(path):
+        print("exists", path); return
+    os.makedirs(os.path.dirname(path), exist_ok=True)
+
+    Xtr, ytr, Xte, yte = load(a.dataset, a.seed)
+    torch.manual_seed(a.seed)
+    model = FlowMLP(Xtr.shape[1], a.width, a.depth)
+    log = (lambda r: None) if a.quiet else (lambda r: print(r, flush=True))
+    t0 = time.time()
+    hist, reached = train(model, a.arm, Xtr, ytr, a, log) if a.arm != "random" else ([], None)
+    t_train = time.time() - t0
+    model.eval()
+    res = evaluate(model, a.arm, Xtr, ytr, Xte, yte, a)
+    res.update({"args": vars(a), "history": hist, "steps_to_stop": reached,
+                "train_seconds": t_train, "eval_seconds": time.time() - t0 - t_train})
+    with open(path, "w") as f:
+        json.dump(res, f)
+    print(f"{a.dataset} {tag} seed{a.seed}: probe_last={res['probe_acc_last']:.1f} "
+          f"knn={res['knn_acc_last']:.1f} head={res['head_acc']} "
+          f"ricci_coef={None if res['layer_ricci_coef'] is None else np.round(res['layer_ricci_coef'], 2).tolist()} "
+          f"train {t_train:.0f}s", flush=True)
+
+
+if __name__ == "__main__":
+    main()
