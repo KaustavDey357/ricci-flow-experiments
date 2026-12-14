@@ -59,8 +59,9 @@ def train(model, arm, Xtr, ytr, a, log):
     n = len(Xtr)
     hist, reached = [], None
     for step in range(a.steps):
-        if n > a.batch:
-            idx = torch.randperm(n)[: a.batch]
+        bs = a.batch if arm in ("ce", "random") else min(a.batch, a.ricci_batch)
+        if n > bs:
+            idx = torch.randperm(n)[:bs]
             xb, yb = Xtr[idx], ytr[idx]
         else:
             xb, yb = Xtr, ytr
@@ -68,7 +69,7 @@ def train(model, arm, Xtr, ytr, a, log):
         loss = 0.0
         if arm in ("ce", "ce_ricci"):
             loss = loss + bce(model.head(feats[-1]).squeeze(-1), yb)
-        if arm in ("ricci", "ricci_label", "ce_ricci"):
+        if arm in ("ricci", "ricci_label") or (arm == "ce_ricci" and a.lam > 0):
             r = ricci_loss(feats, a.k_train, a.curv, a.eta, a.mode,
                            y=yb if arm == "ricci_label" else None)
             loss = loss + (a.lam if arm == "ce_ricci" else 1.0) * r
@@ -148,6 +149,7 @@ def main():
     p.add_argument("--lr", type=float, default=1e-3)
     p.add_argument("--steps", type=int, default=3000)
     p.add_argument("--batch", type=int, default=1024)
+    p.add_argument("--ricci_batch", type=int, default=1024, help="batch size whenever the Ricci loss is used")
     p.add_argument("--stop_acc", type=float, default=99.0)
     p.add_argument("--eval_every", type=int, default=100)
     p.add_argument("--probe_n", type=int, default=5000)
@@ -163,7 +165,7 @@ def main():
         "random": f"random_d{a.depth}",
         "ricci": f"ricci_{a.curv}_{a.mode}_eta{a.eta}_k{a.k_train}_d{a.depth}",
         "ricci_label": f"ricciL_{a.curv}_{a.mode}_eta{a.eta}_k{a.k_train}_d{a.depth}",
-        "ce_ricci": f"ceR_lam{a.lam}_{a.curv}_{a.mode}_eta{a.eta}_k{a.k_train}_d{a.depth}",
+        "ce_ricci": f"ceR_lam{a.lam}_s{a.steps}_{a.curv}_{a.mode}_eta{a.eta}_k{a.k_train}_d{a.depth}",
     }[a.arm]
     path = os.path.join(a.out, a.dataset, tag, f"seed{a.seed}.json")
     if os.path.exists(path):
