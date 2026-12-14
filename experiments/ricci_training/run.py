@@ -67,17 +67,18 @@ def train(model, arm, Xtr, ytr, a, log):
             xb, yb = Xtr, ytr
         feats = model.hidden_features(xb)
         loss = 0.0
-        if arm in ("ce", "ce_ricci"):
+        if arm in ("ce", "ce_ricci", "ce_ricci_label"):
             loss = loss + bce(model.head(feats[-1]).squeeze(-1), yb)
-        if arm in ("ricci", "ricci_label") or (arm == "ce_ricci" and a.lam > 0):
-            r = ricci_loss(feats, a.k_train, a.curv, a.eta, a.mode,
-                           y=yb if arm == "ricci_label" else None)
-            loss = loss + (a.lam if arm == "ce_ricci" else 1.0) * r
+        if arm in ("ricci", "ricci_label") or (arm in ("ce_ricci", "ce_ricci_label") and a.lam > 0):
+            k = min(a.k_train, max(3, len(xb) // 4))  # small training sets: keep the graph sparse
+            r = ricci_loss(feats, k, a.curv, a.eta, a.mode,
+                           y=yb if arm in ("ricci_label", "ce_ricci_label") else None)
+            loss = loss + (a.lam if arm.startswith("ce_") else 1.0) * r
         opt.zero_grad(); loss.backward(); opt.step()
 
         if step % a.eval_every == 0 or step == a.steps - 1:
             rec = {"step": step, "loss": float(loss)}
-            if arm in ("ce", "ce_ricci"):
+            if arm in ("ce", "ce_ricci", "ce_ricci_label"):
                 with torch.no_grad():
                     acc = ((model(Xtr) > 0).float() == ytr).float().mean().item() * 100
                 rec["train_acc"] = acc
@@ -103,8 +104,10 @@ def evaluate(model, arm, Xtr, ytr, Xte, yte, a):
         probe.append(clf.score(sc.transform(B.numpy()), yte_np) * 100)
     out["probe_acc_per_layer"] = probe
     out["probe_acc_last"] = probe[-1]
-    out["knn_acc_last"] = KNeighborsClassifier(10).fit(ftr[-1].numpy(), ytr_np).score(fte[-1].numpy(), yte_np) * 100
-    out["head_acc"] = ((model(Xte) > 0).float() == yte).float().mean().item() * 100 if arm in ("ce", "ce_ricci") else None
+    out["knn_acc_last"] = KNeighborsClassifier(min(10, len(ytr_np))).fit(ftr[-1].numpy(), ytr_np).score(fte[-1].numpy(), yte_np) * 100
+    out["head_acc"] = ((model(Xte) > 0).float() == yte).float().mean().item() * 100 if arm in ("ce", "ce_ricci", "ce_ricci_label") else None
+    if a.light:
+        return out
     last = fte[-1]
     out["dead_frac_last"] = float((last.abs().sum(0) == 0).float().mean())
     s = torch.linalg.svdvals(last - last.mean(0))
@@ -136,7 +139,7 @@ def evaluate(model, arm, Xtr, ytr, Xte, yte, a):
 def main():
     p = argparse.ArgumentParser()
     p.add_argument("--dataset", default="circles")
-    p.add_argument("--arm", default="ricci", choices=["ce", "ricci", "ricci_label", "ce_ricci", "random"])
+    p.add_argument("--arm", default="ricci", choices=["ce", "ricci", "ricci_label", "ce_ricci", "ce_ricci_label", "random"])
     p.add_argument("--seed", type=int, default=0)
     p.add_argument("--depth", type=int, default=8)
     p.add_argument("--width", type=int, default=25)
@@ -154,6 +157,8 @@ def main():
     p.add_argument("--eval_every", type=int, default=100)
     p.add_argument("--probe_n", type=int, default=5000)
     p.add_argument("--threads", type=int, default=4)
+    p.add_argument("--n_train", type=int, default=0, help="stratified training subset size (0 = all)")
+    p.add_argument("--light", action="store_true", help="accuracies only, skip geometry metrics")
     p.add_argument("--tag", default=None)
     p.add_argument("--out", default=os.path.join(ROOT, "results", "ricci_training"))
     p.add_argument("--quiet", action="store_true")
@@ -166,13 +171,25 @@ def main():
         "ricci": f"ricci_{a.curv}_{a.mode}_eta{a.eta}_k{a.k_train}_d{a.depth}",
         "ricci_label": f"ricciL_{a.curv}_{a.mode}_eta{a.eta}_k{a.k_train}_d{a.depth}",
         "ce_ricci": f"ceR_lam{a.lam}_s{a.steps}_{a.curv}_{a.mode}_eta{a.eta}_k{a.k_train}_d{a.depth}",
+        "ce_ricci_label": f"ceRL_lam{a.lam}_s{a.steps}_{a.curv}_{a.mode}_eta{a.eta}_k{a.k_train}_d{a.depth}",
     }[a.arm]
+    if a.n_train:
+        tag = f"n{a.n_train}/" + tag
     path = os.path.join(a.out, a.dataset, tag, f"seed{a.seed}.json")
     if os.path.exists(path):
         print("exists", path); return
     os.makedirs(os.path.dirname(path), exist_ok=True)
 
     Xtr, ytr, Xte, yte = load(a.dataset, a.seed)
+    if a.n_train:
+        g = torch.Generator().manual_seed(10_000 + a.seed)  # same subset for every arm of a seed
+        half = a.n_train // 2
+        sel = []
+        for c in (0, 1):
+            idx = (ytr == c).nonzero(as_tuple=True)[0]
+            sel.append(idx[torch.randperm(len(idx), generator=g)[:half]])
+        sel = torch.cat(sel)
+        Xtr, ytr = Xtr[sel], ytr[sel]
     torch.manual_seed(a.seed)
     model = FlowMLP(Xtr.shape[1], a.width, a.depth)
     log = (lambda r: None) if a.quiet else (lambda r: print(r, flush=True))
@@ -187,7 +204,7 @@ def main():
         json.dump(res, f)
     print(f"{a.dataset} {tag} seed{a.seed}: probe_last={res['probe_acc_last']:.1f} "
           f"knn={res['knn_acc_last']:.1f} head={res['head_acc']} "
-          f"ricci_coef={None if res['layer_ricci_coef'] is None else np.round(res['layer_ricci_coef'], 2).tolist()} "
+          f"ricci_coef={None if res.get("layer_ricci_coef") is None else np.round(res['layer_ricci_coef'], 2).tolist()} "
           f"train {t_train:.0f}s", flush=True)
 
 
