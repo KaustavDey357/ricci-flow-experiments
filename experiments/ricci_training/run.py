@@ -23,7 +23,7 @@ from sklearn.preprocessing import StandardScaler
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), "..", ".."))
 sys.path.insert(0, ROOT)
 from datasets import DatasetFactory
-from ricci_training import FlowMLP, ricci_loss, flow_loss
+from ricci_training import FlowMLP, ricci_loss, flow_loss, bridge_loss
 from ricci_coefficients import Ricci_Coefficients
 from community_structure import CommunityStructure
 
@@ -53,6 +53,21 @@ def load(name, seed):
     return Xtr.flatten(1).float(), ytr.float(), Xte.flatten(1).float(), yte.float()
 
 
+CE_ARMS = ("ce", "ce_ricci", "ce_ricci_label", "ce_ricci_sched", "ce_bridge")
+
+
+def schedule(step, a):
+    """Weight multiplier in [0, 1]: linear warm-up, plateau, cosine anneal to 0, then CE only."""
+    t = step / max(1, a.steps)
+    if t < a.warmup:
+        return t / a.warmup
+    if t < a.hold:
+        return 1.0
+    if t < a.anneal_end:
+        return 0.5 * (1 + np.cos(np.pi * (t - a.hold) / (a.anneal_end - a.hold)))
+    return 0.0
+
+
 def train(model, arm, Xtr, ytr, a, log):
     opt = torch.optim.Adam(model.parameters(), lr=a.lr)
     bce = nn.BCEWithLogitsLoss()
@@ -67,18 +82,27 @@ def train(model, arm, Xtr, ytr, a, log):
             xb, yb = Xtr, ytr
         feats = model.hidden_features(xb)
         loss = 0.0
-        if arm in ("ce", "ce_ricci", "ce_ricci_label"):
+        first = a.depth // 2 if a.first_layer < 0 else a.first_layer
+        if arm in CE_ARMS:
             loss = loss + bce(model.head(feats[-1]).squeeze(-1), yb)
         if arm in ("ricci", "ricci_label") or (arm in ("ce_ricci", "ce_ricci_label") and a.lam > 0):
             k = min(a.k_train, max(3, len(xb) // 4))  # small training sets: keep the graph sparse
             r = ricci_loss(feats, k, a.curv, a.eta, a.mode,
                            y=yb if arm in ("ricci_label", "ce_ricci_label") else None)
             loss = loss + (a.lam if arm.startswith("ce_") else 1.0) * r
+        if arm == "ce_ricci_sched" and a.lam > 0 and schedule(step, a) > 0:
+            k = min(a.k_train, max(3, len(xb) // 4))
+            r = ricci_loss(feats, k, a.curv, a.eta, "corr", y=yb, first=first)
+            loss = loss + a.lam * schedule(step, a) * r
+        if arm == "ce_bridge" and a.lam > 0:
+            k = min(a.k_train, max(3, len(xb) // 4))
+            b = torch.stack([bridge_loss(feats[l], yb, k, a.curv, a.margin) for l in range(max(first, 1), len(feats))])
+            loss = loss + a.lam * b.mean()
         opt.zero_grad(); loss.backward(); opt.step()
 
         if step % a.eval_every == 0 or step == a.steps - 1:
             rec = {"step": step, "loss": float(loss)}
-            if arm in ("ce", "ce_ricci", "ce_ricci_label"):
+            if arm in CE_ARMS:
                 with torch.no_grad():
                     acc = ((model(Xtr) > 0).float() == ytr).float().mean().item() * 100
                 rec["train_acc"] = acc
@@ -105,7 +129,7 @@ def evaluate(model, arm, Xtr, ytr, Xte, yte, a):
     out["probe_acc_per_layer"] = probe
     out["probe_acc_last"] = probe[-1]
     out["knn_acc_last"] = KNeighborsClassifier(min(10, len(ytr_np))).fit(ftr[-1].numpy(), ytr_np).score(fte[-1].numpy(), yte_np) * 100
-    out["head_acc"] = ((model(Xte) > 0).float() == yte).float().mean().item() * 100 if arm in ("ce", "ce_ricci", "ce_ricci_label") else None
+    out["head_acc"] = ((model(Xte) > 0).float() == yte).float().mean().item() * 100 if arm in CE_ARMS else None
     if a.light:
         return out
     last = fte[-1]
@@ -139,7 +163,7 @@ def evaluate(model, arm, Xtr, ytr, Xte, yte, a):
 def main():
     p = argparse.ArgumentParser()
     p.add_argument("--dataset", default="circles")
-    p.add_argument("--arm", default="ricci", choices=["ce", "ricci", "ricci_label", "ce_ricci", "ce_ricci_label", "random"])
+    p.add_argument("--arm", default="ricci", choices=["ce", "ricci", "ricci_label", "ce_ricci", "ce_ricci_label", "ce_ricci_sched", "ce_bridge", "random"])
     p.add_argument("--seed", type=int, default=0)
     p.add_argument("--depth", type=int, default=8)
     p.add_argument("--width", type=int, default=25)
@@ -157,6 +181,11 @@ def main():
     p.add_argument("--eval_every", type=int, default=100)
     p.add_argument("--probe_n", type=int, default=5000)
     p.add_argument("--threads", type=int, default=4)
+    p.add_argument("--first_layer", type=int, default=-1, help="first feature layer for sched/bridge terms (-1 = depth//2)")
+    p.add_argument("--warmup", type=float, default=0.1, help="sched: end of linear warm-up (fraction of steps)")
+    p.add_argument("--hold", type=float, default=0.5, help="sched: end of full-weight plateau")
+    p.add_argument("--anneal_end", type=float, default=0.8, help="sched: weight reaches 0 here; CE only afterwards")
+    p.add_argument("--margin", type=float, default=2.0, help="bridge: push between-class edges beyond margin x mean edge length")
     p.add_argument("--n_train", type=int, default=0, help="stratified training subset size (0 = all)")
     p.add_argument("--light", action="store_true", help="accuracies only, skip geometry metrics")
     p.add_argument("--tag", default=None)
@@ -171,6 +200,8 @@ def main():
         "ricci": f"ricci_{a.curv}_{a.mode}_eta{a.eta}_k{a.k_train}_d{a.depth}",
         "ricci_label": f"ricciL_{a.curv}_{a.mode}_eta{a.eta}_k{a.k_train}_d{a.depth}",
         "ce_ricci": f"ceR_lam{a.lam}_s{a.steps}_{a.curv}_{a.mode}_eta{a.eta}_k{a.k_train}_d{a.depth}",
+        "ce_ricci_sched": f"ceRS_lam{a.lam}_s{a.steps}_w{a.warmup}-{a.hold}-{a.anneal_end}_from{a.first_layer}_{a.curv}_k{a.k_train}_d{a.depth}",
+        "ce_bridge": f"ceB_lam{a.lam}_s{a.steps}_m{a.margin}_from{a.first_layer}_{a.curv}_k{a.k_train}_d{a.depth}",
         "ce_ricci_label": f"ceRL_lam{a.lam}_s{a.steps}_{a.curv}_{a.mode}_eta{a.eta}_k{a.k_train}_d{a.depth}",
     }[a.arm]
     if a.n_train:

@@ -111,11 +111,38 @@ def flow_loss(h_l, h_next, k, curv="approx_orc", eta=0.5, mode="flow", y=None,
     return loss
 
 
-def ricci_loss(feats, k, curv="approx_orc", eta=0.5, mode="flow", y=None):
-    """Average flow loss over all consecutive pairs of a list [x, h_1, ..., h_L]."""
+def ricci_loss(feats, k, curv="approx_orc", eta=0.5, mode="flow", y=None, first=0):
+    """Average flow loss over consecutive pairs (feats[l], feats[l+1]) of [x, h_1, ..., h_L],
+    for l >= first (first > 0 restricts the term to the later layers)."""
     losses = [flow_loss(feats[l], feats[l + 1], k, curv, eta, mode, y)
-              for l in range(len(feats) - 1)]
+              for l in range(first, len(feats) - 1)]
     return torch.stack(losses).mean()
+
+
+def bridge_loss(h, y, k, curv="approx_orc", margin=2.0):
+    """Curvature-guided contrastive loss on one feature layer.
+
+    On the kNN graph of the (detached) features, between-class edges are the 'bridges'.
+    Each bridge is weighted by how negatively curved it is (standardised curvature, negative
+    part), and pushed beyond `margin` x the mean edge length (squared hinge). Same-class edges
+    are pulled together. Distances are divided by the mean edge length, so the loss is
+    scale-free and cannot be lowered by shrinking or inflating all features.
+    """
+    A = knn_adjacency(h.detach(), k)
+    K = edge_curvature(A, curv)
+    i, j = torch.triu(A, diagonal=1).nonzero(as_tuple=True)
+    kappa = K[i, j]
+    kappa = (kappa - kappa.mean()) / (kappa.std() + 1e-8)
+    d = (h[i] - h[j]).norm(dim=1)
+    d = d / (d.mean() + 1e-12)
+    between = y[i] != y[j]
+    zero = h.sum() * 0
+    push = zero
+    if between.any():
+        w = F.relu(-kappa[between]) + 0.1  # every bridge counts a little, negative ones most
+        push = (w * F.relu(margin - d[between]) ** 2).sum() / w.sum()
+    pull = d[~between].pow(2).mean() if (~between).any() else zero
+    return push + pull
 
 
 # ----------------------------------------------------------------------------- model
