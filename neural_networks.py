@@ -2,7 +2,7 @@ import torch.nn as nn
 
 
 class DNN(nn.Module):
-    def __init__(self, input_dimension=2, hidden_units=25, depth=5, vision_model=False, activation=nn.ReLU):
+    def __init__(self, input_dimension=2, hidden_units=25, depth=5, vision_model=False, activation=nn.ReLU, num_classes=2):
         """
         General constructor for feed-forward neural networks
 
@@ -12,12 +12,16 @@ class DNN(nn.Module):
             depth (int, optional): number of hidden layers. Defaults to 5.
             vision_model (bool, optional): If True, flatten input before forward pass. Defaults to False.
             activation (nn.Module, optional): Activation function. Defaults to nn.ReLU.
+            num_classes (int, optional): Number of classes. 2 gives a single logit (binary, sigmoid output);
+                K > 2 gives K logits (multiclass, softmax output). Defaults to 2.
         """
         super().__init__()
         self.vision_model = vision_model
         self.flatten = nn.Flatten()
         self.activation = activation()
         self.sigmoid = nn.Sigmoid()
+        self.num_classes = num_classes
+        out_dim = 1 if num_classes <= 2 else num_classes
 
         # First layer
         layers = [nn.Linear(input_dimension, hidden_units)]
@@ -27,7 +31,7 @@ class DNN(nn.Module):
             layers.append(nn.Linear(hidden_units, hidden_units))
 
         # Output layer
-        layers.append(nn.Linear(hidden_units, 1))
+        layers.append(nn.Linear(hidden_units, out_dim))
 
         # Store as ModuleList 
         self.layers = nn.ModuleList(layers)
@@ -71,7 +75,8 @@ class DNN(nn.Module):
             x = self.activation(layer(x))
             features.append(x.detach().cpu().numpy())
 
-        x = self.sigmoid(self.layers[-1](x))
+        x = self.layers[-1](x)
+        x = self.sigmoid(x) if self.num_classes <= 2 else x.softmax(dim=-1)
         features.append(x.detach().cpu().numpy())
 
         return features

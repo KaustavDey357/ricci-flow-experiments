@@ -2,7 +2,7 @@ import torch.nn as nn
 
 
 class ResNet(nn.Module):
-    def __init__(self, input_dimension=2, hidden_units=25, depth=5, vision_model=False, activation=nn.ReLU):
+    def __init__(self, input_dimension=2, hidden_units=25, depth=5, vision_model=False, activation=nn.ReLU, num_classes=2):
         """
         Feed-forward neural network with residual (skip) connections.
 
@@ -16,12 +16,16 @@ class ResNet(nn.Module):
             depth (int, optional): Number of hidden layers (residual blocks). Defaults to 5.
             vision_model (bool, optional): If True, flatten input before forward pass. Defaults to False.
             activation (nn.Module, optional): Activation function. Defaults to nn.ReLU.
+            num_classes (int, optional): Number of classes. 2 gives a single logit (binary, sigmoid output);
+                K > 2 gives K logits (multiclass, softmax output). Defaults to 2.
         """
         super().__init__()
         self.vision_model = vision_model
         self.flatten = nn.Flatten()
         self.activation = activation()
         self.sigmoid = nn.Sigmoid()
+        self.num_classes = num_classes
+        out_dim = 1 if num_classes <= 2 else num_classes
 
         # Projection layer (input_dimension -> hidden_units)
         self.input_layer = nn.Linear(input_dimension, hidden_units)
@@ -32,7 +36,7 @@ class ResNet(nn.Module):
         ])
 
         # Output layer (hidden_units -> 1)
-        self.output_layer = nn.Linear(hidden_units, 1)
+        self.output_layer = nn.Linear(hidden_units, out_dim)
 
     def forward(self, x):
         """
@@ -83,7 +87,8 @@ class ResNet(nn.Module):
             features.append(x.detach().cpu().numpy())
 
         # Output layer with sigmoid
-        x = self.sigmoid(self.output_layer(x))
+        x = self.output_layer(x)
+        x = self.sigmoid(x) if self.num_classes <= 2 else x.softmax(dim=-1)
         features.append(x.detach().cpu().numpy())
 
         return features

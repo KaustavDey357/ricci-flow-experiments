@@ -1,5 +1,4 @@
 import numpy as np
-import ot
 import multiprocessing as mp
 from scipy.sparse import triu, csr_matrix, lil_matrix
 from scipy.sparse.csgraph import dijkstra
@@ -85,6 +84,7 @@ class Ricci_Curvature_Calculator:
         d_x = len(S_1x)
         d_y = len(S_1y)
         cost_matrix = np.array([[apsp[l, k] for l in S_1y] for k in S_1x])
+        import ot  # imported lazily: only exact Ollivier-Ricci needs POT
         W = ot.emd2([1/d_x]*d_x, [1/d_y]*d_y, cost_matrix)
         return [e, 1 - W]
 

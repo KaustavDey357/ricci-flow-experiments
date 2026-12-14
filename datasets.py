@@ -278,3 +278,122 @@ class DatasetFactory:
         y_test = test.targets[sel].float().to(device)
 
         return X_train, y_train, X_test, y_test
+
+# ================================================================================================
+# Multiclass extensions
+# ================================================================================================
+def _labels(y, num_classes):
+    """Binary labels stay float (BCE); multiclass labels are int64 (cross-entropy)."""
+    y = torch.as_tensor(y)
+    return y.float() if num_classes <= 2 else y.long()
+
+
+class MulticlassDatasetFactory:
+    """
+    Multiclass versions of the paper's datasets.
+
+    Labels are remapped to 0..K-1. For K = 2 labels are float (as in DatasetFactory) so the binary training code works
+    unchanged; for K > 2 they are int64. Test sets are balanced (n_test_per_class samples per class) so that the
+    curvature point cloud has the same size as in the paper (1000 points = 100 per class for K = 10).
+    """
+
+    # ------------------------------------------------------------------------------------------
+    # Synthetic datasets
+    # ------------------------------------------------------------------------------------------
+    @staticmethod
+    def make_k_circles(n=1000, num_classes=3, noise=0.03, seed=None):
+        """K concentric circles in 2D with radii 1/K, 2/K, ..., 1 (class c = circle c).
+
+        Generalizes sklearn's two-circle dataset used in the paper.
+        """
+        rng = np.random.default_rng(seed)
+        y = np.arange(n) % num_classes
+        radii = (y + 1) / num_classes
+        theta = rng.uniform(0, 2 * np.pi, n)
+        X = np.stack((radii * np.cos(theta), radii * np.sin(theta)), axis=1)
+        X += rng.normal(0, noise, X.shape)
+        return torch.from_numpy(X).float(), _labels(y, num_classes)
+
+    @staticmethod
+    def make_k_spirals(n=1000, num_classes=3, noise=0.05, turns=1.5, seed=None):
+        """K interleaved spiral arms in 2D, one arm per class."""
+        rng = np.random.default_rng(seed)
+        y = np.arange(n) % num_classes
+        t = np.sqrt(rng.uniform(0, 1, n))            # denser sampling along the outer part of the arm
+        angle = t * turns * 2 * np.pi + y * 2 * np.pi / num_classes
+        X = np.stack((t * np.cos(angle), t * np.sin(angle)), axis=1)
+        X += rng.normal(0, noise, X.shape)
+        return torch.from_numpy(X).float(), _labels(y, num_classes)
+
+    @staticmethod
+    def make_k_tori(n=1000, num_classes=3, R=2, r=1, seed=None):
+        """A chain of K interlinked solid tori in 3D (generalizes DatasetFactory.make_tori).
+
+        Torus c is centred at (2c, 0, 0); consecutive tori lie in orthogonal planes, so neighbouring classes are linked.
+        """
+        rng = np.random.default_rng(seed)
+        y = np.arange(n) % num_classes
+        u = rng.uniform(0, 2 * np.pi, n)
+        v = rng.uniform(0, 2 * np.pi, n)
+        rr = rng.uniform(0, r, n)
+        X = np.empty((n, 3))
+        for c in range(num_classes):
+            m = y == c
+            a, b, z = DatasetFactory.make_torus(R=R, r=rr[m], u=u[m], v=v[m], center=(0, 0, 0))
+            if c % 2 == 0:
+                X[m] = np.stack((a, b, z), axis=1)     # torus in the xy-plane
+            else:
+                X[m] = np.stack((a, z, b), axis=1)     # torus in the xz-plane (linked with its neighbours)
+            X[m, 0] += 2 * c
+        return torch.from_numpy(X).float(), _labels(y, num_classes)
+
+    # ------------------------------------------------------------------------------------------
+    # TorchVision datasets
+    # ------------------------------------------------------------------------------------------
+    @staticmethod
+    def _balanced_indices(targets, classes, n_per_class, generator):
+        idx = []
+        for c in classes:
+            cls_idx = (targets == c).nonzero(as_tuple=True)[0]
+            if n_per_class is not None and n_per_class < len(cls_idx):
+                cls_idx = cls_idx[torch.randperm(len(cls_idx), generator=generator)[:n_per_class]]
+            idx.append(cls_idx)
+        return torch.cat(idx)
+
+    @staticmethod
+    def load_vision(name, classes=None, n_train_per_class=None, n_test_per_class=100, device="cpu", seed=0,
+                    root="./data"):
+        """Load a multiclass subset of MNIST, Fashion-MNIST or CIFAR-10.
+
+        Args:
+            name (str): "MNIST", "FMNIST" or "CIFAR".
+            classes (sequence of int, optional): Original class ids to keep; None keeps all 10.
+                Class classes[i] becomes label i.
+            n_train_per_class (int, optional): Random training samples per class; None keeps all.
+            n_test_per_class (int, optional): Balanced test samples per class. Defaults to 100.
+            device (str): Device. Defaults to "cpu".
+            seed (int): Seed for the subsampling. Defaults to 0.
+            root (str): Download folder. Defaults to "./data".
+
+        Returns:
+            tuple: X_train, y_train, X_test, y_test. Images are scaled to [0, 1]; MNIST/FMNIST have shape
+            (N, 28, 28) and CIFAR (N, 32, 32, 3), as in DatasetFactory.
+        """
+        ds = {"MNIST": datasets.MNIST, "FMNIST": datasets.FashionMNIST, "CIFAR": datasets.CIFAR10}[name]
+        train = ds(root=root, train=True, download=True)
+        test = ds(root=root, train=False, download=True)
+        classes = list(range(10)) if classes is None else list(classes)
+        K = len(classes)
+        g = torch.Generator().manual_seed(seed)
+
+        out = []
+        for split, n_per_class in ((train, n_train_per_class), (test, n_test_per_class)):
+            targets = torch.as_tensor(split.targets)
+            data = torch.as_tensor(split.data)
+            sel = MulticlassDatasetFactory._balanced_indices(targets, classes, n_per_class, g)
+            remap = torch.full((int(targets.max()) + 1,), -1, dtype=torch.long)
+            remap[torch.tensor(classes)] = torch.arange(K)
+            X = (data[sel].float() / 255.0).to(device)
+            y = _labels(remap[targets[sel]], K).to(device)
+            out += [X, y]
+        return tuple(out)
