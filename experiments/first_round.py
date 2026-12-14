@@ -31,7 +31,26 @@ STEPS = [
     ["analyze", "--model", "vit", "--datasets", "MNIST-10", "FMNIST-10", "--depths", "12"],
 ]
 
+# CPU threads for the curvature / kNN work; the GPU does the training. Leaves the other cores free for
+# experiments running alongside (e.g. the CPU-only Ricci-flow-training sweep in WSL).
+CPU_THREADS = os.environ.get("RICCI_CPU_THREADS", "6")
+for var in ("OMP_NUM_THREADS", "MKL_NUM_THREADS", "OPENBLAS_NUM_THREADS", "NUMEXPR_NUM_THREADS", "LOKY_MAX_CPU_COUNT"):
+    os.environ[var] = CPU_THREADS
+
+
+def prevent_sleep():
+    """Ask Windows not to idle-sleep while this driver runs (released automatically when it exits).
+
+    Does not stop sleep from closing the lid or choosing Sleep manually.
+    """
+    if sys.platform == "win32":
+        import ctypes
+        ES_CONTINUOUS, ES_SYSTEM_REQUIRED = 0x80000000, 0x00000001
+        ctypes.windll.kernel32.SetThreadExecutionState(ES_CONTINUOUS | ES_SYSTEM_REQUIRED)
+
+
 if __name__ == "__main__":
+    prevent_sleep()
     os.makedirs(os.path.join(ROOT, "results"), exist_ok=True)
     log_path = os.path.join(ROOT, "results", "first_round.log")
     for step in STEPS:
