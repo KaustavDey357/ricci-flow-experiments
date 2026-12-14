@@ -16,7 +16,9 @@ OUT = sys.argv[1] if len(sys.argv) > 1 else RES
 DATASETS = ["circles", "4circles", "cylinders", "tori", "mnist17"]
 
 ARMS = [("ce_d8", "CE"), ("ceRL_lam0.01_", "CE + 0.01·Ricci(label)"), ("ceRL_lam0.1_", "CE + 0.1·Ricci(label)"),
-        ("ceRL_lam1.0_", "CE + 1·Ricci(label)"), ("ricciL_", "Ricci(label) only, probe")]
+        ("ceRL_lam1.0_", "CE + 1·Ricci(label)"), ("ricciL_", "Ricci(label) only, probe"),
+        ("ceRS_lam0.1_", "Idea 1: CE + sched. Ricci 0.1"), ("ceRS_lam1.0_", "Idea 1: CE + sched. Ricci 1"),
+        ("ceB_lam0.1_", "Idea 2: CE + 0.1·bridge"), ("ceB_lam1.0_", "Idea 2: CE + 1·bridge")]
 
 acc = collections.defaultdict(dict)  # (ds, n, arm) -> {seed: acc}
 for f in glob.glob(os.path.join(RES, "*", "n*", "*", "seed*.json")):
