@@ -172,3 +172,32 @@ class FlowMLP(nn.Module):
     @torch.no_grad()
     def features(self, x):
         return [f.detach().cpu().numpy() for f in self.hidden_features(x)]
+
+
+class FlowCNN(nn.Module):
+    """Small CNN (3 conv blocks with pooling + 2 dense layers) with the FlowMLP interface.
+    Takes the flattened images from run.load (784 = 1x28x28, 3072 = CIFAR stored as HxWxC)."""
+
+    def __init__(self, input_dimension):
+        super().__init__()
+        self.cifar = input_dimension == 3072
+        c, side = (3, 32) if self.cifar else (1, 28)
+        self.hidden = nn.ModuleList([nn.Conv2d(c, 16, 3, padding=1), nn.Conv2d(16, 32, 3, padding=1),
+                                     nn.Conv2d(32, 64, 3, padding=1),
+                                     nn.Linear(64 * (side // 8) ** 2, 64), nn.Linear(64, 64)])
+        self.head = nn.Linear(64, 1)
+
+    def hidden_features(self, x):
+        x = x.flatten(1)
+        feats = [x]
+        h = x.view(-1, 32, 32, 3).permute(0, 3, 1, 2) if self.cifar else x.view(-1, 1, 28, 28)
+        for layer in self.hidden:
+            if isinstance(layer, nn.Conv2d):
+                h = F.max_pool2d(F.relu(layer(h)), 2)
+            else:
+                h = F.relu(layer(h.flatten(1)))
+            feats.append(h.flatten(1))
+        return feats
+
+    forward = FlowMLP.forward
+    features = FlowMLP.features

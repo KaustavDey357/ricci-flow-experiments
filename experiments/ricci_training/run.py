@@ -23,7 +23,7 @@ from sklearn.preprocessing import StandardScaler
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), "..", ".."))
 sys.path.insert(0, ROOT)
 from datasets import DatasetFactory
-from ricci_training import FlowMLP, ricci_loss, flow_loss, bridge_loss
+from ricci_training import FlowMLP, FlowCNN, ricci_loss, flow_loss, bridge_loss
 from ricci_coefficients import Ricci_Coefficients
 from community_structure import CommunityStructure
 
@@ -215,6 +215,7 @@ def main():
     p.add_argument("--hold", type=float, default=0.5, help="sched: end of full-weight plateau")
     p.add_argument("--anneal_end", type=float, default=0.8, help="sched: weight reaches 0 here; CE only afterwards")
     p.add_argument("--margin", type=float, default=2.0, help="bridge: push between-class edges beyond margin x mean edge length")
+    p.add_argument("--model", default="mlp", choices=["mlp", "cnn"])
     p.add_argument("--balance", action="store_true", help="make lam the gradient-norm ratio extra/CE")
     p.add_argument("--n_train", type=int, default=0, help="stratified training subset size (0 = all)")
     p.add_argument("--light", action="store_true", help="accuracies only, skip geometry metrics")
@@ -234,6 +235,8 @@ def main():
         "ce_bridge": f"ceB_lam{a.lam}_s{a.steps}_m{a.margin}_from{a.first_layer}_{a.curv}_k{a.k_train}_d{a.depth}",
         "ce_ricci_label": f"ceRL_lam{a.lam}_s{a.steps}_{a.curv}_{a.mode}_eta{a.eta}_k{a.k_train}_d{a.depth}",
     }[a.arm]
+    if a.model == "cnn":
+        tag += "_cnn"
     if a.n_train:
         tag = f"n{a.n_train}/" + tag
     path = os.path.join(a.out, a.dataset, tag, f"seed{a.seed}.json")
@@ -252,7 +255,7 @@ def main():
         sel = torch.cat(sel)
         Xtr, ytr = Xtr[sel], ytr[sel]
     torch.manual_seed(a.seed)
-    model = FlowMLP(Xtr.shape[1], a.width, a.depth)
+    model = FlowCNN(Xtr.shape[1]) if a.model == "cnn" else FlowMLP(Xtr.shape[1], a.width, a.depth)
     log = (lambda r: None) if a.quiet else (lambda r: print(r, flush=True))
     t0 = time.time()
     hist, reached = train(model, a.arm, Xtr, ytr, a, log) if a.arm != "random" else ([], None)

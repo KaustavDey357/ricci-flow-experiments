@@ -1,8 +1,9 @@
 """Bridge 0.5 vs CE on real pairs: paired differences per dataset, size and seed."""
-import json,glob,numpy as np
+import json,glob,sys,numpy as np
+RUN=sys.argv[1] if len(sys.argv)>1 else 'ricci_training_real'
 from scipy.stats import t
 A={};T={}
-for f in glob.glob("results/ricci_training_real/*/n*/*/seed*.json"):
+for f in glob.glob(f"results/{RUN}/*/n*/*/seed*.json"):
     _,_,ds,n,tag,s=f.split("/"); r=json.load(open(f)); k=(ds,int(n[1:]),tag.split("_")[0],int(s[4:-5])); A[k]=r["head_acc"];T[k]=r["history"][-1]["train_acc"]
 DS=["fmnist57","fmnist36","cifar01"];N=[16,32,64,256,1000];S=sorted({k[3] for k in A})
 d=np.array([[[A[ds,n,"ceB",s]-A[ds,n,"ce",s] for s in S] for n in N] for ds in DS])
