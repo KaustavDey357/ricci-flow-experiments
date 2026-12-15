@@ -119,7 +119,7 @@ def ricci_loss(feats, k, curv="approx_orc", eta=0.5, mode="flow", y=None, first=
     return torch.stack(losses).mean()
 
 
-def bridge_loss(h, y, k, curv="approx_orc", margin=2.0):
+def bridge_loss(h, y, k, curv="approx_orc", margin=2.0, use_curvature=True):
     """Curvature-guided contrastive loss on one feature layer.
 
     On the kNN graph of the (detached) features, between-class edges are the 'bridges'.
@@ -127,6 +127,7 @@ def bridge_loss(h, y, k, curv="approx_orc", margin=2.0):
     part), and pushed beyond `margin` x the mean edge length (squared hinge). Same-class edges
     are pulled together. Distances are divided by the mean edge length, so the loss is
     scale-free and cannot be lowered by shrinking or inflating all features.
+    use_curvature=False weights every bridge equally (ablation: plain contrastive loss).
     """
     A = knn_adjacency(h.detach(), k)
     K = edge_curvature(A, curv)
@@ -140,6 +141,8 @@ def bridge_loss(h, y, k, curv="approx_orc", margin=2.0):
     push = zero
     if between.any():
         w = F.relu(-kappa[between]) + 0.1  # every bridge counts a little, negative ones most
+        if not use_curvature:
+            w = torch.ones_like(w)
         push = (w * F.relu(margin - d[between]) ** 2).sum() / w.sum()
     pull = d[~between].pow(2).mean() if (~between).any() else zero
     return push + pull

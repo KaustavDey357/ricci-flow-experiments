@@ -117,7 +117,7 @@ def train(model, arm, Xtr, ytr, a, log):
             extra, weight = r, a.lam * schedule(step, a)
         if arm == "ce_bridge" and a.lam > 0:
             k = min(a.k_train, max(3, len(xb) // 4))
-            b = torch.stack([bridge_loss(feats[l], yb, k, a.curv, a.margin) for l in range(max(first, 1), len(feats))])
+            b = torch.stack([bridge_loss(feats[l], yb, k, a.curv, a.margin, not a.no_curvature) for l in range(max(first, 1), len(feats))])
             extra, weight = b.mean(), a.lam
         opt.zero_grad()
         if a.balance and arm in CE_ARMS and extra is not None:
@@ -216,6 +216,7 @@ def main():
     p.add_argument("--anneal_end", type=float, default=0.8, help="sched: weight reaches 0 here; CE only afterwards")
     p.add_argument("--margin", type=float, default=2.0, help="bridge: push between-class edges beyond margin x mean edge length")
     p.add_argument("--model", default="mlp", choices=["mlp", "cnn"])
+    p.add_argument("--no_curvature", action="store_true", help="bridge: equal weights, no curvature (ablation)")
     p.add_argument("--balance", action="store_true", help="make lam the gradient-norm ratio extra/CE")
     p.add_argument("--n_train", type=int, default=0, help="stratified training subset size (0 = all)")
     p.add_argument("--light", action="store_true", help="accuracies only, skip geometry metrics")
@@ -235,6 +236,8 @@ def main():
         "ce_bridge": f"ceB_lam{a.lam}_s{a.steps}_m{a.margin}_from{a.first_layer}_{a.curv}_k{a.k_train}_d{a.depth}",
         "ce_ricci_label": f"ceRL_lam{a.lam}_s{a.steps}_{a.curv}_{a.mode}_eta{a.eta}_k{a.k_train}_d{a.depth}",
     }[a.arm]
+    if a.no_curvature:
+        tag = tag.replace("ceB_", "ceBflat_")
     if a.model == "cnn":
         tag += "_cnn"
     if a.n_train:
