@@ -68,6 +68,23 @@ def schedule(step, a):
     return 0.0
 
 
+def balanced_backward(model, ce, extra, weight):
+    """Set grads to g_CE + weight * (|g_CE| / |g_extra|) * g_extra over the hidden layers, so
+    `weight` is the true size of the extra term relative to CE. Needed because the extra terms
+    are scale-free: their gradients grow like 1/feature scale and otherwise swamp CE."""
+    hidden = list(model.hidden.parameters())
+    g_ex = torch.autograd.grad(extra, hidden, retain_graph=True, allow_unused=True)
+    ce.backward()
+    norm = lambda gs: torch.sqrt(sum((g ** 2).sum() for g in gs if g is not None))
+    n_ex = norm(g_ex)
+    if not torch.isfinite(n_ex) or n_ex == 0:
+        return
+    scale = weight * norm([q.grad for q in hidden]) / n_ex
+    for q, g in zip(hidden, g_ex):
+        if g is not None:
+            q.grad.add_(g, alpha=float(scale))
+
+
 def train(model, arm, Xtr, ytr, a, log):
     opt = torch.optim.Adam(model.parameters(), lr=a.lr)
     bce = nn.BCEWithLogitsLoss()
@@ -81,7 +98,7 @@ def train(model, arm, Xtr, ytr, a, log):
         else:
             xb, yb = Xtr, ytr
         feats = model.hidden_features(xb)
-        loss = 0.0
+        loss, extra, weight = 0.0, None, 1.0
         first = a.depth // 2 if a.first_layer < 0 else a.first_layer
         if arm in CE_ARMS:
             loss = loss + bce(model.head(feats[-1]).squeeze(-1), yb)
@@ -89,16 +106,24 @@ def train(model, arm, Xtr, ytr, a, log):
             k = min(a.k_train, max(3, len(xb) // 4))  # small training sets: keep the graph sparse
             r = ricci_loss(feats, k, a.curv, a.eta, a.mode,
                            y=yb if arm in ("ricci_label", "ce_ricci_label") else None)
-            loss = loss + (a.lam if arm.startswith("ce_") else 1.0) * r
+            extra, weight = r, (a.lam if arm.startswith("ce_") else 1.0)
         if arm == "ce_ricci_sched" and a.lam > 0 and schedule(step, a) > 0:
             k = min(a.k_train, max(3, len(xb) // 4))
             r = ricci_loss(feats, k, a.curv, a.eta, "corr", y=yb, first=first)
-            loss = loss + a.lam * schedule(step, a) * r
+            extra, weight = r, a.lam * schedule(step, a)
         if arm == "ce_bridge" and a.lam > 0:
             k = min(a.k_train, max(3, len(xb) // 4))
             b = torch.stack([bridge_loss(feats[l], yb, k, a.curv, a.margin) for l in range(max(first, 1), len(feats))])
-            loss = loss + a.lam * b.mean()
-        opt.zero_grad(); loss.backward(); opt.step()
+            extra, weight = b.mean(), a.lam
+        opt.zero_grad()
+        if a.balance and arm in CE_ARMS and extra is not None:
+            balanced_backward(model, loss, extra, weight)
+            loss = loss.detach() + weight * extra.detach()
+        else:
+            if extra is not None:
+                loss = loss + weight * extra
+            loss.backward()
+        opt.step()
 
         if step % a.eval_every == 0 or step == a.steps - 1:
             rec = {"step": step, "loss": float(loss)}
@@ -186,6 +211,7 @@ def main():
     p.add_argument("--hold", type=float, default=0.5, help="sched: end of full-weight plateau")
     p.add_argument("--anneal_end", type=float, default=0.8, help="sched: weight reaches 0 here; CE only afterwards")
     p.add_argument("--margin", type=float, default=2.0, help="bridge: push between-class edges beyond margin x mean edge length")
+    p.add_argument("--balance", action="store_true", help="make lam the gradient-norm ratio extra/CE")
     p.add_argument("--n_train", type=int, default=0, help="stratified training subset size (0 = all)")
     p.add_argument("--light", action="store_true", help="accuracies only, skip geometry metrics")
     p.add_argument("--tag", default=None)
