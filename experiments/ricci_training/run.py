@@ -48,6 +48,10 @@ def load(name, seed):
         cwd = os.getcwd(); os.chdir(ROOT)
         Xtr, ytr, Xte, yte = DatasetFactory.load_fMNIST((int(name[6]), int(name[7])))
         os.chdir(cwd)
+    elif name.startswith("cifar"):  # e.g. cifar01
+        cwd = os.getcwd(); os.chdir(ROOT)
+        Xtr, ytr, Xte, yte = DatasetFactory.load_CIFAR((int(name[5]), int(name[6])))
+        os.chdir(cwd)
     else:
         raise ValueError(name)
     return Xtr.flatten(1).float(), ytr.float(), Xte.flatten(1).float(), yte.float()
