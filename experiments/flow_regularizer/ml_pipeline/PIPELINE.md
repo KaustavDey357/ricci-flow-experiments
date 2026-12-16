@@ -1,0 +1,63 @@
+# Idea 8, Option A: does a Ricci-flow-matching regularizer help training?
+
+| step | status | result |
+|---|---|---|
+| 1 Data inspection | done | CIFAR-10: 50,000 + 10,000 images, no exact repeats, no image in both files |
+| 2 EDA | done | 3 figures, explained at the bottom |
+| 3 Problem definition | done, awaiting Kaustav | contract below |
+| 4-8 Preparation | built, awaiting Kaustav | 45,000 train / 5,000 validation, class-balanced; label noise and 10% subset made from the training part only |
+| 9-12 Baselines, training, tuning, evaluation | todo | |
+| 13-14 Error analysis, official test images | todo | |
+| 15-16 | not applicable | research experiment, nothing is deployed |
+
+- Gates A and B: waiting for Kaustav's answer. No network has been trained.
+- Notebooks: marimo is not in the project environment, so the steps are plain scripts with saved figures.
+
+Model rationale:
+- traits: images, 45,000 training images (4,500 in the small-data setting), 10 balanced classes, no dates, no groups
+- baseline: cross-entropy alone (guessing scores 10%)
+- candidates: CIFAR ResNet-18 with cross-entropy plus the flow loss or one of its controls
+- ruled out: pretrained networks (the question is what the regularizer does during training); larger networks (one shared laptop GPU)
+- metric: accuracy on correctly labelled images; calibration error and accuracy under PGD attack beside it
+
+## Contract
+- Question: does pushing layers toward a discrete Ricci flow step improve training, and is the curvature the reason?
+- Loss (flow_reg.py): for each kNN link at block l, target length at block l+1 = old length x (1 - step x curvature), both divided by their mean. Squared gap. No gradient through graph, curvature or target. No labels used, so wrong labels cannot enter it.
+- Where: residual blocks 5 to 8 (3 transitions), features average-pooled to 2x2; every 4th step; k = 10 in batches of 256; step 0.5; approximate Ollivier curvature.
+- Same for every arm: crop and flip, SGD with momentum, cosine schedule, weight decay 5e-4, same number of updates, same images, same wrong labels and same starting weights within a seed. Last-epoch weights, no early stopping.
+- Flow gradient is capped at the size of the cross-entropy gradient, because an earlier uncapped version drowned the task.
+
+## Controls (each gets its own strength, tuned with the same budget)
+1. anti: flipped sign
+2. random: the same curvature values shuffled over the links
+3. keep: curvature 0, every link keeps its relative length. Not in the original document; it separates curvature from simply tying neighbouring layers together.
+
+## Stage 1: is it the curvature?
+- Settings: CIFAR-10 with 40% wrong labels; CIFAR-10 with 10% of the data. These are where the document expects the largest gains.
+- Arms: cross-entropy, ricci, anti, random, keep. Seeds 0, 1, 2 = 30 final runs.
+- Tuning: 3 strengths per regularized arm and setting on seed 100 = 24 runs, chosen on the 5,000 validation images (correct labels).
+- Updates: 7,040 (40 epochs) with full data, 3,000 with the 10% subset.
+- Cost: about 11 and 5 minutes per run from the measured step time, so about 7 GPU hours without competition.
+- Go rule: ricci beats cross-entropy and all three controls on all 3 seeds in at least one setting. Otherwise the claim fails and the larger grid is not run unless Kaustav wants it.
+- Final weights are saved, so later measurements need no retraining.
+
+## Stage 2: is it useful? (only after a go, and a new question to Kaustav)
+- CIFAR-10 and CIFAR-100, each with 0%, 20%, 40% wrong labels and with 10% of the data; CIFAR-10-C for distribution shift. CIFAR-100 and CIFAR-10-C must be downloaded.
+- Extra baselines: stronger weight decay, label smoothing, mixup, and a curvature regularizer in the style of CurvSSL (cosine-based curvature score per image, matched across two augmentations).
+- Ablations: which layers, step size.
+- Estimate: 216 final runs, about 35 GPU hours plus tuning.
+
+## Official test images
+Scored once, at the end, for the final seeds only. Never used for tuning or for the go rule.
+
+## Checks done without training
+- Curvature equals the repo's own code to 1e-7.
+- Identical features give loss 0 under keep.
+- Optimising free points gives a stretch-curvature correlation of -0.88 (ricci), +0.90 (anti), +0.04 (random), 0.00 (keep), so each target does what its name says.
+- Speed on random images, GPU shared with the running sweep: 88 ms per step plain, 93 ms with the flow loss every 4th step, 165 ms every step. 0.8 GB GPU memory.
+
+## Figures
+- Figure 01_samples.png: Two raw images from each of the ten classes. Images are tiny (32x32), so some are hard even for people.
+- Figure 02_brightness.png: Average brightness per class. Planes and ships are brighter, but the ranges overlap heavily, so brightness alone cannot solve the task.
+- Figure 02_target_balance.png: Every class has between 5,000 and 5,000 training images, so plain accuracy is fair and guessing scores 10%.
+- Figure 04_splits_and_noise.png: 45,000 images train and 5,000 are held back for tuning. Wrong labels are spread evenly over the other nine classes; validation labels stay correct.
