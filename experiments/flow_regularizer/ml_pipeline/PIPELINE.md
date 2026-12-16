@@ -47,6 +47,11 @@ Model rationale:
 - Ablations: which layers, step size.
 - Estimate: 216 final runs, about 35 GPU hours plus tuning.
 
+## Reading the flow measurements
+- A negative Ricci coefficient or stretch-curvature correlation is not evidence of a learned flow: the Idea 1 study reports about -0.58 on CIFAR-10 for random noise added to the same points with no network, and -0.55 for an untrained ResNet-18 (k = 25).
+- So every flow value is reported minus a matched-noise null (jitter_null from the Idea 1 study) and next to the untrained network. The go rule uses accuracy only and is unchanged.
+- The GPU is shared in turn with the other studies after first_round.py ends.
+
 ## Official test images
 Scored once, at the end, for the final seeds only. Never used for tuning or for the go rule.
 
