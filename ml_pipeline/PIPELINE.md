@@ -1,0 +1,65 @@
+# Idea 6: does flow strength predict adversarial robustness?
+
+## Steps
+| # | Step | Status | Result |
+|---|------|--------|--------|
+| 1 | Data inspection | done | CIFAR-10: 50,000 + 10,000 images, 10 balanced classes, no exact duplicates, none shared by the two files. RobustBench CIFAR-10 Linf: 99 models |
+| 2 | EDA | done | raw layer Ricci coefficient of untrained PreAct ResNet-18 is -0.485, random noise without a network -0.447 (k=50): the raw value is not evidence of flow |
+| 3 | Problem definition | done, awaiting approval | contract below |
+| 4-8 | Cleaning, engineering, split, features, preprocessing | todo | rules below |
+| 9-12 | Baselines, training, tuning, evaluation | todo | |
+| 13-16 | Error analysis, final test, deployment (not needed), wrap-up | todo | |
+
+## Approvals
+Gate A: pending. Gate B: pending.
+
+## Contract (step 3)
+- Questions: (1) across public models, does stronger flow go with higher robust accuracy once clean accuracy is held fixed? (2) does adversarial training make the flow stronger? (3) are images with weak local flow easier to attack? (4) do robust networks have a smoother pullback metric?
+- Flow strength (primary): over the links of the layer-l kNN graph, correlation of link curvature (approximate Ollivier) with the log change in link length, current length partialled out, minus the same number for matched random noise; averaged over all layer steps. k=50, 1,000 images, 2 disjoint image draws. More negative = stronger flow.
+- Secondary: spread of curvature values in the last third of the layers; the paper's hop-distance coefficient minus its noise null; augmented Forman; k=20.
+- Controls: matched noise, shuffled layer order, untrained networks, plain smoothing of the points, random-label kNN check; neighbour class purity and input-gradient size as non-Ricci predictors.
+- No pooling of feature maps: pooling to 4x4 instead of 8x8 moved single-layer coefficients by up to 0.37.
+
+### Part A: public models (measurement only, nothing trained)
+- WRN-28-10 (21 listed models) first, WRN-34-10 (22) as the repeat. Same architecture inside each family, so size is held fixed.
+- Outcome: published AutoAttack robust accuracy at 8/255; PGD-20 on our images as a check.
+- Main test: partial Spearman correlation given clean accuracy, models with robust accuracy above 5% only (19 and 21), so that the few non-robust ones cannot create the result; all models as a secondary view.
+- Power: 80% for |rho| of about 0.63 and 0.60 per family, 0.45 for both together. Weaker links can be missed.
+- Caveat: models share recipes and extra data, so they are not fully independent; association only.
+
+### Part B: controlled training
+- PreAct ResNet-18, 4 arms: standard, Gaussian noise (SD 0.1), PGD adversarial training at 4/255 and at 8/255. 30 epochs, same recipe, crops and flips in all arms. Pilot on seed 100, final seeds 0, 1, 2 (12 networks). Flow measured at 10 checkpoints.
+- Yes means: flow more negative under 8/255 than standard on all 3 seeds, by more than the seed-to-seed spread, with 4/255 in between.
+
+### Part C: per image, on Part B networks and 4 public models
+- Smallest PGD-20 attack size that fools the network, from a grid of 1 to 16 /255, on 1,000 correctly classified images; rank correlation with local flow, given logit margin and neighbour purity.
+- Local flow of one image is noisy; its agreement across two neighbour samples is reported first. If it is below 0.5, Part C is called inconclusive.
+
+### Part D: pullback metric, on Part B networks
+- 200 images: size of the input-to-feature Jacobian and its relative change over a 1/255 step. ReLU networks have jumps, so no exact curvature is claimed.
+
+### Reasons to stop
+- The flow measure varies no more between models than between image draws, or a smoothing-only control explains it: report as a null.
+
+## Planned rules for steps 4-8
+- Cleaning: none needed. Preprocessing: pixels / 255, nothing fitted.
+- Split: validation is the first 10% of default_rng(0).permutation(50000), same as the earlier studies. Part B choices use validation only; official images scored once after Gate C.
+- Part A uses 2,000 fixed official images, because the public models were trained on the training file. Nothing is fitted or selected on them; the analysis above is fixed beforehand.
+
+Model rationale:
+- traits: 10 balanced classes, 60,000 images, no dates, no groups
+- baseline: chance (10%), an untrained network, and standard training
+- candidates: noise augmentation, PGD adversarial training at 4/255 and 8/255
+- ruled out: ImageNet models (data not on this laptop, too heavy while shared); tuning per arm (would confound the comparison)
+- metric: clean accuracy and PGD-20 robust accuracy; flow strength is the quantity under study
+
+## Measured cost (2 CPU threads, laptop shared)
+- PreAct ResNet-18: 15 s for 1,000 images; 24 s per flow measurement with noise null.
+
+## Figures
+- Figure 01_missingness.png: No column has missing values.
+- Figure 02_target_balance.png: label=6 is 10.0% of 60,000 rows, so a majority-class dummy scores 10.0%; the minority share is 10.0%.
+- Figure 02_distributions.png: Histograms of 3 numeric features; 1 are strongly skewed (frac_saturated), which matters for scaling and outliers.
+- Figure 02_correlations.png: Strongest correlation with label: pixel_std (0.13); anything above 0.95 is a leakage suspect.
+- Figure 02_robustbench_models.png: Public models in the architecture families considered. Only a few have near-zero robustness, so a correlation over all models could rest on those few; the main analysis therefore leaves them out.
+- Figure 02_untrained_flow.png: Layer Ricci coefficient of an untrained PreAct ResNet-18 against a null that only adds random noise to the same points; bars are SD over 3 networks and 2 image draws. A negative coefficient appears without any learning, so the study has to use the difference from the null.
