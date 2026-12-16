@@ -56,6 +56,9 @@ Model rationale:
 ## Measured cost (2 CPU threads, laptop shared)
 - PreAct ResNet-18: 15 s for 1,000 images; 24 s per flow measurement with noise null.
 
+## Sharing the GPU
+- Start no GPU work until first_round.py has ended. Then wrap every single training run in `flock ~/.ricciflow_gpu.lock <command>` in WSL, one run at a time, releasing the lock between runs so the studies alternate.
+
 ## Figures
 - Figure 01_missingness.png: No column has missing values.
 - Figure 02_target_balance.png: label=6 is 10.0% of 60,000 rows, so a majority-class dummy scores 10.0%; the minority share is 10.0%.
