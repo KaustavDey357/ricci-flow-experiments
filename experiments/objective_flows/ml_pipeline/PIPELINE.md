@@ -16,6 +16,9 @@ marimo is not installed in the project environment, so steps are plain scripts w
 - Gate A: pending
 - Gate B: pending
 
+## Running
+- GPU: wrap each single training run in WSL as `flock ~/.ricciflow_gpu.lock <command>`, one run per lock hold, so the parallel studies alternate. Start only after first_round.py has ended. 2 CPU threads.
+
 ## Contract
 - Question: does each training loss leave its own layerwise flow, beyond what matched random noise gives?
 - Unit: one trained network (setting x seed). Seeds: 100 for tuning, 0/1/2 final.
