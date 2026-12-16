@@ -11,7 +11,7 @@
 | 13-16 | Error analysis, final test, deployment (not needed), wrap-up | todo | |
 
 ## Approvals
-Gate A: pending. Gate B: pending.
+Gate A: pending. Gate B: pending. Design doc: https://claude.ai/artifact/6AWaWGnW14eqt7iVmhChze
 
 ## Contract (step 3)
 - Questions: (1) across public models, does stronger flow go with higher robust accuracy once clean accuracy is held fixed? (2) does adversarial training make the flow stronger? (3) are images with weak local flow easier to attack? (4) do robust networks have a smoother pullback metric?
