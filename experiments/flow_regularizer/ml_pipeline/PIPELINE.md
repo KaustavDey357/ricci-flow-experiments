@@ -4,13 +4,17 @@
 |---|---|---|
 | 1 Data inspection | done | CIFAR-10: 50,000 + 10,000 images, no exact repeats, no image in both files |
 | 2 EDA | done | 3 figures, explained at the bottom |
-| 3 Problem definition | done, awaiting Kaustav | contract below |
-| 4-8 Preparation | built, awaiting Kaustav | 45,000 train / 5,000 validation, class-balanced; label noise and 10% subset made from the training part only |
+| 3 Problem definition | done | contract below |
+| 4-8 Preparation | done | 45,000 train / 5,000 validation, class-balanced; label noise and 10% subset made from the training part only |
 | 9-12 Baselines, training, tuning, evaluation | todo | |
 | 13-14 Error analysis, official test images | todo | |
 | 15-16 | not applicable | research experiment, nothing is deployed |
 
-- Gates A and B: waiting for Kaustav's answer. No network has been trained.
+- Gate A: approved 2026-12-17
+- Gate B: approved 2026-12-17
+
+Both come from Kaustav's "Yes" of 2026-12-17 (02:24 IST), which answered whether they approve the problem setup and data preparation and stage 1 (54 training runs) on the laptop GPU once the multiclass/Transformer run finishes. Stage 2 is not approved.
+
 - Notebooks: marimo is not in the project environment, so the steps are plain scripts with saved figures.
 
 Model rationale:
@@ -51,6 +55,15 @@ Model rationale:
 - A negative Ricci coefficient or stretch-curvature correlation is not evidence of a learned flow: the Idea 1 study reports about -0.58 on CIFAR-10 for random noise added to the same points with no network, and -0.55 for an untrained ResNet-18 (k = 25).
 - So every flow value is reported minus a matched-noise null (jitter_null from the Idea 1 study) and next to the untrained network. The go rule uses accuracy only and is unchanged.
 - The GPU is shared in turn with the other studies after first_round.py ends.
+
+- Preferred measure if a flow value is reported: link-length change against curvature with current length and one plain-smoothing step partialled out, then matched noise subtracted (step_test / link_coefs "beyond" in the Idea 1 study's flow_metrics.py). The plain Ricci coefficient can miss a real flow and plain smoothing can imitate one.
+
+## Running it
+- launch.ps1 starts or resumes sweep.py (54 runs, one file each, finished ones skipped). Log: results/sweep.log.
+- It waits until first_round.py is not running and holds ~/.ricciflow_gpu.lock (WSL) during each single run, so studies that use the same lock take turns.
+- Strengths tried: 0.1, 1, 10. If the best is at the edge of this range, that is reported.
+- The random target draws a fresh shuffle every time it is used.
+- The go rule is judged on the 5,000 held-back images, which also chose the strengths (on a different seed).
 
 ## Official test images
 Scored once, at the end, for the final seeds only. Never used for tuning or for the go rule.
