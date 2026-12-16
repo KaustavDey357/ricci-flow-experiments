@@ -104,3 +104,60 @@ def jitter_null(h, k, target_overlap, seed=0, steps=12):
         B = knn_graph(h + 2.0 ** mid * noise, k)
         lo, hi = (mid, hi) if neighbour_overlap(A, B) > target_overlap else (lo, mid)
     return A, B
+
+
+# ---------- link-length test (form proposed by the Idea 5 study, two_clocks/flow_test.py)
+@torch.no_grad()
+def shaped_noise(h, seed):
+    """Noise with the cloud's own covariance, so it stays inside the directions the features use."""
+    g = torch.Generator(device=h.device).manual_seed(seed)
+    c = h - h.mean(0)
+    return (torch.randn(len(h), len(h), generator=g, device=h.device) @ c) / len(h) ** 0.5
+
+
+@torch.no_grad()
+def matched_noise(h, A, target, k, seed, steps=10):
+    """h plus shaped noise, sized so that the share of surviving neighbours equals target."""
+    z, lo, hi = shaped_noise(h, seed), -14.0, 4.0
+    for _ in range(steps):
+        mid = (lo + hi) / 2
+        out = h + 2.0 ** mid * z
+        lo, hi = (mid, hi) if neighbour_overlap(A, knn_graph(out, k)) > target else (lo, mid)
+    return out
+
+
+def smooth(h, A, eps):
+    """One plain diffusion step: every point moves towards the mean of its neighbours, curvature ignored."""
+    return h + eps * (A @ h / A.sum(1, keepdim=True) - h)
+
+
+@torch.no_grad()
+def link_coefs(a, b, A):
+    """Correlation over links between curvature and log length change. Ricci flow predicts negative.
+    'link': current length partialled out. 'beyond': also the change plain smoothing would cause."""
+    i, j = torch.where(torch.triu(A) > 0)
+    ll = lambda h: torch.log((h[i].double() - h[j].double()).norm(dim=1) + 1e-12)
+    la, dl, K = ll(a), ll(b) - ll(a), edge_curvature(A)[i, j].double()
+    one, out = torch.ones_like(la), {}
+    for name, cov in (("link", [one, la]), ("beyond", [one, la, la ** 2, ll(smooth(a, A, 0.3)) - la])):
+        M = torch.stack(cov, 1)
+        res = lambda v: v - M @ torch.linalg.lstsq(M, v[:, None]).solution[:, 0]
+        out[name] = pearson(res(K), res(dl))
+    return out
+
+
+@torch.no_grad()
+def step_test(a, b, k, draws=3):
+    """All three measures for the step a -> b: raw value, matched-noise value and their difference."""
+    A, B = knn_graph(a, k), knn_graph(b, k)
+    curv, kept = node_curvature(A), neighbour_overlap(A, B)
+    full = lambda p, P: {"hop": coefficient(A, curv, hop_distances(P))[0], **link_coefs(a, p, A)}
+    real, null = full(b, B), []
+    for s in range(draws):
+        n = matched_noise(a, A, kept, k, s)
+        null.append(full(n, knn_graph(n, k)))
+    r = {"kept": kept}
+    for m in real:
+        v = torch.tensor([q[m] for q in null])
+        r |= {m: real[m], m + "_null": float(v.mean()), m + "_null_sd": float(v.std()), m + "_excess": real[m] - float(v.mean())}
+    return r
