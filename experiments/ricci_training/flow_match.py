@@ -14,6 +14,7 @@ kNN graphs G_l on the same batch.
          edges reveals nothing about the teacher
   shuf   control: edge with the delta values permuted over the edges of each G_l, so only the
          teacher's graphs are left, not its flow
+  curvshuf  the same control for curv: kappa values permuted over the edges of each G_l
   dist   reference: match all pairwise distances of the last hidden layer (relational distillation)
 
 Teachers: 'ce' (trained), 'rand' (same init, untrained; control).
@@ -83,7 +84,10 @@ def match_loss(arm, fs, ft, tg, a):
         x, t = (edge_len(f[-1], *iu) for f in (fs, ft))
         return fvu(x, t)
     terms = []
-    if arm in ("curv", "both"):  # layer 0 is the shared input, nothing to match
+    if arm == "curvshuf":
+        for t in tg[1:]:
+            t["kappa"] = t["kappa"][torch.randperm(len(t["kappa"]))]
+    if arm in ("curv", "both", "curvshuf"):  # layer 0 is the shared input, nothing to match
         for h, t in zip(fs[1:], tg[1:]):
             terms.append(fvu(curvature(soft_adjacency(h, a.k, a.tau))[t["i"], t["j"]], t["kappa"]))
     if arm == "edge0":

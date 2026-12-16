@@ -2,7 +2,7 @@
 import glob, json, os, sys, numpy as np
 R = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "..", "results", "flow_match")
 DS = ["circles", "4circles", "cylinders", "tori", "mnist17"]
-ARMS = ["edge_ce", "edge0_ce", "dist_ce", "curv_ce", "both_ce", "shuf_ce", "edge_rand", "edge0_rand", "curv_rand"]
+ARMS = ["edge_ce", "edge0_ce", "dist_ce", "curv_ce", "both_ce", "shuf_ce", "curvshuf_ce", "edge_rand", "edge0_rand", "curv_rand"]
 for ds in DS:
     B = [json.load(open(f)) for f in sorted(glob.glob(f"{R}/{ds}/baseline_seed*.json"))]
     print(f"\n## {ds}")

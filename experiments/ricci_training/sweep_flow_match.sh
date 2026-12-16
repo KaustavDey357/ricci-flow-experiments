@@ -8,4 +8,5 @@ pass() { for s in ${SEEDS:-0 1 2}; do for d in circles 4circles cylinders tori m
 pass "edge:ce edge0:ce shuf:ce edge:rand edge0:rand dist:ce"
 echo "PASS 1 DONE"
 pass "curv:ce curv:rand both:ce"
-echo "SWEEP DONE $(find results/flow_match -name '*_seed*.json' | wc -l) / 150"
+pass "curvshuf:ce"
+echo "SWEEP DONE $(find results/flow_match -name '*_seed*.json' | wc -l) / 165"
