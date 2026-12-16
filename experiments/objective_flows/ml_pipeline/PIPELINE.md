@@ -19,7 +19,7 @@ marimo is not installed in the project environment, so steps are plain scripts w
 ## Contract
 - Question: does each training loss leave its own layerwise flow, beyond what matched random noise gives?
 - Unit: one trained network (setting x seed). Seeds: 100 for tuning, 0/1/2 final.
-- Primary measure: layer Ricci coefficient (approx-Ollivier, k = 2.5% of 2,000 points) minus the jitter null of the same layer.
+- Primary measure: link-length coefficient with current length and plain smoothing partialled out (`beyond` in flow_metrics.step_test), minus the matched-noise value of the same layer; k = 2.5% of 2,000 points. The paper's hop-distance coefficient is secondary: it missed a planted curvature flow (02b_power_check.py).
 - Validation: first 10% of default_rng(0).permutation(50,000), as in the other project studies. Official test used once.
 
 ## Figures
@@ -29,3 +29,4 @@ marimo is not installed in the project environment, so steps are plain scripts w
 - Figure 02_correlations.png: Strongest correlation with label: pixel_mean (0.19); anything above 0.95 is a leakage suspect.
 - Figure 01_images.png: Two raw training images per class: small 32x32 colour photos, ten balanced classes.
 - Figure 02_untrained_flow.png: Layer Ricci coefficient with no training at all, next to chance-level controls (k=25, 3 networks). Any flow a loss creates must be read relative to these lines, not relative to zero.
+- Figure 02_power_check.png: Each dot is one step on untrained features; black bars are means. A useful measure must be clearly negative for the planted curvature flow, positive for the reversed one and near zero for noise.
