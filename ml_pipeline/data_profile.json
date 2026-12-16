@@ -1,0 +1,113 @@
+{
+  "schema_version": "1",
+  "created": "2026-12-16",
+  "shape": {
+    "n_rows": 34685,
+    "n_cols": 6,
+    "memory_mb": 4.7,
+    "sampled": false,
+    "sample_rows": null
+  },
+  "target": {
+    "name": "label",
+    "task": "binary",
+    "n_classes": 2,
+    "class_balance": {
+      "0": 0.5063,
+      "1": 0.4937
+    },
+    "minority_frac": 0.4937
+  },
+  "columns": {
+    "dataset": {
+      "kind": "categorical",
+      "missing_frac": 0.0,
+      "n_unique": 6,
+      "unique_frac": 0.0002,
+      "n_levels": 6,
+      "top": {
+        "mnist_1v7": 0.3665,
+        "cifar_plane_car": 0.2875,
+        "ring_in_sphere": 0.0865,
+        "linked_rings": 0.0865,
+        "nested_spirals": 0.0865
+      }
+    },
+    "part": {
+      "kind": "categorical",
+      "missing_frac": 0.0,
+      "n_unique": 2,
+      "unique_frac": 0.0001,
+      "n_levels": 2,
+      "top": {
+        "train": 0.8275,
+        "probe": 0.1725
+      }
+    },
+    "label": {
+      "kind": "numeric",
+      "missing_frac": 0.0,
+      "n_unique": 2,
+      "unique_frac": 0.0001,
+      "min": 0.0,
+      "median": 0.0,
+      "max": 1.0,
+      "skew": 0.0251,
+      "outlier_frac": 0.0
+    },
+    "norm": {
+      "kind": "numeric",
+      "missing_frac": 0.0,
+      "n_unique": 34653,
+      "unique_frac": 0.9991,
+      "min": 0.0169,
+      "median": 7.4482,
+      "max": 54.8844,
+      "skew": 1.0604,
+      "outlier_frac": 0.0
+    },
+    "coord_mean": {
+      "kind": "numeric",
+      "missing_frac": 0.0,
+      "n_unique": 32321,
+      "unique_frac": 0.9318,
+      "min": -0.5968,
+      "median": 0.1332,
+      "max": 1.2762,
+      "skew": 0.1131,
+      "outlier_frac": 0.0183
+    },
+    "coord_std": {
+      "kind": "numeric",
+      "missing_frac": 0.0,
+      "n_unique": 34641,
+      "unique_frac": 0.9987,
+      "min": 0.0002,
+      "median": 0.2636,
+      "max": 1.5349,
+      "skew": 2.6578,
+      "outlier_frac": 0.1433
+    }
+  },
+  "duplicates": {
+    "exact_row_frac": 0.0
+  },
+  "constant_columns": [],
+  "high_cardinality_categoricals": [],
+  "datetime_columns": [],
+  "time_col": null,
+  "group_col": null,
+  "entity_candidates": [],
+  "leakage_suspects": [],
+  "traits": {
+    "n_rows": 34685,
+    "n_features": 5,
+    "task": "binary",
+    "minority_frac": 0.4937,
+    "has_datetime": false,
+    "has_groups": false,
+    "small_data": false,
+    "imbalanced": false,
+    "high_card_categoricals": []
+  }
+}
