@@ -14,7 +14,7 @@ def load():
         p = H / "results/zoo" / f"{n}.json"
         if not p.exists(): continue
         j = json.load(open(p)); d = pd.DataFrame(j["rows"]); L = d.layer.max(); late = d.layer > L - round(L / 3)
-        o = d[(d.k == 50) & (d.kind == "approx_orc")]; f = d[d.kind == "aug_forman"]; m = lambda q, c: q.groupby("draw")[c].mean()
+        o = d[(d.k == 50) & (d.kind == "approx_orc")]; late = late.loc[o.index]; f = d[d.kind == "aug_forman"]; m = lambda q, c: q.groupby("draw")[c].mean()
         r = dict(name=n, family=cat.family[n], clean=cat.clean[n], aa=cat.aa[n], extra=bool(cat.extra[n]), silu=ZOO[n][2] == "dm", clean_ours=100 * np.mean(j["clean"]),
                  flow_d0=m(o, "unique_excess")[0], flow_d1=m(o, "unique_excess")[1], flow=o.unique_excess.mean(), flow_late=o[late].unique_excess.mean(),
                  flow_k20=d[(d.k == 20)].unique_excess.mean(), hop=o.hop_excess.mean(), hop_raw=o.hop.mean(),

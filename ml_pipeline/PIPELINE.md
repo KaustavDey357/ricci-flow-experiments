@@ -34,6 +34,8 @@ Design doc: https://claude.ai/artifact/6AWaWGnW14eqt7iVmhChze. Kaustav approved 
 
 - CORRECTION 2026-12-17: the primary measure is now `unique_excess` (semi-partial, same two smoothing strengths removed; fix from the Idea 1 study), because the fully partial form still gave pure smoothing sizeable values. Made after seeing the old measure on public models (+0.05 and +0.07 for two of them), before any comparison with robustness. All models are measured with the final form.
 
+- RESULT Part A (2026-12-17, 32 models, results/part_a.txt): no reliable link. Partial Spearman of flow with robust accuracy given clean accuracy, robust models only: -0.57 in WRN-28-10 (n=15, p=0.03, expected direction), +0.31 in WRN-34-10 (n=16, p=0.25), -0.13 together (p=0.49); +0.11 and +0.15 when extra data or activation type is also held fixed. Late-layer curvature spread: +0.19 (p=0.30). The measure is precise (agreement between image draws 0.99). Standard has the strongest flow of all 32 (-0.097) and zero robustness, opposite to the idea.
+
 ### Part B: controlled training
 - PreAct ResNet-18, 4 arms: standard, Gaussian noise (SD 0.1), PGD adversarial training at 4/255 and at 8/255. 30 epochs, same recipe, crops and flips in all arms. Pilot on seed 100, final seeds 0, 1, 2 (12 networks). Flow measured at 10 checkpoints.
 - Yes means: flow more negative under 8/255 than standard on all 3 seeds, by more than the seed-to-seed spread, with 4/255 in between.

@@ -11,11 +11,15 @@ from zoo_arch.dm_wide_resnet import DMWideResNet
 DIR = Path(os.path.expanduser("~/flow_robustness_models"))
 
 
+class EasyDict(dict):
+    """Harmless stand-in for the settings dictionary stored in one file."""
+
+
 def read(p):
     """weights_only, plus numpy's plain number types, which some files use for stored accuracies."""
     import numpy as np
     ok = [np.core.multiarray.scalar, np.dtype, *{type(np.dtype(t)) for t in ("f4", "f8", "i8", "i4", "b1")}]
-    with torch.serialization.safe_globals(ok + [(np.core.multiarray.scalar, "numpy.core.multiarray.scalar")]):
+    with torch.serialization.safe_globals(ok + [(np.core.multiarray.scalar, "numpy.core.multiarray.scalar"), (EasyDict, "easydict.EasyDict")]):
         return torch.load(p, map_location="cpu", weights_only=True)
 
 
