@@ -7,14 +7,14 @@ Branch idea3-curvature-topology, folder idea3_topology. Run in the WSL env (see 
 |---|------|--------|--------|
 | 1 | Data inspection | done | 6 two-class sets; no missing values, no duplicates, no point shared by training and held-out parts |
 | 2 | EDA | done | classes balanced; measuring tools agree with the repo's code and a textbook loop algorithm; untrained networks never cut |
-| 3 | Problem definition | done | contract below, waits for Kaustav |
+| 3 | Problem definition | done | contract below, approved by Kaustav 2026-12-17 |
 | 4-8 | Cleaning, split, features, preprocessing | done | nothing to clean, nothing fitted; pixels divided by 255; held-out points separate |
 | 9-12 | Baselines, training, evaluation | todo | needs Gate B |
 | 13-16 | Error analysis, confirmation, wrap-up | todo | |
 
 ## Approvals
-- Gate A: pending
-- Gate B: pending
+- Gate A: approved 2026-12-17
+- Gate B: approved 2026-12-17
 
 ## Contract (step 3)
 - Question: does strongly negative curvature on a link at layer l tell us which links are cut at layer l+1 (place), and does a drop in the most negative curvature announce a layer where topology changes (timing)?
@@ -40,6 +40,13 @@ Branch idea3-curvature-topology, folder idea3_topology. Run in the WSL env (see 
 - Untrained networks (18 at k = 25; 6 of them also at k = 10 and 50) and the noise control produced no cut at all.
 - Hand-made cuts: only 4 cut transitions with at least 10 links. Curvature AUC 0.95, 0.99, 0.97 (pulled apart) and 0.73 (stretched neck), length 0.74, 0.76, 0.72, 0.24. So the place test can detect an effect.
 - Hand-made cuts show no spike: this curvature cannot go far below about -0.8, so it cannot blow up as in true Ricci flow. Test 2 is therefore weak, and a failure there would partly reflect the measure.
+
+## Amendment 2026-12-17, after the seed-900 pilot and before any main run
+- Pilot finding: at k = 25 trained networks almost never disconnect the cloud. A few links between misplaced points keep one piece together, so only 1 of 6 networks at k = 25 had even 5 cut links. With the original outcome alone the answer would be "not testable".
+- Added outcome, now primary for PLACE: a link is TORN if its ends, neighbours at layer l, are 4 or more hops apart (or disconnected) at layer l+1. At 4 hops the two neighbourhoods no longer overlap or touch: a local pinch-off. The pilot has 10 or more torn links in at least one transition in all 6 datasets.
+- Tests 1a-1c apply to torn links unchanged. The matched random-noise step (same share of links lost) tore 0 to 0.4 links per transition in the 6 pilot networks, against 19 to 379 in the real steps, so tearing is not a noise effect and no AUC can be computed under noise. Torn counts under noise are reported next to the real ones.
+- Seen in the pilot, so not a blind prediction: link length beat curvature for torn links in 4 of 6 networks.
+- The original cut outcome is still scored and reported, with its "not testable" rule. TIMING is unchanged; bursts of tearing (10 or more torn links) are reported as a secondary event.
 
 Model rationale:
 - traits: binary, about 34,700 rows over 6 sets, balanced classes, no dates, no groups; each shape has only 2,000 training points, on purpose

@@ -1,6 +1,8 @@
 """Events and scores for one sequence of feature clouds (the same points at layer 0, 1, 2, ...).
 
 Cut edge: a kNN link at layer l whose two ends lie in different connected pieces at layer l+h (h = 1, 2).
+Torn link (added after the pilot, before the main runs): the ends are TORN_HOPS or more hops apart at layer l+h,
+disconnected included, i.e. their neighbourhoods neither overlap nor touch any more.
 Everything here looks at saved features only."""
 import numpy as np
 from sklearn.metrics import average_precision_score, roc_auc_score
@@ -9,6 +11,7 @@ from . import geometry as g
 
 MIN_EVENTS = 10       # cut links needed before a transition is scored
 LOOP_PERSISTENCE = 6  # hops; on the known shapes real loops last 10 or more, sampling noise 5 or less
+TORN_HOPS = 4
 MAX_DUPLICATES = 0.05
 # higher = more likely to be cut
 PREDICTORS = {"orc": lambda e: -e["orc"], "forman": lambda e: -e["forman"],
@@ -74,7 +77,7 @@ def measure(feats, y, k, with_loops=True, horizons=(1, 2)):
     for l, X in enumerate(feats):
         D = g.distances(X); A = g.knn_adjacency(D, k)
         e = g.edge_measures(D, A); comp = g.components(A)
-        G.append((e, comp, A))
+        G.append((e, comp, A, g.hops(A)))
         cross = y[e["i"]] != y[e["j"]]
         row = {"layer": l, "duplicates": g.duplicate_share(X), "pieces": int(comp.max() + 1), "cross_links": int(cross.sum())}
         for c in ("orc", "forman"):
@@ -96,10 +99,15 @@ def measure(feats, y, k, with_loops=True, horizons=(1, 2)):
             lost = B[e["i"], e["j"]] == 0
             row = {"layer": l, "horizon": h, "usable": ok, "lost_share": float(lost.mean()),
                    **score_links(e, cut, y[e["i"]] != y[e["j"]], lost)}
+            cross = y[e["i"]] != y[e["j"]]
+            torn = G[l + h][3][e["i"], e["j"]] >= TORN_HOPS
+            row.update({f"torn_{n}": v for n, v in score_links(e, torn, cross, lost).items()})
             if h == 1 and 0 < lost.sum() < len(lost):
                 N = noise_step(feats[l], G[l][2], k, 1 - lost.mean(), seed=l)
                 nc, nl = g.components(N), N.numpy()[e["i"], e["j"]] == 0
                 row["noise_cut"] = int((nc[e["i"]] != nc[e["j"]]).sum())
+                nt = g.hops(N)[e["i"], e["j"]] >= TORN_HOPS
+                row.update({f"noisetorn_{n}": v for n, v in score_links(e, nt, cross, nl).items()})
                 for n in ("orc", "length"):
                     v = PREDICTORS[n](e)
                     row[f"lostauc_{n}"] = roc_auc_score(lost, v)

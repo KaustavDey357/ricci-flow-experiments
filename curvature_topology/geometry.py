@@ -76,6 +76,10 @@ def components(A):
     return connected_components(csr_matrix(A.numpy()), directed=False)[1]
 
 
+def hops(A):
+    return shortest_path(csr_matrix(A.numpy()), unweighted=True, directed=False)
+
+
 def loops(X, k, landmarks=250, seed=0):
     """Persistent loops of one class: Rips on hop distances of its own kNN graph (as in Naitzat et al.).
 
