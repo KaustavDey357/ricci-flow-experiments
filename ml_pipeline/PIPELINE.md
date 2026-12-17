@@ -32,6 +32,8 @@ Design doc: https://claude.ai/artifact/6AWaWGnW14eqt7iVmhChze. Kaustav approved 
 - CORRECTION 2026-12-17 (told Kaustav the same day): only 16 + 16 = 32 of the 43 listed models have downloadable weights. All but Standard have robust accuracy of about 45 to 68%. With 15 and 16 robust models, 80% power needs |rho| of about 0.70 and 0.68, or 0.51 for both groups together.
 - CORRECTION 2026-12-17: the flow measure partials out two smoothing strengths (0.05 and 0.3) instead of one, because pure smoothing of another strength scored up to +-0.5 (check_smooth.py). Changed before any trained model was measured.
 
+- CORRECTION 2026-12-17: the primary measure is now `unique_excess` (semi-partial, same two smoothing strengths removed; fix from the Idea 1 study), because the fully partial form still gave pure smoothing sizeable values. Made after seeing the old measure on public models (+0.05 and +0.07 for two of them), before any comparison with robustness. All models are measured with the final form.
+
 ### Part B: controlled training
 - PreAct ResNet-18, 4 arms: standard, Gaussian noise (SD 0.1), PGD adversarial training at 4/255 and at 8/255. 30 epochs, same recipe, crops and flips in all arms. Pilot on seed 100, final seeds 0, 1, 2 (12 networks). Flow measured at 10 checkpoints.
 - Yes means: flow more negative under 8/255 than standard on all 3 seeds, by more than the seed-to-seed spread, with 4/255 in between.

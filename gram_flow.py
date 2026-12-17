@@ -55,7 +55,10 @@ def link_coefs(Ga, Gb, A, K, eps=(0.05, 0.3)):
     one, out = torch.ones_like(la), {}
     for name, cov in (("link", [one, la]), ("beyond", [one, la, la ** 2, *(ll(smoothed(Ga, A, e)) - la for e in eps)])):
         M = torch.stack(cov, 1); res = lambda v: v - M @ torch.linalg.lstsq(M, v[:, None]).solution[:, 0]
-        out[name] = pearson(res(k), res(dl))
+        rk, rd = res(k), res(dl); out[name] = pearson(rk, rd)
+    # MAIN MEASURE (fix from the Idea 1 study): curvature's unique share of the WHOLE length change (semi-partial), so
+    # that tiny leftovers of pure smoothing stay near zero instead of looking like strong flow.
+    out["unique"] = float((rk * rd).sum() / (rk.norm() * (dl - dl.mean()).norm()))
     return out
 
 

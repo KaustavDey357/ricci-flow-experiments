@@ -31,9 +31,14 @@ def grams(net, x):
 def run(name):
     t0 = time.time(); net = Zoo(name); rows, acc = [], []
     for r, ix, x, y in images():
-        t = time.time(); G, logits = grams(net, x); tf = time.time() - t
+        t = time.time(); saved = OUT / f"{name}_draw{r}_grams.npz"
+        if saved.exists():
+            z = np.load(saved); G, logits = list(torch.tensor(z["G"]).double()), torch.tensor(z["logits"])
+        else:
+            G, logits = grams(net, x)
+            np.savez_compressed(saved, G=torch.stack(G).float().numpy(), logits=logits.numpy(), ix=ix)
+        tf = time.time() - t
         acc.append(float((logits.argmax(1) == y).float().mean()))
-        np.savez_compressed(OUT / f"{name}_draw{r}_grams.npz", G=torch.stack(G).float().numpy(), logits=logits.numpy(), ix=ix)
         for k in (50, 20):
             for l in range(len(G) - 1):
                 rows.append(dict(draw=r, k=k, kind="approx_orc", layer=l + 1, **step(G[l], G[l + 1], k, y=y)))
@@ -41,7 +46,7 @@ def run(name):
             rows.append(dict(draw=r, k=50, kind="aug_forman", layer=l + 1, **step(G[l], G[l + 1], 50, kind="aug_forman", null=False)))
     json.dump(dict(name=name, clean=acc, mismatch=net.mismatch, forward_s=tf, total_s=time.time() - t0, rows=rows), open(OUT / f"{name}.tmp", "w"))
     (OUT / f"{name}.tmp").rename(OUT / f"{name}.json")
-    ex = np.mean([r["beyond_excess"] for r in rows if r["k"] == 50 and r["kind"] == "approx_orc"])
+    ex = np.mean([r["unique_excess"] for r in rows if r["k"] == 50 and r["kind"] == "approx_orc"])
     print(f"{name}: clean {np.mean(acc):.3f} flow {ex:+.3f} mismatch {net.mismatch} forward {tf:.0f}s total {time.time() - t0:.0f}s", flush=True)
 
 

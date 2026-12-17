@@ -22,5 +22,6 @@ for nm, h in (("pixels", x), ("random net block 5", f[6]), ("random net block 8"
         for es in S.values():
             M = torch.stack([one, la, la ** 2] + [ll(gf.smoothed(Ga, A, e)) - la for e in es], 1)
             res = lambda v: v - M @ torch.linalg.lstsq(M, v[:, None]).solution[:, 0]
-            r.append(fm.pearson(res(kk), res(dl)))
-        print(f"   {c:18s}", "  ".join(f"{n} {v:+.2f}" for n, v in zip(S, r)))
+            rk, rd = res(kk), res(dl); r.append(fm.pearson(rk, rd)); u = float((rk * rd).sum() / rk.norm() / (dl - dl.mean()).norm())
+            if len(es) == 2: uniq = u
+        print(f"   {c:18s}", "  ".join(f"{n} {v:+.2f}" for n, v in zip(S, r)), f"| unique {uniq:+.2f}")
