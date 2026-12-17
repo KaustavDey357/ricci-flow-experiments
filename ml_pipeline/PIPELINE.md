@@ -9,12 +9,13 @@ Branch idea3-curvature-topology, folder idea3_topology. Run in the WSL env (see 
 | 2 | EDA | done | classes balanced; measuring tools agree with the repo's code and a textbook loop algorithm; untrained networks never cut |
 | 3 | Problem definition | done | contract below, approved by Kaustav 2026-12-17 |
 | 4-8 | Cleaning, split, features, preprocessing | done | nothing to clean, nothing fitted; pixels divided by 255; held-out points separate |
-| 9-12 | Baselines, training, evaluation | todo | needs Gate B |
-| 13-16 | Error analysis, confirmation, wrap-up | todo | |
+| 9-12 | Baselines, training, evaluation | done | 90 of 90 networks, all usable; idea not supported by the rule fixed beforehand, see RESULTS.md |
+| 13-16 | Error analysis, final test, wrap-up | done / not needed | exploratory checks in RESULTS.md; official test images never opened; nothing is deployed |
 
 ## Approvals
 - Gate A: approved 2026-12-17
 - Gate B: approved 2026-12-17
+- Kaustav's words for both gates: "Go on" (thread, 2026-12-17). The official test set is not used in this study.
 
 ## Contract (step 3)
 - Question: does strongly negative curvature on a link at layer l tell us which links are cut at layer l+1 (place), and does a drop in the most negative curvature announce a layer where topology changes (timing)?
@@ -64,3 +65,4 @@ Model rationale:
 - Figure 04_split_sizes.png: Training points and the separate held-out points on which curvature and topology are measured. No point is in both.
 - Figure 02_handmade_cuts.png: Shapes we deform by hand, three draws each, to see whether the most negative curvature moves before a known cut. It does not: it sits near its floor (about -0.82), and the squash with no cut shows a bigger dip than either cut.
 - Figure 02_untrained_curvature.png: Most negative link curvatures in untrained networks (mean of 3, k=25). This is the layer-to-layer movement that appears with no learning at all.
+- Figure 12_results.png: Left: curvature and plain link length pick torn links about equally well (3 seeds, 4 network sizes). Right: topology changes follow curvature spikes clearly only for the linked rings. MNIST, CIFAR and touching spheres have almost no topology changes and are left out on the right.
