@@ -37,12 +37,14 @@ def make_heads(setting, d=512):
     return nn.ModuleDict({"cls": nn.Linear(d, 10), "proj": mlp(d, 512, 128)})
 
 
+@torch.autocast("cuda", enabled=False)
 def nt_xent(z, t=0.2):
     n = len(z) // 2; z = F.normalize(z.float(), dim=1)
     s = (z @ z.T / t).fill_diagonal_(-1e9)
     return F.cross_entropy(s, torch.cat([torch.arange(n, 2 * n), torch.arange(n)]).to(z.device))
 
 
+@torch.autocast("cuda", enabled=False)
 def vicreg(z):
     a, b = z.float().chunk(2); n, d = a.shape
     inv = F.mse_loss(a, b); var = cov = 0

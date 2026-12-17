@@ -1,0 +1,24 @@
+#!/bin/bash
+# Settings trials (seed 100), selection, then 3 untrained + 30 final networks. Safe to start again at any time:
+# finished runs are skipped and an interrupted run continues from its last checkpoint. One GPU turn per run.
+cd "$(dirname "$0")/../.."; R=~/objective_flows_runs; mkdir -p $R; P=~/projects/Ricci-Flow_Feature-Geometry/.venv/bin/python
+exec 9>$R/.driver.lock; flock -n 9 || { echo "driver already running"; exit 0; }
+export OMP_NUM_THREADS=2 MKL_NUM_THREADS=2 PYTHONDONTWRITEBYTECODE=1
+run() { # done-file, then train.py arguments; three tries, then move on and say so
+  local f=$1; shift
+  for try in 1 2 3; do
+    [ -f "$f" ] && return 0
+    flock ~/.ricciflow_gpu.lock nice -n 5 $P -u experiments/objective_flows/train.py "$@" 9>&-; sleep 10
+  done
+  [ -f "$f" ] || echo "RUN FAILED 3 TIMES: $*"
+}
+echo "### driver started $(date)"
+for lr in 0.1 0.03 0.3; do for s in ce simclr vicreg ae reg; do
+  run $R/tuning/$s/lr${lr}_seed100/done.json --setting $s --seed 100 --lr $lr --epochs 15 --no_flow --out $R/tuning
+done; done
+[ -f $R/selected_lr.json ] || $P experiments/objective_flows/select_lr.py $R || { echo "SELECTION FAILED"; exit 1; }
+for seed in 0 1 2; do for s in untrained ce simclr vicreg ae reg ce_randlab simclr_randpair mix50 mix25 mix75; do
+  lr=$($P -c "import json,sys;print(json.load(open(sys.argv[1]))[sys.argv[2]])" $R/selected_lr.json $s)
+  run $R/final/$s/seed$seed/done.json --setting $s --seed $seed --lr $lr --epochs 50 --out $R/final
+done; done
+echo "### ALL RUNS FINISHED $(ls $R/final/*/seed*/done.json | wc -l) of 33 $(date)"

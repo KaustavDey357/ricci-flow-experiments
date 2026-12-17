@@ -8,11 +8,28 @@ import data
 
 @torch.no_grad()
 def clouds(net, X, pool, dev):
-    parts = []
-    for b in X.split(250):
-        with torch.autocast("cuda", torch.float16, enabled=dev == "cuda"):
-            parts.append([c.float().cpu() for c in net.clouds(data.normalise(b.to(dev)), pool)])
-    return [torch.cat(p) for p in zip(*parts)]
+    """Feature clouds of every layer. Full activations are collected one layer at a time and reduced at once,
+    so neither the GPU nor the shared WSL memory ever holds more than one wide layer."""
+    def run(keep):
+        out = []
+        for b in X.split(250):
+            with torch.autocast("cuda", torch.float16, enabled=dev == "cuda"):
+                out.append([c.float() for i, c in enumerate(net.clouds(data.normalise(b.to(dev)), pool)) if i in keep])
+        return [isometric(torch.cat(q), dev).cpu() for q in zip(*out)]
+    n = len(net.LAYERS)
+    return run(range(n)) if pool == "gap" else [run([i])[0] for i in range(n)]
+
+
+@torch.no_grad()
+def isometric(h, dev):
+    """Wide clouds (full activations, 65,536 numbers per image) rewritten in at most n coordinates with exactly the same
+    distances. Noise, smoothing and every measure only mix points, so nothing changes except memory."""
+    if h.shape[1] <= len(h): return h
+    h = h - h.mean(0, keepdim=True); G = torch.zeros(len(h), len(h), dtype=torch.float64, device=dev)
+    for p in h.split(8192, 1):
+        p = p.to(dev).double(); G += p @ p.T
+    w, U = torch.linalg.eigh(G); keep = w > w[-1] * 1e-12
+    return (U[:, keep] * w[keep].sqrt()).float()
 
 
 @torch.no_grad()

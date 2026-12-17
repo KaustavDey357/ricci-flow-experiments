@@ -136,7 +136,7 @@ def link_coefs(a, b, A):
     """Correlation over links between curvature and log length change. Ricci flow predicts negative.
     'link': current length partialled out. 'beyond': also the change plain smoothing would cause."""
     i, j = torch.where(torch.triu(A) > 0)
-    ll = lambda h: torch.log((h[i].double() - h[j].double()).norm(dim=1) + 1e-12)
+    ll = lambda h: torch.log(sq_dists(h)[i, j].sqrt() + 1e-12)     # no per-link copies of wide features
     la, dl, K = ll(a), ll(b) - ll(a), edge_curvature(A)[i, j].double()
     one, out = torch.ones_like(la), {}
     for name, cov in (("link", [one, la]), ("beyond", [one, la, la ** 2, ll(smooth(a, A, 0.3)) - la])):
