@@ -143,6 +143,12 @@ def link_coefs(a, b, A):
         M = torch.stack(cov, 1)
         res = lambda v: v - M @ torch.linalg.lstsq(M, v[:, None]).solution[:, 0]
         out[name] = pearson(res(K), res(dl))
+    # MAIN MEASURE. Two smoothing strengths removed, and scored against the WHOLE length change (semi-partial), so
+    # tiny leftovers of pure smoothing stay near zero instead of looking like strong flow (02c_smoothing_check.py).
+    M = torch.stack([one, la, la ** 2] + [ll(smooth(a, A, e)) - la for e in (0.05, 0.3)], 1)
+    res = lambda v: v - M @ torch.linalg.lstsq(M, v[:, None]).solution[:, 0]
+    rk, rd, full = res(K), res(dl), (dl - dl.mean()).norm()
+    out["unique"] = float((rk * rd).sum() / (rk.norm() * full)) if float(full) > 1e-12 else float("nan")
     return out
 
 

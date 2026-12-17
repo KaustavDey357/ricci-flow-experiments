@@ -22,7 +22,7 @@ marimo is not installed in the project environment, so steps are plain scripts w
 ## Contract
 - Question: does each training loss leave its own layerwise flow, beyond what matched random noise gives?
 - Unit: one trained network (setting x seed). Seeds: 100 for tuning, 0/1/2 final.
-- Primary measure: link-length coefficient with current length and plain smoothing partialled out (`beyond` in flow_metrics.step_test), minus the matched-noise value of the same layer; k = 2.5% of 2,000 points. The paper's hop-distance coefficient is secondary: it missed a planted curvature flow (02b_power_check.py).
+- Primary measure: `unique` in flow_metrics.step_test (share of the link-length change that only curvature explains, with current length and smoothing at 0.05 and 0.3 removed; semi-partial), minus the matched-noise value of the same layer; k = 2.5% of 2,000 points. Checks: 02b_power_check.py, 02c_smoothing_check.py. The paper's hop-distance coefficient and plain link length are secondary.
 - Validation: first 10% of default_rng(0).permutation(50,000), as in the other project studies. Official test used once.
 
 ## Figures

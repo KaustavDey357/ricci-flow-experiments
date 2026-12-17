@@ -43,17 +43,17 @@ for net in range(3):
         rows.append(dict(net=net, layer=l, kind="untrained network step", eps=0, **fm.step_test(F_[l], F_[l + 1], k)))
     for l in (1, 5, 9):
         for kind in ("curvature flow", "reversed", "shuffled curvature", "smoothing", "noise"):
-            for eps in (0.3, 1.0):
+            for eps in (0.2, 1.0):
                 rows.append(dict(net=net, layer=l, kind=kind, eps=eps, **fm.step_test(F_[l], planted(F_[l], kind, eps, k, net), k)))
     print("network", net, "done", flush=True)
 R = pd.DataFrame(rows); R.to_csv(STATE / "power_check.csv", index=False)
 pd.set_option("display.width", 220); pd.set_option("display.max_columns", 30)
-cols = ["kept", "hop", "hop_excess", "link", "link_excess", "beyond", "beyond_excess"]
+cols = ["kept", "hop", "hop_excess", "link", "link_excess", "unique", "unique_excess"]
 print(R.groupby(["kind", "eps"])[cols].mean().round(2).to_string())
-print(R.groupby(["kind", "eps"])[["hop_excess", "link_excess", "beyond_excess"]].agg(["min", "max"]).round(2).to_string())
+print(R.groupby(["kind", "eps"])[["hop_excess", "link_excess", "unique_excess"]].agg(["min", "max"]).round(2).to_string())
 kinds = ["curvature flow", "reversed", "shuffled curvature", "smoothing", "noise", "untrained network step"]
 fig, ax = plt.subplots(1, 3, figsize=(14, 4), sharey=True)
-for a, (c, t) in zip(ax, (("hop_excess", "paper's hop-distance measure"), ("link_excess", "link length"), ("beyond_excess", "link length, smoothing removed"))):
+for a, (c, t) in zip(ax, (("hop_excess", "paper's hop-distance measure"), ("link_excess", "link length"), ("unique_excess", "link length, share unique to curvature"))):
     for i, q in enumerate(kinds):
         v = R[R.kind == q][c]; a.plot(v, np.full(len(v), i) + np.linspace(-.2, .2, len(v)), "o", ms=3, alpha=.6); a.plot(v.mean(), i, "k|", ms=18)
     a.axvline(0, color="gray", lw=.8); a.set_title(t); a.set_xlabel("value minus matched noise")
