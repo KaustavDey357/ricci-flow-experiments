@@ -19,7 +19,7 @@ def sweep_running():
         log("could not check the other run, waiting:", repr(e)); return True
 
 def run(setting, kind, lam, seed, stage):
-    path = OUT / stage / setting / (kind if stage == "final" else f"{kind}_lam{lam}") / f"seed{seed}.json"
+    path = OUT / stage / setting / (kind if stage != "tune" else f"{kind}_lam{lam}") / f"seed{seed}.json"
     for attempt in range(3):
         if path.exists():
             return
@@ -33,11 +33,11 @@ def run(setting, kind, lam, seed, stage):
                 continue_wait = False
                 log("start", stage, setting, kind, lam, "seed", seed)
                 cmd = [sys.executable, str(HERE / "train.py"), "--data", DATA, "--out", str(path), "--setting", setting, "--kind", kind, "--lam", str(lam), "--seed", str(seed)]
-                r = subprocess.run(cmd + (["--save_weights"] if stage == "final" else []))
+                r = subprocess.run(cmd + (["--save_weights"] if stage != "tune" else []))
                 log("end, exit code", r.returncode)
         time.sleep(300 if continue_wait else 5)  # give waiting studies a chance to take the lock
 
-def best(setting, kind):
+def best(setting, kind, LAMS=LAMS):
     s = {}
     for lam in LAMS:
         p = OUT / "tune" / setting / f"{kind}_lam{lam}" / "seed100.json"
@@ -48,6 +48,22 @@ def best(setting, kind):
         raise SystemExit(f"tuning incomplete for {setting} {kind}: {missing}")
     lam = max(s, key=s.get); log("chosen", setting, kind, lam, s); return lam
 
+def confirm():
+    """Follow-up on 40% wrong labels: new seeds 3-5, standard regularizers, shared-neighbour control."""
+    st, grid = "noise40", {"ricci": [30.0], "shared": [1.0, 10.0, 30.0], "smooth": [0.1, 0.2, 0.4], "mixup": [0.2, 0.5, 1.0], "decay": [1e-3, 2e-3, 4e-3]}
+    for k, lams in grid.items():
+        for lam in lams:
+            run(st, k, lam, 100, "tune")
+    grid["ricci"] = LAMS + [30.0]
+    chosen = {"ce": 0.0, "random": 0.1, "keep": 0.1, **{k: best(st, k, v) for k, v in grid.items()}}  # random, keep: from stage 1
+    (OUT / "chosen_confirm.json").write_text(json.dumps(chosen))
+    for seed in (3, 4, 5):
+        for k, lam in chosen.items():
+            run(st, k, lam, seed, "confirm")
+    log("CONFIRMATION COMPLETE")
+
+if len(sys.argv) > 2 and sys.argv[2] == "confirm":
+    confirm(); raise SystemExit
 for st in SETTINGS:
     for lam in LAMS:
         for k in KINDS:

@@ -10,6 +10,7 @@ kind = ricci   the real target
        anti    sign flipped: old length * (1 + step * curvature)
        random  the same curvature values, shuffled over the links
        keep    curvature 0: every link keeps its relative length
+       shared  number of shared neighbours instead of curvature, rescaled to the curvature's mean and spread
 """
 import torch
 import torch.nn.functional as F
@@ -44,6 +45,9 @@ def step_loss(h0, h1, k, step, kind="ricci", generator=None):
         kappa = approx_ollivier(a)[i, j]
         d0 = (h0[i] - h0[j]).norm(dim=1)
         used = {"ricci": kappa, "anti": -kappa, "keep": torch.zeros_like(kappa)}.get(kind)
+        if kind == "shared":
+            n = (a @ a)[i, j]
+            used = (n - n.mean()) / n.std().clamp(min=1e-6) * kappa.std() + kappa.mean()
         if used is None:
             assert kind == "random", kind
             used = kappa[torch.randperm(len(kappa), device=kappa.device, generator=generator)]

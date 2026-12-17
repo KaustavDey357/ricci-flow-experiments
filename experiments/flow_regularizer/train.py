@@ -63,7 +63,8 @@ def main():
     p = argparse.ArgumentParser()
     p.add_argument("--data", required=True); p.add_argument("--out", required=True)
     p.add_argument("--setting", choices=SETTINGS, required=True)
-    p.add_argument("--kind", choices=["ce", "ricci", "anti", "random", "keep"], required=True)
+    p.add_argument("--kind", choices=["ce", "ricci", "anti", "random", "keep", "shared", "smooth", "mixup", "decay"], required=True)
+    # lam: flow strength, or the smoothing amount / mixup alpha / weight decay for smooth, mixup, decay
     p.add_argument("--lam", type=float, default=0.0); p.add_argument("--seed", type=int, required=True)
     p.add_argument("--step_size", type=float, default=0.5); p.add_argument("--k", type=int, default=10)
     p.add_argument("--first_block", type=int, default=4); p.add_argument("--every", type=int, default=4)
@@ -95,7 +96,10 @@ def main():
     model = ResNet18().to(dev).to(memory_format=torch.channels_last)
     g = torch.Generator(dev).manual_seed(5000 + a.seed)         # same batches and crops for every arm
     shuffle = torch.Generator(dev).manual_seed(9000 + a.seed)   # only used by the random target
-    opt = torch.optim.SGD(model.parameters(), lr=a.lr, momentum=0.9, nesterov=True, weight_decay=a.wd)
+    is_flow = a.kind in ("ricci", "anti", "random", "keep", "shared")
+    smooth, wd = (a.lam if a.kind == "smooth" else 0.0), (a.lam if a.kind == "decay" else a.wd)
+    beta = np.random.default_rng(7000 + a.seed)
+    opt = torch.optim.SGD(model.parameters(), lr=a.lr, momentum=0.9, nesterov=True, weight_decay=wd)
     warm = max(1, steps // 20)
     sched = torch.optim.lr_scheduler.LambdaLR(opt, lambda t: (t + 1) / warm if t < warm else 0.5 * (1 + np.cos(np.pi * (t - warm) / (steps - warm))))
     body = [q for n, q in model.named_parameters() if not n.startswith("head")]
@@ -105,11 +109,15 @@ def main():
             order = torch.randperm(len(ytr), generator=g, device=dev)
         idx, order = order[:a.batch], order[a.batch:]
         x = norm(augment(Xtr[idx].float() / 255, g))
-        use = a.kind != "ce" and t % a.every == 0
+        use = is_flow and t % a.every == 0
+        if a.kind == "mixup":  # the batch is already in random order, so reversing it pairs images at random
+            w = float(beta.beta(a.lam, a.lam)); x = (w * x + (1 - w) * x.flip(0)).to(memory_format=torch.channels_last)
         with amp():
             o = model(x, features=use)
         o, feats = o if use else (o, None)
-        ce = F.cross_entropy(o.float(), ytr[idx])
+        ce = F.cross_entropy(o.float(), ytr[idx], label_smoothing=smooth)
+        if a.kind == "mixup":
+            ce = w * ce + (1 - w) * F.cross_entropy(o.float(), ytr[idx].flip(0))
         opt.zero_grad()
         ce.backward(retain_graph=use)
         if use:

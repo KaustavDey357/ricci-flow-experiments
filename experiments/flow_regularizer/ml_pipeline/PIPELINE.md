@@ -82,6 +82,13 @@ Model rationale:
 - link_check.py: in cross-entropy networks trained on wrong labels, curvature picks out links between images of the same true class (AUC 0.68, 0.73, 0.83 at blocks 5, 6, 7). Link length does not (0.51, 0.42, 0.40) and explains 4-11% of the curvature. This is a plausible reason the sign matters; it does not prove it.
 - Not yet tested: fresh seeds, standard regularizers (label smoothing, mixup, stronger weight decay), strengths above 10, and whether a plain count of shared neighbours does the same as curvature.
 
+## Follow-up check (approved by Kaustav 2026-12-17, 21:49 IST; 37 runs)
+- Setting: 40% wrong labels only. New seeds 3, 4, 5 for every arm. Stage 2 is still not approved.
+- Tuning on seed 100 (13 runs): ricci 30 in addition to 0.1, 1, 10; shared neighbours 1, 10, 30; label smoothing 0.1, 0.2, 0.4; mixup alpha 0.2, 0.5, 1; weight decay 1e-3, 2e-3, 4e-3. random and keep stay at 0.1 from stage 1.
+- Final (24 runs): cross-entropy, ricci, random, keep, shared, label smoothing, mixup, weight decay.
+- shared: the curvature is replaced by the number of shared neighbours, rescaled to the curvature's mean and spread.
+- Fixed before running: curvature is needed only if ricci beats cross-entropy, random, keep and shared on all 3 new seeds. It is useful only if it also beats the best standard regularizer on average. Measure: final accuracy on the 5,000 held-back images.
+
 ## Official test images
 Scored once, at the end, for the final seeds only. Never used for tuning or for the go rule.
 
