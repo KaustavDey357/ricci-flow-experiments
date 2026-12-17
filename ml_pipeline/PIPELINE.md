@@ -5,13 +5,15 @@
 |---|------|--------|--------|
 | 1 | Data inspection | done | CIFAR-10: 50,000 + 10,000 images, 10 balanced classes, no exact duplicates, none shared by the two files. RobustBench CIFAR-10 Linf: 99 models |
 | 2 | EDA | done | raw layer Ricci coefficient of untrained PreAct ResNet-18 is -0.485, random noise without a network -0.447 (k=50): the raw value is not evidence of flow |
-| 3 | Problem definition | done, awaiting approval | contract below |
-| 4-8 | Cleaning, engineering, split, features, preprocessing | todo | rules below |
+| 3 | Problem definition | done | contract below, approved by Kaustav 2026-12-17 |
+| 4-8 | Cleaning, engineering, split, features, preprocessing | done | no cleaning needed; 45,000 training and 5,000 validation images, none shared; pixels / 255, nothing fitted |
 | 9-12 | Baselines, training, tuning, evaluation | todo | |
 | 13-16 | Error analysis, final test, deployment (not needed), wrap-up | todo | |
 
 ## Approvals
-Gate A: pending. Gate B: pending. Design doc: https://claude.ai/artifact/6AWaWGnW14eqt7iVmhChze
+Design doc: https://claude.ai/artifact/6AWaWGnW14eqt7iVmhChze. Kaustav approved the whole design (downloads, measuring the public models on 2,000 official images, the split and the 12 training runs) on 2026-12-17 (thread message "Do it").
+- Gate A: approved 2026-12-17
+- Gate B: approved 2026-12-17
 
 ## Contract (step 3)
 - Questions: (1) across public models, does stronger flow go with higher robust accuracy once clean accuracy is held fixed? (2) does adversarial training make the flow stronger? (3) are images with weak local flow easier to attack? (4) do robust networks have a smoother pullback metric?
@@ -26,6 +28,9 @@ Gate A: pending. Gate B: pending. Design doc: https://claude.ai/artifact/6AWaWGn
 - Main test: partial Spearman correlation given clean accuracy, models with robust accuracy above 5% only (19 and 21), so that the few non-robust ones cannot create the result; all models as a secondary view.
 - Power: 80% for |rho| of about 0.63 and 0.60 per family, 0.45 for both together. Weaker links can be missed.
 - Caveat: models share recipes and extra data, so they are not fully independent; association only.
+
+- CORRECTION 2026-12-17 (told Kaustav the same day): only 16 + 16 = 32 of the 43 listed models have downloadable weights. All but Standard have robust accuracy of about 45 to 68%. With 15 and 16 robust models, 80% power needs |rho| of about 0.70 and 0.68, or 0.51 for both groups together.
+- CORRECTION 2026-12-17: the flow measure partials out two smoothing strengths (0.05 and 0.3) instead of one, because pure smoothing of another strength scored up to +-0.5 (check_smooth.py). Changed before any trained model was measured.
 
 ### Part B: controlled training
 - PreAct ResNet-18, 4 arms: standard, Gaussian noise (SD 0.1), PGD adversarial training at 4/255 and at 8/255. 30 epochs, same recipe, crops and flips in all arms. Pilot on seed 100, final seeds 0, 1, 2 (12 networks). Flow measured at 10 checkpoints.
@@ -66,3 +71,5 @@ Model rationale:
 - Figure 02_correlations.png: Strongest correlation with label: pixel_std (0.13); anything above 0.95 is a leakage suspect.
 - Figure 02_robustbench_models.png: Public models in the architecture families considered. Only a few have near-zero robustness, so a correlation over all models could rest on those few; the main analysis therefore leaves them out.
 - Figure 02_untrained_flow.png: Layer Ricci coefficient of an untrained PreAct ResNet-18 against a null that only adds random noise to the same points; bars are SD over 3 networks and 2 image draws. A negative coefficient appears without any learning, so the study has to use the difference from the null.
+- Figure 04_split_sizes.png: Images per class after the shared 90/10 split. Every class keeps at least 450 validation images, enough for two separate sets of 1,000 balanced images for the flow measurement.
+- Figure 08_noise_arm.png: Training images as the standard arm sees them (top) and with the Gaussian noise of the noise arm, SD 0.1 (bottom). The objects stay recognisable, so the task is unchanged.
