@@ -6,7 +6,7 @@
 | 2 EDA | done | 3 figures, explained at the bottom |
 | 3 Problem definition | done | contract below |
 | 4-8 Preparation | done | 45,000 train / 5,000 validation, class-balanced; label noise and 10% subset made from the training part only |
-| 9-12 Baselines, training, tuning, evaluation | todo | |
+| 9-12 Baselines, training, tuning, evaluation | stage 1 done 2026-12-17 | go rule passed with 40% wrong labels, failed with 10% of the data |
 | 13-14 Error analysis, official test images | todo | |
 | 15-16 | not applicable | research experiment, nothing is deployed |
 
@@ -65,6 +65,23 @@ Model rationale:
 - The random target draws a fresh shuffle every time it is used.
 - The go rule is judged on the 5,000 held-back images, which also chose the strengths (on a different seed).
 
+## Stage 1 result (validation images, 54 of 54 runs, summarize.py)
+| final accuracy, mean of seeds 0-2 | 40% wrong labels | 10% of the data |
+|---|---|---|
+| cross-entropy | 76.15 | 79.77 |
+| ricci | 78.53 | 78.91 |
+| anti | 76.09 | 79.55 |
+| random | 76.73 | 79.21 |
+| keep | 76.60 | 79.59 |
+
+- 40% wrong labels: ricci is ahead on all 3 seeds of cross-entropy (+2.39 +- 0.61), anti (+2.44 +- 1.19), random (+1.80 +- 2.81) and keep (+1.93 +- 2.41). The last two intervals (95%) include zero. Go rule passed.
+- 10% of the data: ricci is behind all four on every seed (-0.86 +- 0.60 against cross-entropy).
+- The gain is less late overfitting, not a better best point: peak accuracy during training is 81.5 for ricci against 82.0 for cross-entropy, and it fits 23.7% of the wrong labels against 30.3%.
+- Calibration error is worse with wrong labels (19.5 against 15.6); attack accuracy differences are within noise.
+- Strength: ricci chose 10, the top of the range, while the controls chose 0.1. At strength 10 on the tuning seed the controls fall to 70-73 while ricci reaches 76.9; at strength 1 ricci is at 73.5, below cross-entropy-like levels, so its response to strength is not smooth.
+- link_check.py: in cross-entropy networks trained on wrong labels, curvature picks out links between images of the same true class (AUC 0.68, 0.73, 0.83 at blocks 5, 6, 7). Link length does not (0.51, 0.42, 0.40) and explains 4-11% of the curvature. This is a plausible reason the sign matters; it does not prove it.
+- Not yet tested: fresh seeds, standard regularizers (label smoothing, mixup, stronger weight decay), strengths above 10, and whether a plain count of shared neighbours does the same as curvature.
+
 ## Official test images
 Scored once, at the end, for the final seeds only. Never used for tuning or for the go rule.
 
@@ -79,3 +96,4 @@ Scored once, at the end, for the final seeds only. Never used for tuning or for 
 - Figure 02_brightness.png: Average brightness per class. Planes and ships are brighter, but the ranges overlap heavily, so brightness alone cannot solve the task.
 - Figure 02_target_balance.png: Every class has between 5,000 and 5,000 training images, so plain accuracy is fair and guessing scores 10%.
 - Figure 04_splits_and_noise.png: 45,000 images train and 5,000 are held back for tuning. Wrong labels are spread evenly over the other nine classes; validation labels stay correct.
+- Figure 12_stage1.png: Dots are seeds, bars are means. With 40% wrong labels the Ricci target ends about 2 points higher on every seed, but its best point during training is no higher: it loses less accuracy late, when the network starts to memorise wrong labels. With 10% of the data it is slightly worse than cross-entropy.
