@@ -8,7 +8,7 @@
 | 3 | Problem definition | done | contract below, approved by Kaustav 2026-12-17 |
 | 4-8 | Cleaning, engineering, split, features, preprocessing | done | no cleaning needed; 45,000 training and 5,000 validation images, none shared; pixels / 255, nothing fitted |
 | 9-12 | Baselines, training, tuning, evaluation | done | 12 networks and 32 public models; no tuning; results above, validation images only |
-| 13-16 | Error analysis, final test, deployment (not needed), wrap-up | in progress | per-image analysis done (Part C); official scoring waits for Gate C |
+| 13-16 | Error analysis, final test, deployment (not needed), wrap-up | done | per-image analysis (Part C); official scoring done once; nothing is deployed, so no monitoring plan |
 
 ## Approvals
 Design doc: https://claude.ai/artifact/6AWaWGnW14eqt7iVmhChze. Kaustav approved the whole design (downloads, measuring the public models on 2,000 official images, the split and the 12 training runs) on 2026-12-17 (thread message "Do it").
@@ -77,6 +77,8 @@ Model rationale:
 
 ## Sharing the GPU
 - Start no GPU work until first_round.py has ended. Then wrap every single training run in `flock ~/.ricciflow_gpu.lock <command>` in WSL, one run at a time, releasing the lock between runs so the studies alternate.
+
+- Step 14 final test: 12 networks scored once on 2026-12-19, results/official/; 3-seed means clean / PGD-20 4/255 / PGD-20 8/255: standard 93.5/0.1/0.0, noise 87.1/32.3/4.3, adv4 88.1/66.0/36.2, adv8 81.3/67.2/49.2; within 1.5 points of validation
 
 ## Figures
 - Figure 01_missingness.png: No column has missing values.
