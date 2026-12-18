@@ -7,8 +7,8 @@
 | 2 | EDA | done | raw layer Ricci coefficient of untrained PreAct ResNet-18 is -0.485, random noise without a network -0.447 (k=50): the raw value is not evidence of flow |
 | 3 | Problem definition | done | contract below, approved by Kaustav 2026-12-17 |
 | 4-8 | Cleaning, engineering, split, features, preprocessing | done | no cleaning needed; 45,000 training and 5,000 validation images, none shared; pixels / 255, nothing fitted |
-| 9-12 | Baselines, training, tuning, evaluation | todo | |
-| 13-16 | Error analysis, final test, deployment (not needed), wrap-up | todo | |
+| 9-12 | Baselines, training, tuning, evaluation | done | 12 networks and 32 public models; no tuning; results above, validation images only |
+| 13-16 | Error analysis, final test, deployment (not needed), wrap-up | in progress | per-image analysis done (Part C); official scoring waits for Gate C |
 
 ## Approvals
 Design doc: https://claude.ai/artifact/6AWaWGnW14eqt7iVmhChze. Kaustav approved the whole design (downloads, measuring the public models on 2,000 official images, the split and the 12 training runs) on 2026-12-17 (thread message "Do it").
@@ -47,6 +47,9 @@ Design doc: https://claude.ai/artifact/6AWaWGnW14eqt7iVmhChze. Kaustav approved 
 - Smallest PGD-20 attack size that fools the network, from a grid of 1 to 16 /255, on 1,000 correctly classified images; rank correlation with local flow, given logit margin and neighbour purity.
 - Local flow of one image is noisy; its agreement across two neighbour samples is reported first. If it is below 0.5, Part C is called inconclusive.
 
+- RESULT Part C (2026-12-18, results/part_c.csv): little. Given margin and neighbour purity, stronger local flow vs attack size: standard +0.10 to +0.17, noise +0.07 to +0.12, 4/255 -0.05 to -0.02, 8/255 -0.12 to -0.08, robust public -0.07 to -0.04. Margin alone: 0.83 to 0.88 except in standard networks. The 0.8 agreement between context sets is optimistic (they share two thirds of their images).
+- Shuffled-layer control, 4 public models (results/shuffled.txt): true order +0.080/-0.087/-0.003/+0.079, shuffled +0.028/-0.043/-0.004/-0.002.
+
 ### Part D: pullback metric, on Part B networks
 - 200 images: size of the input-to-feature Jacobian and its relative change over a 1/255 step. ReLU networks have jumps, so no exact curvature is claimed.
 
@@ -84,3 +87,4 @@ Model rationale:
 - Figure 08_noise_arm.png: Training images as the standard arm sees them (top) and with the Gaussian noise of the noise arm, SD 0.1 (bottom). The objects stay recognisable, so the task is unchanged.
 - Figure 12_public_models.png: Flow strength against published robust accuracy for 32 public models. The expected link (robust models further left) does not repeat across the two architecture groups, and the one non-robust model has the strongest flow.
 - Figure 12_controlled_training.png: Left: flow during training, mean and SD over seeds. Right: flow and robust accuracy of each finished network. Standard training ends with the strongest flow and no robustness; stronger adversarial training ends with flow near zero.
+- Figure 13_single_images.png: For each network, whether images with stronger local flow need a larger attack, once confidence margin and neighbour purity are held fixed. Bars are 95% bootstrap intervals; zero means no extra information.
