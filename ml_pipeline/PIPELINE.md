@@ -14,6 +14,8 @@
 Design doc: https://claude.ai/artifact/6AWaWGnW14eqt7iVmhChze. Kaustav approved the whole design (downloads, measuring the public models on 2,000 official images, the split and the 12 training runs) on 2026-12-17 (thread message "Do it").
 - Gate A: approved 2026-12-17
 - Gate B: approved 2026-12-17
+- Gate C: approved 2026-12-19
+(Gate C: Kaustav's message of 2026-12-18 18:39 UTC, "start the remaining tests", in answer to the request to score the 12 networks once on the official images.)
 
 ## Contract (step 3)
 - Questions: (1) across public models, does stronger flow go with higher robust accuracy once clean accuracy is held fixed? (2) does adversarial training make the flow stronger? (3) are images with weak local flow easier to attack? (4) do robust networks have a smoother pullback metric?
