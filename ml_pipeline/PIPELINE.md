@@ -40,12 +40,17 @@ Design doc: https://claude.ai/artifact/6AWaWGnW14eqt7iVmhChze. Kaustav approved 
 - PreAct ResNet-18, 4 arms: standard, Gaussian noise (SD 0.1), PGD adversarial training at 4/255 and at 8/255. 30 epochs, same recipe, crops and flips in all arms. Pilot on seed 100, final seeds 0, 1, 2 (12 networks). Flow measured at 10 checkpoints.
 - Yes means: flow more negative under 8/255 than standard on all 3 seeds, by more than the seed-to-seed spread, with 4/255 in between.
 
+- RESULT Part B (2026-12-18, 12 networks, 3 seeds, validation images): NO, the reverse. Flow at the end of training: standard -0.117, noise -0.067, adversarial 4/255 -0.037, adversarial 8/255 +0.005 (seed SD 0.005 to 0.011). Weaker than standard on all 3 seeds in every arm, also with k=20 and augmented Forman. Accuracy under PGD-20 at 8/255: 0.0, 4.1, 37.3, 50.7%. Part of the gap is class separation (8/255 networks separate classes less), but against standard networks at an equal-separation checkpoint the 8/255 flow is still weaker on all 3 seeds (exploratory check).
+- The paper's raw coefficient points the other way (standard -0.405, 8/255 -0.447), but after subtracting its noise level it agrees with the main measure (-0.005 vs +0.044).
+
 ### Part C: per image, on Part B networks and 4 public models
 - Smallest PGD-20 attack size that fools the network, from a grid of 1 to 16 /255, on 1,000 correctly classified images; rank correlation with local flow, given logit margin and neighbour purity.
 - Local flow of one image is noisy; its agreement across two neighbour samples is reported first. If it is below 0.5, Part C is called inconclusive.
 
 ### Part D: pullback metric, on Part B networks
 - 200 images: size of the input-to-feature Jacobian and its relative change over a 1/255 step. ReLU networks have jumps, so no exact curvature is claimed.
+
+- RESULT Part D (2026-12-18): yes. Jacobian size relative to feature spread: standard 8.25, noise 1.86, 4/255 1.29, 8/255 1.02; change over a 1/255 step 0.55 vs 0.12 to 0.14. Same order on all seeds for the Jacobian.
 
 ### Reasons to stop
 - The flow measure varies no more between models than between image draws, or a smoothing-only control explains it: report as a null.
