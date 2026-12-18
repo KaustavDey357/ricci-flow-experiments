@@ -33,6 +33,8 @@ Choices fixed on 2026-12-17 before any training:
 ## Running
 - GPU: wrap each single training run in WSL as `flock ~/.ricciflow_gpu.lock <command>`, one run per lock hold, so the parallel studies alternate. Start only after first_round.py has ended. 2 CPU threads.
 
+- Launch the driver (run_all.sh) with PowerShell Invoke-CimMethod Win32_Process Create, so it does not belong to the Claude app: an app update on 2026-12-18 was followed by WSL stopping and killing the runs.
+
 ## Contract
 - Question: does each training loss leave its own layerwise flow, beyond what matched random noise gives?
 - Unit: one trained network (setting x seed). Seeds: 100 for tuning, 0/1/2 final.
