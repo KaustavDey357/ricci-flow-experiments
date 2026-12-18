@@ -33,7 +33,7 @@ Choices fixed on 2026-12-17 before any training:
 ## Running
 - GPU: wrap each single training run in WSL as `flock ~/.ricciflow_gpu.lock <command>`, one run per lock hold, so the parallel studies alternate. Start only after first_round.py has ended. 2 CPU threads.
 
-- Launch the driver (run_all.sh) with PowerShell Invoke-CimMethod Win32_Process Create, so it does not belong to the Claude app: an app update on 2026-12-18 was followed by WSL stopping and killing the runs.
+- Start or resume: start.ps1 (runs run_all.sh outside the Claude app, because an app update on 2026-12-18 was followed by WSL stopping). Stop cleanly: stop.sh (stops only Idea 1). Kaustav confirmed on 2026-12-19 that the manual kill of 2026-12-18 was not intended and asked to resume.
 
 ## Contract
 - Question: does each training loss leave its own layerwise flow, beyond what matched random noise gives?
