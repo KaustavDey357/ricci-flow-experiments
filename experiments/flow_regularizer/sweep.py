@@ -62,6 +62,18 @@ def confirm():
             run(st, k, lam, seed, "confirm")
     log("CONFIRMATION COMPLETE")
 
+def combine():
+    """Does the Ricci target add anything on top of mixup (alpha 1)? Same seeds and mixes as the mixup runs."""
+    st, k, lams = "noise40", "mixup_ricci", [3.0, 10.0, 30.0]
+    for lam in lams:
+        run(st, k, lam, 100, "tune")
+    lam = best(st, k, lams)
+    for seed in (3, 4, 5):
+        run(st, k, lam, seed, "confirm")
+    log("COMBINATION COMPLETE")
+
+if len(sys.argv) > 2 and sys.argv[2] == "combine":
+    combine(); raise SystemExit
 if len(sys.argv) > 2 and sys.argv[2] == "confirm":
     confirm(); raise SystemExit
 for st in SETTINGS:

@@ -107,6 +107,11 @@ Model rationale:
 - Against the best accuracy reached during training, ricci (82.8) is close to cross-entropy (82.1) and random (82.7): its benefit is stopping the late drop.
 - Limits: the best strengths of ricci, shared, mixup, weight decay and label smoothing were all the highest tried; anti, random and keep were not tried above 10; validation images only; one network and one dataset.
 
+## Combination test (approved by Kaustav 2026-12-19, 19:09 IST; 6 runs)
+- Question: does the Ricci target add anything on top of mixup (alpha 1)? 40% wrong labels.
+- Tuning on seed 100: flow strength 3, 10, 30. Mixup alone scored 86.94 there. Final: seeds 3, 4, 5 with the same starting weights, batches and mixes as the finished mixup runs. The flow loss sees the mixed images.
+- Fixed before running: it adds something only if it beats mixup alone on all 3 seeds.
+
 ## Official test images
 Scored once, at the end, for the final seeds only. Never used for tuning or for the go rule.
 
