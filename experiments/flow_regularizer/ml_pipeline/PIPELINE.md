@@ -6,7 +6,7 @@
 | 2 EDA | done | 3 figures, explained at the bottom |
 | 3 Problem definition | done | contract below |
 | 4-8 Preparation | done | 45,000 train / 5,000 validation, class-balanced; label noise and 10% subset made from the training part only |
-| 9-12 Baselines, training, tuning, evaluation | stage 1 done 2026-12-17 | go rule passed with 40% wrong labels, failed with 10% of the data |
+| 9-12 Baselines, training, tuning, evaluation | stage 1 and follow-up done 2026-12-19 | curvature adds something with 40% wrong labels, but standard regularizers do better; no help with 10% of the data |
 | 13-14 Error analysis, official test images | todo | |
 | 15-16 | not applicable | research experiment, nothing is deployed |
 
@@ -89,6 +89,24 @@ Model rationale:
 - shared: the curvature is replaced by the number of shared neighbours, rescaled to the curvature's mean and spread.
 - Fixed before running: curvature is needed only if ricci beats cross-entropy, random, keep and shared on all 3 new seeds. It is useful only if it also beats the best standard regularizer on average. Measure: final accuracy on the 5,000 held-back images.
 
+## Follow-up result (37 of 37 runs, seeds 3-5, 40% wrong labels, summarize_confirm.py)
+| method (strength) | final accuracy | ricci minus it, mean +- 95% CI | wrong labels fitted |
+|---|---|---|---|
+| mixup (1.0) | 87.22 | -4.63 +- 1.15 | 3.7% |
+| weight decay (4e-3) | 85.86 | -3.27 +- 1.03 | 6.1% |
+| ricci (30) | 82.59 | | 10.8% |
+| shared neighbours (30) | 81.55 | +1.03 +- 0.55 | 11.4% |
+| label smoothing (0.4) | 80.29 | +2.30 +- 2.08 | 21.0% |
+| cross-entropy | 76.16 | +6.43 +- 1.19 | 30.3% |
+| random (0.1) | 75.80 | +6.79 +- 0.51 | 32.2% |
+| keep (0.1) | 75.52 | +7.07 +- 0.57 | 31.0% |
+
+- Rule 1, curvature is needed: met. ricci beat cross-entropy, random, keep and shared on all 3 new seeds.
+- Rule 2, useful: not met. Mixup and stronger weight decay beat ricci on every seed.
+- About five sixths of the gain over cross-entropy is reached by counting shared neighbours, which is itself an ingredient of the curvature formula.
+- Against the best accuracy reached during training, ricci (82.8) is close to cross-entropy (82.1) and random (82.7): its benefit is stopping the late drop.
+- Limits: the best strengths of ricci, shared, mixup, weight decay and label smoothing were all the highest tried; anti, random and keep were not tried above 10; validation images only; one network and one dataset.
+
 ## Official test images
 Scored once, at the end, for the final seeds only. Never used for tuning or for the go rule.
 
@@ -104,3 +122,4 @@ Scored once, at the end, for the final seeds only. Never used for tuning or for 
 - Figure 02_target_balance.png: Every class has between 5,000 and 5,000 training images, so plain accuracy is fair and guessing scores 10%.
 - Figure 04_splits_and_noise.png: 45,000 images train and 5,000 are held back for tuning. Wrong labels are spread evenly over the other nine classes; validation labels stay correct.
 - Figure 12_stage1.png: Dots are seeds, bars are means. With 40% wrong labels the Ricci target ends about 2 points higher on every seed, but its best point during training is no higher: it loses less accuracy late, when the network starts to memorise wrong labels. With 10% of the data it is slightly worse than cross-entropy.
+- Figure 12_confirm.png: Dots are the three new seeds, bars are means. All methods train on the same images with 40% wrong labels and are scored on 5,000 correctly labelled held-back images.
