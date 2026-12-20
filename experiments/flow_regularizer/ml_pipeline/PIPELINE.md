@@ -111,6 +111,7 @@ Model rationale:
 - Question: does the Ricci target add anything on top of mixup (alpha 1)? 40% wrong labels.
 - Tuning on seed 100: flow strength 3, 10, 30. Mixup alone scored 86.94 there. Final: seeds 3, 4, 5 with the same starting weights, batches and mixes as the finished mixup runs. The flow loss sees the mixed images.
 - Fixed before running: it adds something only if it beats mixup alone on all 3 seeds.
+- Stopped on 2026-12-20 at Kaustav's request after 2 of 6 runs. On tuning seed 100, mixup alone 86.94; with the Ricci target at strength 3: 86.78, at 10: 84.24. Strength 30 and the three final seeds were not run, so the question stays open; the two runs show no sign of a gain.
 
 ## Official test images
 Scored once, at the end, for the final seeds only. Never used for tuning or for the go rule.
