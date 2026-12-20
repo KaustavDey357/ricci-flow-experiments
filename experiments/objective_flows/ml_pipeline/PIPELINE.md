@@ -9,13 +9,14 @@ marimo is not installed in the project environment, so steps are plain scripts w
 | 2 | EDA | done | untrained ResNet-18 layer Ricci coefficient -0.55 (channel means); matched random noise alone gives -0.58 |
 | 3 | Problem definition | done | contract in the design doc, approved by Kaustav 2026-12-17 |
 | 4-8 | Cleaning, engineering, split, features, preprocessing | done | no cleaning needed; 45,000 training and 5,000 validation images, none shared; fixed channel constants for scaling; two random views per image for every loss |
-| 9-12 | Baseline, training, tuning, evaluation | todo | |
+| 9-12 | Baseline, training, tuning, evaluation | done | 33 of 33 networks, no failures. Validation main score: untrained +0.06, cross-entropy -0.16, autoencoder -0.15, regression -0.09, SimCLR -0.04, VICReg -0.01, random labels +0.16, random pairs +0.15. Cross-entropy prediction supported; SimCLR and autoencoder predictions not supported; regression partly; collapse link supported for cross-entropy |
 | 13-16 | Error analysis, final test, deployment (not needed), wrap-up | todo | |
 
 ## Gates
 Kaustav approved the design, data split, settings trials on seed 100 and the 30 final runs in one message on 2026-12-17 ("approved").
 - Gate A: approved 2026-12-17
 - Gate B: approved 2026-12-17
+- Gate C: pending, asked 2026-12-20
 
 Model rationale:
 - traits: multiclass images, 60,000 rows, ten balanced classes, no dates, no groups
@@ -51,3 +52,5 @@ Choices fixed on 2026-12-17 before any training:
 - Figure 02_power_check.png: Each dot is one step on untrained features; black bars are means. A useful measure must be clearly negative for the planted curvature flow, positive for the reversed one and near zero for noise.
 - Figure 04_split_sizes.png: Images per class after the shared 90/10 split: every class keeps about 4,500 training and 500 validation images, and no image is in both parts.
 - Figure 08_views.png: Original images and the two random views every loss is trained on: crop, flip, colour change and occasional greyscale. All losses get the same kind of views.
+- Figure 12_flow_scores.png: Main score of every network against the untrained range; the trained losses fall on the Ricci-like side, broken-signal controls on the other.
+- Figure 12_flow_by_block.png: Where in the network the flow happens: last block for classification and regression, blocks 5 to 8 for the autoencoder.
