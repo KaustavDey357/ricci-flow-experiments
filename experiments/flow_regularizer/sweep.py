@@ -12,6 +12,7 @@ def log(*m):
     print(time.strftime("%Y-%m-%d %H:%M:%S"), *m, flush=True)
 
 def sweep_running():
+    return False  # first_round.py finished on 2026-12-17; the GPU lock alone decides now
     c = "@(Get-CimInstance Win32_Process -Filter \"name='python.exe'\" | Where-Object { $_.CommandLine -match 'first_round.py|run_sweep.py' }).Count"
     try:
         return int(subprocess.run(["powershell.exe", "-NoProfile", "-Command", c], capture_output=True, text=True, timeout=120, stdin=subprocess.DEVNULL).stdout.strip()) > 0
