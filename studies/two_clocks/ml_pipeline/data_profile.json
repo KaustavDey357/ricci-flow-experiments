@@ -1,0 +1,118 @@
+{
+  "schema_version": "1",
+  "created": "2026-12-16",
+  "shape": {
+    "n_rows": 60000,
+    "n_cols": 6,
+    "memory_mb": 5.97,
+    "sampled": false,
+    "sample_rows": null
+  },
+  "target": {
+    "name": "label",
+    "task": "multiclass",
+    "n_classes": 10,
+    "class_balance": {
+      "6": 0.1,
+      "9": 0.1,
+      "4": 0.1,
+      "1": 0.1,
+      "2": 0.1,
+      "7": 0.1,
+      "8": 0.1,
+      "3": 0.1,
+      "5": 0.1,
+      "0": 0.1
+    },
+    "minority_frac": 0.1
+  },
+  "columns": {
+    "split": {
+      "kind": "categorical",
+      "missing_frac": 0.0,
+      "n_unique": 2,
+      "unique_frac": 0.0,
+      "n_levels": 2,
+      "top": {
+        "train_file": 0.8333,
+        "official_test": 0.1667
+      }
+    },
+    "label": {
+      "kind": "numeric",
+      "missing_frac": 0.0,
+      "n_unique": 10,
+      "unique_frac": 0.0002,
+      "min": 0.0,
+      "median": 4.5,
+      "max": 9.0,
+      "skew": 0.0,
+      "outlier_frac": 0.0
+    },
+    "pixel_mean": {
+      "kind": "numeric",
+      "missing_frac": 0.0,
+      "n_unique": 54932,
+      "unique_frac": 0.9155,
+      "min": 7.8838,
+      "median": 119.002,
+      "max": 252.2969,
+      "skew": 0.3171,
+      "outlier_frac": 0.0165
+    },
+    "pixel_std": {
+      "kind": "numeric",
+      "missing_frac": 0.0,
+      "n_unique": 60000,
+      "unique_frac": 1.0,
+      "min": 9.6256,
+      "median": 53.4616,
+      "max": 114.9918,
+      "skew": 0.1745,
+      "outlier_frac": 0.004
+    },
+    "red": {
+      "kind": "numeric",
+      "missing_frac": 0.0,
+      "n_unique": 46995,
+      "unique_frac": 0.7833,
+      "min": 2.5479,
+      "median": 124.2593,
+      "max": 252.1807,
+      "skew": 0.1906,
+      "outlier_frac": 0.0156
+    },
+    "blue": {
+      "kind": "numeric",
+      "missing_frac": 0.0,
+      "n_unique": 49030,
+      "unique_frac": 0.8172,
+      "min": 3.208,
+      "median": 111.2114,
+      "max": 252.8125,
+      "skew": 0.3361,
+      "outlier_frac": 0.007
+    }
+  },
+  "duplicates": {
+    "exact_row_frac": 0.0
+  },
+  "constant_columns": [],
+  "high_cardinality_categoricals": [],
+  "datetime_columns": [],
+  "time_col": null,
+  "group_col": null,
+  "entity_candidates": [],
+  "leakage_suspects": [],
+  "traits": {
+    "n_rows": 60000,
+    "n_features": 5,
+    "task": "multiclass",
+    "minority_frac": 0.1,
+    "has_datetime": false,
+    "has_groups": false,
+    "small_data": false,
+    "imbalanced": false,
+    "high_card_categoricals": []
+  }
+}
