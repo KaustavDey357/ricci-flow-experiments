@@ -1,0 +1,177 @@
+{
+  "schema_version": "1",
+  "created": "2026-12-17",
+  "shape": {
+    "n_rows": 14143,
+    "n_cols": 11,
+    "memory_mb": 3.58,
+    "sampled": false,
+    "sample_rows": null
+  },
+  "target": {
+    "name": "category",
+    "task": "multiclass",
+    "n_classes": 5,
+    "class_balance": {
+      "table": 0.3721,
+      "chair": 0.2649,
+      "airplane": 0.1902,
+      "lamp": 0.1093,
+      "car": 0.0635
+    },
+    "minority_frac": 0.0635
+  },
+  "columns": {
+    "shape_id": {
+      "kind": "text",
+      "missing_frac": 0.0,
+      "n_unique": 14141,
+      "unique_frac": 0.9999,
+      "median_length": 32
+    },
+    "category": {
+      "kind": "categorical",
+      "missing_frac": 0.0,
+      "n_unique": 5,
+      "unique_frac": 0.0004,
+      "n_levels": 5,
+      "top": {
+        "table": 0.3721,
+        "chair": 0.2649,
+        "airplane": 0.1902,
+        "lamp": 0.1093,
+        "car": 0.0635
+      }
+    },
+    "split": {
+      "kind": "categorical",
+      "missing_frac": 0.0,
+      "n_unique": 3,
+      "unique_frac": 0.0002,
+      "n_levels": 3,
+      "top": {
+        "train": 0.7232,
+        "test": 0.164,
+        "val": 0.1128
+      }
+    },
+    "n_points": {
+      "kind": "numeric",
+      "missing_frac": 0.0,
+      "n_unique": 1189,
+      "unique_frac": 0.0841,
+      "min": 534.0,
+      "median": 2701.0,
+      "max": 2974.0,
+      "skew": -3.9942,
+      "outlier_frac": 0.0577
+    },
+    "n_unique": {
+      "kind": "numeric",
+      "missing_frac": 0.0,
+      "n_unique": 1189,
+      "unique_frac": 0.0841,
+      "min": 534.0,
+      "median": 2701.0,
+      "max": 2974.0,
+      "skew": -3.9942,
+      "outlier_frac": 0.0577
+    },
+    "bad_values": {
+      "kind": "numeric",
+      "missing_frac": 0.0,
+      "n_unique": 1,
+      "unique_frac": 0.0001,
+      "min": 0.0,
+      "median": 0.0,
+      "max": 0.0,
+      "skew": 0.0,
+      "outlier_frac": 0.0
+    },
+    "radius": {
+      "kind": "numeric",
+      "missing_frac": 0.0,
+      "n_unique": 14086,
+      "unique_frac": 0.996,
+      "min": 0.2992,
+      "median": 0.4777,
+      "max": 0.5,
+      "skew": -0.8648,
+      "outlier_frac": 0.0
+    },
+    "ext_x": {
+      "kind": "numeric",
+      "missing_frac": 0.0,
+      "n_unique": 12184,
+      "unique_frac": 0.8615,
+      "min": 0.0416,
+      "median": 0.5081,
+      "max": 0.989,
+      "skew": 0.2615,
+      "outlier_frac": 0.0001
+    },
+    "ext_y": {
+      "kind": "numeric",
+      "missing_frac": 0.0,
+      "n_unique": 12372,
+      "unique_frac": 0.8748,
+      "min": 0.0316,
+      "median": 0.4157,
+      "max": 0.9962,
+      "skew": 0.2968,
+      "outlier_frac": 0.0
+    },
+    "ext_z": {
+      "kind": "numeric",
+      "missing_frac": 0.0,
+      "n_unique": 12165,
+      "unique_frac": 0.8601,
+      "min": 0.0203,
+      "median": 0.6035,
+      "max": 0.973,
+      "skew": -0.1506,
+      "outlier_frac": 0.0
+    },
+    "flatness": {
+      "kind": "numeric",
+      "missing_frac": 0.0,
+      "n_unique": 13661,
+      "unique_frac": 0.9659,
+      "min": 0.0208,
+      "median": 0.4118,
+      "max": 1.0,
+      "skew": 0.7274,
+      "outlier_frac": 0.0092
+    }
+  },
+  "duplicates": {
+    "exact_row_frac": 0.0
+  },
+  "constant_columns": [
+    "bad_values"
+  ],
+  "high_cardinality_categoricals": [],
+  "datetime_columns": [],
+  "time_col": null,
+  "group_col": null,
+  "entity_candidates": [
+    "shape_id"
+  ],
+  "leakage_suspects": [
+    {
+      "column": "ext_y",
+      "reason": "name suggests post-outcome information"
+    }
+  ],
+  "traits": {
+    "n_rows": 14143,
+    "n_features": 10,
+    "task": "multiclass",
+    "minority_frac": 0.0635,
+    "has_datetime": false,
+    "has_groups": false,
+    "small_data": false,
+    "imbalanced": true,
+    "high_card_categoricals": []
+  }
+}
