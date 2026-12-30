@@ -3,7 +3,7 @@ or something link length shows as well? And is the top-of-list advantage of curv
 import pickle, sys
 from pathlib import Path
 import numpy as np, pandas as pd, torch
-ROOT = Path(__file__).resolve().parents[1]; sys.path.insert(0, str(ROOT))
+ROOT = Path(__file__).resolve().parents[1]; sys.path[:0] = [str(ROOT), str(ROOT.parents[1])]
 from curvature_topology import data, geometry as g
 from neural_networks import DNN
 torch.set_num_threads(2)

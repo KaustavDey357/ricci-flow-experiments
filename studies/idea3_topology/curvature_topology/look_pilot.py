@@ -1,7 +1,7 @@
 """Pilot only (seed 900): how close do networks come to cutting the cloud?"""
 import sys, pickle; from pathlib import Path
 import numpy as np, torch
-ROOT = Path(__file__).resolve().parents[1]; sys.path.insert(0, str(ROOT))
+ROOT = Path(__file__).resolve().parents[1]; sys.path[:0] = [str(ROOT), str(ROOT.parents[1])]
 from scipy.sparse import csr_matrix; from scipy.sparse.csgraph import shortest_path
 from curvature_topology import data, geometry as g
 torch.set_num_threads(2)

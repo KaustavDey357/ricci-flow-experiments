@@ -5,7 +5,7 @@ import os, pickle, sys, time
 from pathlib import Path
 import numpy as np, torch
 ROOT = Path(__file__).resolve().parents[1]
-sys.path.insert(0, str(ROOT))
+sys.path[:0] = [str(ROOT), str(ROOT.parents[1])]
 from curvature_topology import data
 from curvature_topology.score import measure
 from neural_networks import DNN

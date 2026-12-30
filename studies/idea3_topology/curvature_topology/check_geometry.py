@@ -2,7 +2,7 @@
 import itertools, sys, time
 from pathlib import Path
 import numpy as np, torch
-sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+sys.path[:0] = [str(Path(__file__).resolve().parents[i]) for i in (1, 3)]
 from curvature_topology import geometry as g, shapes
 from ricci_curvatures import Ricci_Curvature_Calculator as Ref
 torch.set_num_threads(2)
