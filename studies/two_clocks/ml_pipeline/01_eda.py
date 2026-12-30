@@ -12,7 +12,7 @@ def _():
     import matplotlib; matplotlib.use("Agg")
     import matplotlib.pyplot as plt
     STATE = Path(__file__).resolve().parent
-    DATA = Path(os.environ.get("CIFAR_ROOT", os.path.expanduser("~/projects/Ricci-Flow_Feature-Geometry/data")))
+    DATA = Path(os.environ.get("CIFAR_ROOT", os.path.join(os.path.dirname(os.path.abspath(__file__)), "../../../data")))
     sys.path[:0] = [str(STATE), str(STATE.parent)]
     import guard, common as C
     from ricci_metrics import knn_graph, hop_distances, curvature, pearson

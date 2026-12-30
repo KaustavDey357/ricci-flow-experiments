@@ -64,6 +64,6 @@ def maps(run, F, y):
 
 
 if __name__ == "__main__":
-    X, y = C.load_train(os.environ.get("CIFAR_ROOT", os.path.expanduser("~/projects/Ricci-Flow_Feature-Geometry/data"))); _, _, probe = C.split_indices(y); yp = torch.tensor(y[probe])
+    X, y = C.load_train(os.environ.get("CIFAR_ROOT", os.path.join(os.path.dirname(os.path.abspath(__file__)), "../../data"))); _, _, probe = C.split_indices(y); yp = torch.tensor(y[probe])
     for r in sys.argv[1:]:
         run = (HERE / r).resolve(); steps, F = features(run, y, X, probe); maps(run, F, yp); flow(run, steps, F, yp); print("measured", r, flush=True)

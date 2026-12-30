@@ -1,0 +1,157 @@
+2026-12-17 21:05:19 tune denoise none
+results/tune/denoise_none_lr5e-4 {'0.01': 0.02016, '0.02': 0.02472, '0.03': 0.02867, '0.05': 0.03674} 88s
+results/tune/denoise_none_lr1e-3 {'0.01': 0.0201, '0.02': 0.02464, '0.03': 0.02862, '0.05': 0.03679} 88s
+results/tune/denoise_none_lr2e-3 {'0.01': 0.02001, '0.02': 0.02442, '0.03': 0.02845, '0.05': 0.0368} 87s
+results/tune/denoise_none_lr3e-3 {'0.01': 0.01992, '0.02': 0.02429, '0.03': 0.02832, '0.05': 0.03673} 87s
+2026-12-17 22:14:39 tune denoise ricci
+results/tune/denoise_ricci_lr1e-3_eta0.1 {'0.01': 0.02014, '0.02': 0.02465, '0.03': 0.02862, '0.05': 0.03677} 164s
+results/tune/denoise_ricci_lr1e-3_eta0.5 {'0.01': 0.02022, '0.02': 0.02476, '0.03': 0.02865, '0.05': 0.03664} 163s
+results/tune/denoise_ricci_lr3e-3_eta0.1 {'0.01': 0.02, '0.02': 0.02439, '0.03': 0.0284, '0.05': 0.03675} 161s
+results/tune/denoise_ricci_lr3e-3_eta0.5 {'0.01': 0.02011, '0.02': 0.02445, '0.03': 0.0284, '0.05': 0.03662} 159s
+2026-12-17 22:40:37 tune denoise uniform
+results/tune/denoise_uniform_lr1e-3_eta0.1 {'0.01': 0.0201, '0.02': 0.02465, '0.03': 0.02862, '0.05': 0.03674} 167s
+results/tune/denoise_uniform_lr1e-3_eta0.5 {'0.01': 0.02018, '0.02': 0.02473, '0.03': 0.02859, '0.05': 0.03649} 168s
+results/tune/denoise_uniform_lr3e-3_eta0.1 {'0.01': 0.01996, '0.02': 0.02438, '0.03': 0.0284, '0.05': 0.03672} 167s
+results/tune/denoise_uniform_lr3e-3_eta0.5 {'0.01': 0.02024, '0.02': 0.02482, '0.03': 0.02866, '0.05': 0.0364} 168s
+2026-12-17 23:30:47 tune denoise shuffled
+2026-12-18 10:43:09 tune denoise shuffled
+2026-12-18 10:43:31 tune denoise shuffled
+results/tune/denoise_shuffled_lr1e-3_eta0.1 {'0.01': 0.02011, '0.02': 0.02465, '0.03': 0.02862, '0.05': 0.03681} 186s
+results/tune/denoise_shuffled_lr1e-3_eta0.5 {'0.01': 0.02026, '0.02': 0.02472, '0.03': 0.02865, '0.05': 0.03684} 172s
+results/tune/denoise_shuffled_lr3e-3_eta0.1 {'0.01': 0.01998, '0.02': 0.02437, '0.03': 0.02838, '0.05': 0.03678} 163s
+results/tune/denoise_shuffled_lr3e-3_eta0.5 {'0.01': 0.02018, '0.02': 0.02451, '0.03': 0.0285, '0.05': 0.03689} 162s
+2026-12-18 10:56:15 tune denoise flipped
+results/tune/denoise_flipped_lr1e-3_eta0.1 {'0.01': 0.02009, '0.02': 0.0246, '0.03': 0.02859, '0.05': 0.03678} 158s
+results/tune/denoise_flipped_lr1e-3_eta0.5 {'0.01': 0.02015, '0.02': 0.02459, '0.03': 0.02859, '0.05': 0.03678} 149s
+results/tune/denoise_flipped_lr3e-3_eta0.1 {'0.01': 0.01994, '0.02': 0.02435, '0.03': 0.0284, '0.05': 0.03681} 151s
+results/tune/denoise_flipped_lr3e-3_eta0.5 {'0.01': 0.01987, '0.02': 0.02409, '0.03': 0.02817, '0.05': 0.03675} 148s
+2026-12-18 11:43:44 tune denoise random
+results/tune/denoise_random_lr1e-3_eta0.1 {'0.01': 0.02012, '0.02': 0.02463, '0.03': 0.02862, '0.05': 0.03679} 153s
+results/tune/denoise_random_lr1e-3_eta0.5 {'0.01': 0.02044, '0.02': 0.02479, '0.03': 0.02867, '0.05': 0.03672} 149s
+results/tune/denoise_random_lr3e-3_eta0.1 {'0.01': 0.01993, '0.02': 0.02433, '0.03': 0.02836, '0.05': 0.03674} 148s
+results/tune/denoise_random_lr3e-3_eta0.5 {'0.01': 0.02007, '0.02': 0.02438, '0.03': 0.02836, '0.05': 0.03668} 148s
+2026-12-18 12:18:00 tune complete none
+tune_arm.sh: line 4:  5838 Killed                     ./run.sh train.py --out $o $S "$@" > $o.log 2>&1
+FAILED results/tune/complete_none_lr5e-4
+700 0.08985 0.33454 0.5 0.5
+tune_arm.sh: line 4:  5871 Killed                     ./run.sh train.py --out $o $S "$@" > $o.log 2>&1
+FAILED results/tune/complete_none_lr1e-3
+900 0.11103 0.41147 0.5 0.5
+tune_arm.sh: line 4:  5913 Killed                     ./run.sh train.py --out $o $S "$@" > $o.log 2>&1
+FAILED results/tune/complete_none_lr2e-3
+300 0.13132 0.692 0.5 0.5
+tune_arm.sh: line 4:  5952 Killed                     ./run.sh train.py --out $o $S "$@" > $o.log 2>&1
+FAILED results/tune/complete_none_lr3e-3
+800 0.13211 0.21008 0.5 0.5
+2026-12-18 12:33:14 tune complete ricci
+tune_arm.sh: line 4:  6003 Killed                     ./run.sh train.py --out $o $S "$@" > $o.log 2>&1
+FAILED results/tune/complete_ricci_lr1e-3_eta0.1
+100 0.19155 0.77557 0.09512 0.09118
+/mnt/c/Users/Kaustav/Desktop/ricciflow/ricci_pointcloud/sweep.sh: line 6:  6000 Killed                     flock $L bash tune_arm.sh $t $a 9>&-
+tune_arm.sh: line 4:  6056 Killed                     ./run.sh train.py --out $o $S "$@" > $o.log 2>&1
+FAILED results/tune/complete_ricci_lr1e-3_eta0.5
+0 0.40456 7.99819 0.50039 0.49961
+2026-12-18 12:34:08 tune complete uniform
+2026-12-18 21:07:44 tune complete none
+results/tune/complete_none_lr5e-4 {'0.25': 0.04601, '0.5': 0.04857} 42s
+results/tune/complete_none_lr1e-3 {'0.25': 0.04505, '0.5': 0.04722} 41s
+results/tune/complete_none_lr2e-3 {'0.25': 0.04654, '0.5': 0.04867} 42s
+results/tune/complete_none_lr3e-3 {'0.25': 0.04873, '0.5': 0.05146} 41s
+2026-12-18 21:18:04 tune complete ricci
+results/tune/complete_ricci_lr1e-3_eta0.1 {'0.25': 0.04522, '0.5': 0.04747} 160s
+results/tune/complete_ricci_lr1e-3_eta0.5 {'0.25': 0.04528, '0.5': 0.04743} 158s
+results/tune/complete_ricci_lr3e-3_eta0.1 {'0.25': 0.04877, '0.5': 0.05095} 160s
+results/tune/complete_ricci_lr3e-3_eta0.5 {'0.25': 0.04792, '0.5': 0.05} 172s
+2026-12-18 21:42:24 tune complete uniform
+results/tune/complete_uniform_lr1e-3_eta0.1 {'0.25': 0.04523, '0.5': 0.04732} 162s
+results/tune/complete_uniform_lr1e-3_eta0.5 {'0.25': 0.04496, '0.5': 0.04702} 161s
+results/tune/complete_uniform_lr3e-3_eta0.1 {'0.25': 0.04794, '0.5': 0.05028} 164s
+results/tune/complete_uniform_lr3e-3_eta0.5 {'0.25': 0.04772, '0.5': 0.05018} 163s
+2026-12-18 22:23:23 tune complete shuffled
+results/tune/complete_shuffled_lr1e-3_eta0.1 {'0.25': 0.04528, '0.5': 0.04736} 170s
+results/tune/complete_shuffled_lr1e-3_eta0.5 {'0.25': 0.04519, '0.5': 0.04726} 169s
+results/tune/complete_shuffled_lr3e-3_eta0.1 {'0.25': 0.04843, '0.5': 0.05034} 169s
+results/tune/complete_shuffled_lr3e-3_eta0.5 {'0.25': 0.04871, '0.5': 0.0507} 170s
+2026-12-18 23:00:01 tune complete flipped
+results/tune/complete_flipped_lr1e-3_eta0.1 {'0.25': 0.04511, '0.5': 0.04726} 159s
+results/tune/complete_flipped_lr1e-3_eta0.5 {'0.25': 0.04567, '0.5': 0.04773} 158s
+results/tune/complete_flipped_lr3e-3_eta0.1 {'0.25': 0.04909, '0.5': 0.05115} 160s
+results/tune/complete_flipped_lr3e-3_eta0.5 {'0.25': 0.04964, '0.5': 0.05196} 157s
+2026-12-18 23:24:20 tune complete random
+results/tune/complete_random_lr1e-3_eta0.1 {'0.25': 0.04553, '0.5': 0.04762} 159s
+results/tune/complete_random_lr1e-3_eta0.5 {'0.25': 0.04542, '0.5': 0.04743} 161s
+results/tune/complete_random_lr3e-3_eta0.1 {'0.25': 0.04845, '0.5': 0.05079} 160s
+results/tune/complete_random_lr3e-3_eta0.5 {'0.25': 0.04951, '0.5': 0.05161} 156s
+2026-12-19 00:05:28 results/final/denoise_none_seed0
+results/final/denoise_none_seed0 {'0.01': 0.01923, '0.02': 0.02302, '0.03': 0.02656, '0.05': 0.03518} 326s
+2026-12-19 00:39:09 results/final/denoise_ricci_seed0
+results/final/denoise_ricci_seed0 {'0.01': 0.01924, '0.02': 0.02303, '0.03': 0.02659, '0.05': 0.03521} 594s
+2026-12-19 01:17:31 results/final/denoise_uniform_seed0
+results/final/denoise_uniform_seed0 {'0.01': 0.01925, '0.02': 0.02304, '0.03': 0.0266, '0.05': 0.0352} 599s
+2026-12-19 02:00:48 results/final/denoise_shuffled_seed0
+results/final/denoise_shuffled_seed0 {'0.01': 0.01925, '0.02': 0.02303, '0.03': 0.02658, '0.05': 0.03517} 643s
+2026-12-19 02:41:20 results/final/denoise_flipped_seed0
+results/final/denoise_flipped_seed0 {'0.01': 0.01924, '0.02': 0.02304, '0.03': 0.02658, '0.05': 0.03518} 592s
+2026-12-19 03:21:19 results/final/denoise_random_seed0
+results/final/denoise_random_seed0 {'0.01': 0.01925, '0.02': 0.02304, '0.03': 0.0266, '0.05': 0.03524} 595s
+2026-12-19 04:01:11 results/final/complete_none_seed0
+results/final/complete_none_seed0 {'0.25': 0.03804, '0.5': 0.03945} 162s
+2026-12-19 04:33:49 results/final/complete_ricci_seed0
+results/final/complete_ricci_seed0 {'0.25': 0.03831, '0.5': 0.03961} 642s
+2026-12-19 05:13:04 results/final/complete_uniform_seed0
+results/final/complete_uniform_seed0 {'0.25': 0.03819, '0.5': 0.0395} 648s
+2026-12-19 05:52:20 results/final/complete_shuffled_seed0
+results/final/complete_shuffled_seed0 {'0.25': 0.03829, '0.5': 0.03961} 680s
+2026-12-19 06:15:12 results/final/complete_flipped_seed0
+results/final/complete_flipped_seed0 {'0.25': 0.03833, '0.5': 0.03959} 641s
+2026-12-19 06:54:16 results/final/complete_random_seed0
+results/final/complete_random_seed0 {'0.25': 0.03843, '0.5': 0.03975} 639s
+2026-12-19 07:34:54 results/final/denoise_none_seed1
+results/final/denoise_none_seed1 {'0.01': 0.01931, '0.02': 0.02309, '0.03': 0.02666, '0.05': 0.03531} 374s
+2026-12-19 08:16:26 results/final/denoise_ricci_seed1
+results/final/denoise_ricci_seed1 {'0.01': 0.01931, '0.02': 0.02311, '0.03': 0.02668, '0.05': 0.03531} 691s
+2026-12-19 09:09:48 results/final/denoise_uniform_seed1
+results/final/denoise_uniform_seed1 {'0.01': 0.0193, '0.02': 0.02325, '0.03': 0.02681, '0.05': 0.03534} 708s
+2026-12-19 09:58:13 results/final/denoise_shuffled_seed1
+results/final/denoise_shuffled_seed1 {'0.01': 0.01929, '0.02': 0.02306, '0.03': 0.02658, '0.05': 0.03525} 886s
+2026-12-19 10:47:35 results/final/denoise_flipped_seed1
+results/final/denoise_flipped_seed1 {'0.01': 0.01933, '0.02': 0.02315, '0.03': 0.02674, '0.05': 0.03548} 697s
+2026-12-19 11:33:08 results/final/denoise_random_seed1
+results/final/denoise_random_seed1 {'0.01': 0.01929, '0.02': 0.02307, '0.03': 0.02661, '0.05': 0.03517} 695s
+2026-12-19 12:19:13 results/final/complete_none_seed1
+results/final/complete_none_seed1 {'0.25': 0.03771, '0.5': 0.03902} 198s
+2026-12-19 12:47:59 results/final/complete_ricci_seed1
+results/final/complete_ricci_seed1 {'0.25': 0.03769, '0.5': 0.03908} 720s
+2026-12-19 13:25:31 results/final/complete_uniform_seed1
+results/final/complete_uniform_seed1 {'0.25': 0.03757, '0.5': 0.03885} 748s
+2026-12-19 13:42:45 results/final/complete_shuffled_seed1
+results/final/complete_shuffled_seed1 {'0.25': 0.03831, '0.5': 0.03968} 865s
+2026-12-19 14:33:26 results/final/complete_flipped_seed1
+results/final/complete_flipped_seed1 {'0.25': 0.03769, '0.5': 0.03904} 726s
+2026-12-19 15:22:09 results/final/complete_random_seed1
+results/final/complete_random_seed1 {'0.25': 0.03822, '0.5': 0.03961} 723s
+2026-12-19 15:59:42 results/final/denoise_none_seed2
+results/final/denoise_none_seed2 {'0.01': 0.01921, '0.02': 0.023, '0.03': 0.02656, '0.05': 0.03512} 374s
+2026-12-19 16:34:35 results/final/denoise_ricci_seed2
+results/final/denoise_ricci_seed2 {'0.01': 0.01921, '0.02': 0.023, '0.03': 0.02655, '0.05': 0.03513} 690s
+2026-12-19 17:11:31 results/final/denoise_uniform_seed2
+results/final/denoise_uniform_seed2 {'0.01': 0.01923, '0.02': 0.02301, '0.03': 0.02654, '0.05': 0.03509} 707s
+2026-12-19 17:48:59 results/final/denoise_shuffled_seed2
+results/final/denoise_shuffled_seed2 {'0.01': 0.01922, '0.02': 0.02301, '0.03': 0.02657, '0.05': 0.03513} 665s
+2026-12-19 18:24:56 results/final/denoise_flipped_seed2
+results/final/denoise_flipped_seed2 {'0.01': 0.01924, '0.02': 0.02301, '0.03': 0.02657, '0.05': 0.03517} 696s
+2026-12-19 18:59:40 results/final/denoise_random_seed2
+results/final/denoise_random_seed2 {'0.01': 0.01922, '0.02': 0.023, '0.03': 0.02655, '0.05': 0.03515} 691s
+2026-12-19 19:36:47 results/final/complete_none_seed2
+results/final/complete_none_seed2 {'0.25': 0.03842, '0.5': 0.03975} 196s
+2026-12-19 20:05:42 results/final/complete_ricci_seed2
+results/final/complete_ricci_seed2 {'0.25': 0.03841, '0.5': 0.03974} 718s
+2026-12-19 20:18:05 results/final/complete_uniform_seed2
+results/final/complete_uniform_seed2 {'0.25': 0.0379, '0.5': 0.03928} 748s
+2026-12-19 20:30:58 results/final/complete_shuffled_seed2
+results/final/complete_shuffled_seed2 {'0.25': 0.03833, '0.5': 0.03974} 809s
+2026-12-19 20:44:51 results/final/complete_flipped_seed2
+results/final/complete_flipped_seed2 {'0.25': 0.03827, '0.5': 0.03953} 733s
+2026-12-19 20:57:25 results/final/complete_random_seed2
+results/final/complete_random_seed2 {'0.25': 0.03832, '0.5': 0.0397} 724s
+SWEEP ENDED 2026-12-19 21:09:50: 36 of 36 final runs saved

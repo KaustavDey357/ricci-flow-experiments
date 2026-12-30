@@ -4,7 +4,7 @@ from pathlib import Path
 import numpy as np
 from . import shapes
 
-DATA = Path(os.environ.get("RICCI_DATA", os.path.expanduser("~/projects/Ricci-Flow_Feature-Geometry/data")))
+DATA = Path(os.environ.get("RICCI_DATA", os.path.join(os.path.dirname(os.path.abspath(__file__)), "../../../data")))
 PAIRS = {"mnist_1v7": ("mnist", 1, 7), "cifar_plane_car": ("cifar", 0, 1)}
 NAMES = list(shapes.SHAPES) + list(PAIRS)
 

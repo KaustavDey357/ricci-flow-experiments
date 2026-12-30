@@ -1,0 +1,25 @@
+measured results/final/resnet/seed0
+measured results/final/plain/seed0
+measured results/final/vit/seed0
+measured results/final/resnet_random/seed0
+measured results/final/vit_random/seed0
+measured results/final/resnet_constant/seed0
+measured results/final/resnet_lrhigh/seed0
+measured results/final/resnet_lrlow/seed0
+measured results/final/plain/seed1
+measured results/final/resnet/seed1
+measured results/final/vit/seed1
+measured results/final/resnet_lrhigh/seed1
+measured results/final/resnet_lrlow/seed1
+measured results/final/resnet_random/seed1
+measured results/final/vit_random/seed1
+measured results/final/plain/seed2
+measured results/final/resnet/seed2
+measured results/final/resnet_constant/seed1
+measured results/final/resnet_random/seed2
+measured results/final/vit/seed2
+measured results/final/resnet_lrhigh/seed2
+measured results/final/resnet_lrlow/seed2
+measured results/final/vit_random/seed2
+measured results/final/resnet_constant/seed2
+ALL MEASURED Thu Dec 17 04:29:53 UTC 2026

@@ -1,0 +1,41 @@
+rebuilt features match saved curvature, largest gap: 0.0
+
+TIMING, curvature spikes
+within 2 layers                null=within     spikes  51 events  90 after spike 0.49 otherwise 0.12 diff +0.366 chance +0.208 p 0.0046
+within 2 layers                null=same layer spikes  51 events  90 after spike 0.49 otherwise 0.12 diff +0.366 chance +0.373 p 0.7373
+next layer only                null=within     spikes  51 events  58 after spike 0.33 otherwise 0.08 diff +0.255 chance +0.128 p 0.0120
+next layer only                null=same layer spikes  51 events  58 after spike 0.33 otherwise 0.08 diff +0.255 chance +0.256 p 0.6481
+same step (not a prediction)   null=within     spikes  54 events  60 after spike 0.30 otherwise 0.07 diff +0.222 chance +0.107 p 0.0162
+same step (not a prediction)   null=same layer spikes  54 events  60 after spike 0.30 otherwise 0.07 diff +0.222 chance +0.229 p 0.7209
+
+other signals, within 2 layers
+len_p99                        null=within     spikes  29 events  90 after spike 0.38 otherwise 0.14 diff +0.235 chance +0.113 p 0.0560
+len_p99                        null=same layer spikes  29 events  90 after spike 0.38 otherwise 0.14 diff +0.235 chance +0.246 p 0.6797
+jac_p1                         null=within     spikes  50 events  90 after spike 0.48 otherwise 0.13 diff +0.355 chance +0.192 p 0.0058
+jac_p1                         null=same layer spikes  50 events  90 after spike 0.48 otherwise 0.13 diff +0.355 chance +0.369 p 0.8022
+
+leave one dataset out / one dataset only
+without linked_rings         spikes  25 events  55 after spike 0.24 otherwise 0.11 diff +0.132 chance +0.137 p 0.6273
+only    linked_rings         spikes  26 events  35 after spike 0.73 otherwise 0.23 diff +0.502 chance +0.105 p 0.0002
+without nested_spirals       spikes  41 events  61 after spike 0.54 otherwise 0.09 diff +0.448 chance +0.266 p 0.0038
+only    nested_spirals       spikes  10 events  29 after spike 0.30 otherwise 0.30 diff -0.002 chance -0.065 p 0.4627
+without ring_in_sphere       spikes  40 events  66 after spike 0.55 otherwise 0.10 diff +0.450 chance +0.231 p 0.0014
+only    ring_in_sphere       spikes  11 events  24 after spike 0.27 otherwise 0.25 diff +0.026 chance +0.093 p 0.7914
+seed 0 spikes  16 events  30 after spike 0.50 otherwise 0.12 diff +0.375 chance +0.196 p 0.0920
+seed 1 spikes  20 events  31 after spike 0.45 otherwise 0.13 diff +0.322 chance +0.237 p 0.2474
+seed 2 spikes  15 events  29 after spike 0.53 otherwise 0.12 diff +0.415 chance +0.181 p 0.0264
+spikes by layer of {2: 8, 3: 13, 4: 6, 5: 3, 6: 1} changes into layer {1: 1, 2: 5, 3: 4, 4: 8, 5: 6, 6: 3, 8: 1} (depth 8)
+
+PLACE, differences over dataset-seed cells, mean [95% interval]
+torn_auc curvature - length: -0.016 [-0.048, +0.013] by data {'cifar_plane_car': -0.015, 'linked_rings': -0.099, 'mnist_1v7': 0.014, 'nested_spirals': -0.076, 'ring_in_sphere': 0.057, 'touching_spheres': 0.022}
+torn_auc curvature - jaccard: +0.000 [-0.002, +0.002] by data {'cifar_plane_car': -0.006, 'linked_rings': 0.001, 'mnist_1v7': -0.003, 'nested_spirals': 0.006, 'ring_in_sphere': 0.001, 'touching_spheres': 0.001}
+torn_prec curvature - length: +0.048 [+0.006, +0.094] by data {'cifar_plane_car': 0.043, 'linked_rings': -0.075, 'mnist_1v7': 0.083, 'nested_spirals': 0.014, 'ring_in_sphere': 0.22, 'touching_spheres': 0.006}
+torn_prec curvature - jaccard: -0.001 [-0.004, +0.001] by data {'cifar_plane_car': -0.007, 'linked_rings': -0.001, 'mnist_1v7': -0.008, 'nested_spirals': -0.002, 'ring_in_sphere': 0.005, 'touching_spheres': 0.004}
+torn_ap curvature - length: +0.041 [-0.000, +0.088] by data {'cifar_plane_car': 0.024, 'linked_rings': -0.07, 'mnist_1v7': 0.05, 'nested_spirals': 0.002, 'ring_in_sphere': 0.233, 'touching_spheres': 0.009}
+torn_ap curvature - jaccard: +0.001 [-0.001, +0.003] by data {'cifar_plane_car': -0.003, 'linked_rings': -0.001, 'mnist_1v7': -0.002, 'nested_spirals': -0.001, 'ring_in_sphere': 0.008, 'touching_spheres': 0.003}
+cut_auc curvature - length: +0.013 [-0.007, +0.032] by data {'mnist_1v7': 0.004, 'nested_spirals': -0.013, 'ring_in_sphere': 0.034}
+cut_auc curvature - jaccard: +0.000 [-0.002, +0.002] by data {'mnist_1v7': 0.0, 'nested_spirals': -0.002, 'ring_in_sphere': 0.002}
+cut_prec curvature - length: +0.418 [+0.149, +0.687] by data {'mnist_1v7': 1.0, 'nested_spirals': -0.014, 'ring_in_sphere': 0.513}
+cut_prec curvature - jaccard: -0.007 [-0.034, +0.011] by data {'mnist_1v7': 0.0, 'nested_spirals': -0.036, 'ring_in_sphere': 0.01}
+cut_ap curvature - length: +0.453 [+0.220, +0.682] by data {'mnist_1v7': 0.894, 'nested_spirals': 0.08, 'ring_in_sphere': 0.555}
+cut_ap curvature - jaccard: +0.005 [-0.008, +0.016] by data {'mnist_1v7': 0.0, 'nested_spirals': -0.012, 'ring_in_sphere': 0.017}

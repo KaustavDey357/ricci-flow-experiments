@@ -1,0 +1,45 @@
+ring_in_sphere 8 25 0 true train 1.000 val 1.000 cut [0, 283, 0, 0, 0, 0, 0, 0] dup 0.00 3+34s
+nested_spirals 8 25 0 true train 1.000 val 1.000 cut [0, 0, 0, 0, 0, 0, 0, 21] dup 0.00 4+32s
+cifar_plane_car 8 25 0 true train 0.907 val 0.846 cut [0, 0, 0, 0, 0, 0, 0, 0] dup 0.00 11+257s
+ring_in_sphere 8 25 1 true train 1.000 val 1.000 cut [0, 167, 0, 0, 0, 0, 0, 0] dup 0.00 9+67s
+nested_spirals 8 25 1 true train 1.000 val 1.000 cut [0, 0, 0, 3, 0, 0, 0, 0] dup 0.00 19+76s
+cifar_plane_car 8 25 1 true train 0.881 val 0.835 cut [0, 0, 0, 0, 0, 0, 0, 0] dup 0.00 37+366s
+ring_in_sphere 8 25 2 true train 1.000 val 1.000 cut [0, 156, 0, 0, 0, 0, 0, 0] dup 0.00 18+69s
+nested_spirals 8 25 2 true train 1.000 val 1.000 cut [0, 0, 0, 2, 0, 0, 0, 0] dup 0.00 10+48s
+cifar_plane_car 8 25 2 true train 0.909 val 0.856 cut [0, 0, 0, 0, 0, 0, 0, 0] dup 0.00 18+240s
+ring_in_sphere 4 25 0 true train 1.000 val 1.000 cut [0, 298, 0, 0] dup 0.00 6+18s
+nested_spirals 4 25 0 true train 1.000 val 1.000 cut [0, 0, 30, 0] dup 0.00 8+16s
+cifar_plane_car 4 25 0 true train 0.905 val 0.840 cut [0, 0, 0, 0] dup 0.00 21+152s
+ring_in_sphere 4 25 1 true train 1.000 val 1.000 cut [0, 179, 0, 0] dup 0.00 7+19s
+nested_spirals 4 25 1 true train 1.000 val 1.000 cut [1, 0, 0, 0] dup 0.00 8+17s
+cifar_plane_car 4 25 1 true train 0.885 val 0.837 cut [0, 0, 0, 0] dup 0.00 19+136s
+ring_in_sphere 4 25 2 true train 1.000 val 1.000 cut [0, 218, 0, 0] dup 0.00 8+18s
+nested_spirals 4 25 2 true train 1.000 val 1.000 cut [0, 0, 0, 10] dup 0.00 6+16s
+cifar_plane_car 4 25 2 true train 0.911 val 0.857 cut [0, 0, 0, 0] dup 0.00 16+144s
+ring_in_sphere 16 25 0 true train 1.000 val 1.000 cut [0, 0, 12, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0] dup 0.00 19+67s
+nested_spirals 16 25 0 true train 0.988 val 0.994 cut [0, 0, 0, 0, 0, 0, 0, 0, 0, 2, 0, 0, 0, 0, 0, 0] dup 0.00 16+74s
+cifar_plane_car 16 25 0 true train 0.921 val 0.860 cut [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0] dup 0.00 31+193s
+ring_in_sphere 16 25 1 true train 1.000 val 1.000 cut [0, 246, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0] dup 0.00 18+70s
+nested_spirals 16 25 1 true train 1.000 val 1.000 cut [0, 0, 5, 0, 0, 2, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0] dup 0.00 15+66s
+cifar_plane_car 16 25 1 true train 0.910 val 0.838 cut [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0] dup 0.00 31+242s
+ring_in_sphere 16 25 2 true train 1.000 val 1.000 cut [0, 131, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0] dup 0.00 24+85s
+nested_spirals 16 25 2 true train 0.993 val 0.992 cut [0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0] dup 0.00 36+89s
+cifar_plane_car 16 25 2 true train 0.904 val 0.851 cut [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0] dup 0.00 32+240s
+ring_in_sphere 8 100 0 true train 1.000 val 1.000 cut [0, 0, 14, 0, 0, 0, 0, 0] dup 0.00 19+55s
+nested_spirals 8 100 0 true train 1.000 val 1.000 cut [0, 0, 0, 7, 0, 0, 0, 0] dup 0.00 23+51s
+cifar_plane_car 8 100 0 true train 0.932 val 0.847 cut [0, 0, 0, 0, 0, 0, 0, 0] dup 0.00 53+210s
+ring_in_sphere 8 100 1 true train 1.000 val 1.000 cut [0, 110, 0, 0, 0, 0, 0, 0] dup 0.00 21+52s
+nested_spirals 8 100 1 true train 1.000 val 1.000 cut [1, 0, 1, 0, 0, 0, 0, 0] dup 0.00 28+56s
+cifar_plane_car 8 100 1 true train 0.937 val 0.836 cut [0, 0, 0, 0, 0, 0, 0, 0] dup 0.00 40+181s
+ring_in_sphere 8 100 2 true train 1.000 val 1.000 cut [0, 242, 0, 0, 0, 0, 0, 0] dup 0.00 22+43s
+nested_spirals 8 100 2 true train 1.000 val 1.000 cut [0, 0, 0, 0, 0, 0, 0, 0] dup 0.00 16+39s
+cifar_plane_car 8 100 2 true train 0.928 val 0.858 cut [0, 0, 0, 0, 0, 0, 0, 0] dup 0.00 30+151s
+ring_in_sphere 8 25 0 random train 0.573 val 0.474 cut [0, 0, 0, 0, 0, 0, 0, 0] dup 0.00 9+34s
+nested_spirals 8 25 0 random train 0.512 val 0.409 cut [0, 0, 0, 0, 0, 0, 0, 0] dup 0.00 8+27s
+cifar_plane_car 8 25 0 random train 0.506 val 0.512 cut [0, 0, 0, 0, 0, 0, 0, 0] dup 0.00 17+137s
+ring_in_sphere 8 25 1 random train 0.563 val 0.612 cut [0, 0, 0, 0, 0, 0, 0, 0] dup 0.00 8+32s
+nested_spirals 8 25 1 random train 0.508 val 0.538 cut [0, 0, 0, 0, 0, 0, 0, 0] dup 0.00 8+29s
+cifar_plane_car 8 25 1 random train 0.543 val 0.521 cut [0, 0, 0, 0, 0, 0, 0, 0] dup 0.25 17+138s
+ring_in_sphere 8 25 2 random train 0.587 val 0.385 cut [0, 0, 0, 0, 0, 0, 0, 0] dup 0.00 7+31s
+nested_spirals 8 25 2 random train 0.555 val 0.414 cut [0, 0, 0, 0, 0, 0, 0, 0] dup 0.00 9+33s
+cifar_plane_car 8 25 2 random train 0.528 val 0.608 cut [0, 0, 0, 0, 0, 0, 0, 0] dup 0.58 21+134s

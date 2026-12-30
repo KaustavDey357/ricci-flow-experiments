@@ -17,7 +17,7 @@ def _():
     from preact_resnet import PreActResNet18, flat
     from flow import profile
     torch.set_num_threads(2)
-    DATA = Path(os.path.expanduser("~/projects/Ricci-Flow_Feature-Geometry/data/cifar-10-batches-py"))
+    DATA = Path(os.path.join(os.path.dirname(os.path.abspath(__file__)), "../../../data/cifar-10-batches-py"))
     return DATA, PreActResNet18, STATE, flat, guard, hashlib, json, np, pd, pickle, plt, profile, time, torch
 
 

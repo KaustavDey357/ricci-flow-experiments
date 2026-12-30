@@ -3,7 +3,7 @@ channel means, k=50, validation probes."""
 import json, os, sys
 from pathlib import Path
 import numpy as np, pandas as pd
-R = Path(os.path.expanduser("~/objective_flows_runs/final")); rows, per = [], []
+R = Path(os.path.join(os.path.dirname(os.path.abspath(__file__)), "../../runs/objective_flows/final")); rows, per = [], []
 for f in sorted(R.glob("*/seed*/done.json")):
     r = json.loads(f.read_text())
     if "failed" in r: print("FAILED", f, r["failed"]); continue

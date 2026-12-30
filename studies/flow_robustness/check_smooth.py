@@ -2,7 +2,7 @@
 import os, pickle, torch
 import flow_metrics as fm, gram_flow as gf
 torch.set_num_threads(2); torch.manual_seed(0)
-d = pickle.load(open(os.path.expanduser("~/projects/Ricci-Flow_Feature-Geometry/data/cifar-10-batches-py/data_batch_1"), "rb"), encoding="latin1")
+d = pickle.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "../../data/cifar-10-batches-py/data_batch_1"), "rb"), encoding="latin1")
 x = torch.tensor(d["data"][:1000] / 255.0, dtype=torch.float32); k = 50
 from preact_resnet import PreActResNet18
 net = PreActResNet18().train()

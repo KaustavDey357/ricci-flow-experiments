@@ -1,6 +1,7 @@
 #!/bin/bash
+. "$(dirname "$(readlink -f "$0")")/../../env.sh"
 # Resumable: tune, then final runs. The GPU lock is released between turns so the other studies alternate.
-cd "$(dirname "$0")"; mkdir -p results/tune results/final; L=~/.ricciflow_gpu.lock
+cd "$(dirname "$0")"; mkdir -p results/tune results/final; L=$GPU_LOCK
 exec 9> ~/.ricci_pointcloud_sweep.lock; flock -n 9 || { echo "sweep already running"; exit 1; }
 ARMS="none ricci uniform shuffled flipped random"
 for t in denoise complete; do for a in $ARMS; do

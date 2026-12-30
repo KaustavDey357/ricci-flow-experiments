@@ -2,7 +2,7 @@
 import os, pickle
 from pathlib import Path
 import numpy as np, torch
-ROOT = Path(os.path.expanduser("~/projects/Ricci-Flow_Feature-Geometry/data/cifar-10-batches-py"))
+ROOT = Path(os.path.join(os.path.dirname(os.path.abspath(__file__)), "../../data/cifar-10-batches-py"))
 
 
 def split():

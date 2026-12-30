@@ -1,23 +1,18 @@
-"""Stage 1, resumable: tune strengths on seed 100, then run seeds 0-2. Run in WSL:
+"""Stage 1, resumable: tune strengths on seed 100, then run seeds 0-2. Run:
   python sweep.py <data dir>
-Before each run it waits until first_round.py (Windows) is not running, then holds
+Before each run it holds
 ~/.ricciflow_gpu.lock for that one run, so studies using the same lock take turns."""
-import fcntl, json, subprocess, sys, time
+import fcntl, json, os, subprocess, sys, time
 from pathlib import Path
 HERE, DATA = Path(__file__).resolve().parent, sys.argv[1]
-OUT, LOCK = HERE / "results", Path.home() / ".ricciflow_gpu.lock"
+OUT, LOCK = HERE / "results", Path(os.environ.get("RICCI_GPU_LOCK", Path.home() / ".ricciflow_gpu.lock"))
 KINDS, LAMS, SETTINGS = ["ricci", "anti", "random", "keep"], [0.1, 1.0, 10.0], ["small10", "noise40"]
 
 def log(*m):
     print(time.strftime("%Y-%m-%d %H:%M:%S"), *m, flush=True)
 
 def sweep_running():
-    return False  # first_round.py finished on 2026-12-17; the GPU lock alone decides now
-    c = "@(Get-CimInstance Win32_Process -Filter \"name='python.exe'\" | Where-Object { $_.CommandLine -match 'first_round.py|run_sweep.py' }).Count"
-    try:
-        return int(subprocess.run(["powershell.exe", "-NoProfile", "-Command", c], capture_output=True, text=True, timeout=120, stdin=subprocess.DEVNULL).stdout.strip()) > 0
-    except Exception as e:
-        log("could not check the other run, waiting:", repr(e)); return True
+    return False  # on the laptop this waited for a Windows job; the GPU lock alone decides now
 
 def run(setting, kind, lam, seed, stage):
     path = OUT / stage / setting / (kind if stage != "tune" else f"{kind}_lam{lam}") / f"seed{seed}.json"

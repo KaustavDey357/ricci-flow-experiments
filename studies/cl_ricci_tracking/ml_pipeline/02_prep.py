@@ -11,7 +11,7 @@ def _():
     import numpy as np, matplotlib; matplotlib.use("Agg")
     import matplotlib.pyplot as plt
     STATE = Path(__file__).resolve().parent
-    REPO = Path(os.environ.get("RICCI_REPO", os.path.expanduser("~/projects/Ricci-Flow_Feature-Geometry")))
+    REPO = Path(os.environ.get("RICCI_REPO", os.path.join(os.path.dirname(os.path.abspath(__file__)), "../../..")))
     sys.path[:0] = [str(STATE), str(STATE.parent)]
     import guard
     from cl_data import NAMES, load_raw, task_split

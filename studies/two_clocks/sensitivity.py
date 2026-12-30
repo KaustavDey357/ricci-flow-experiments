@@ -5,7 +5,7 @@ import json, os, sys, numpy as np, pandas as pd, torch, common as C
 from pathlib import Path
 from flow_test import *; from measure import gram_rows; from analyse import match, R, H
 torch.set_num_threads(2); torch.set_grad_enabled(False)
-X, y = C.load_train(os.path.expanduser("~/projects/Ricci-Flow_Feature-Geometry/data")); _, _, p = C.split_indices(y); yp = torch.tensor(y[p])
+X, y = C.load_train(os.path.join(os.path.dirname(os.path.abspath(__file__)), "../../data")); _, _, p = C.split_indices(y); yp = torch.tensor(y[p])
 st = json.loads((H / "ml_pipeline/pixel_stats.json").read_text()); x = (torch.tensor(X[p]).float() / 255 - torch.tensor(st["mean"]).view(1, 3, 1, 1)) / torch.tensor(st["std"]).view(1, 3, 1, 1)
 
 

@@ -1,0 +1,202 @@
+exists /mnt/c/Users/Kaustav/Desktop/ricciflow/continual_learning/results/tuning/fmnist/ricci_new_s0.001/seed100.json
+exists /mnt/c/Users/Kaustav/Desktop/ricciflow/continual_learning/results/tuning/fmnist/ricci_new_s0.1/seed100.json
+exists /mnt/c/Users/Kaustav/Desktop/ricciflow/continual_learning/results/tuning/fmnist/ricci_new_s1/seed100.json
+exists /mnt/c/Users/Kaustav/Desktop/ricciflow/continual_learning/results/tuning/fmnist/ricci_new_s0.01/seed100.json
+exists /mnt/c/Users/Kaustav/Desktop/ricciflow/continual_learning/results/tuning/fmnist/ricci_mem_s0.01/seed100.json
+exists /mnt/c/Users/Kaustav/Desktop/ricciflow/continual_learning/results/tuning/fmnist/ricci_mem_s0.1/seed100.json
+exists /mnt/c/Users/Kaustav/Desktop/ricciflow/continual_learning/results/tuning/fmnist/ricci_mem_s1/seed100.json
+exists /mnt/c/Users/Kaustav/Desktop/ricciflow/continual_learning/results/tuning/fmnist/ricci_mem_s0.001/seed100.json
+exists /mnt/c/Users/Kaustav/Desktop/ricciflow/continual_learning/results/tuning/fmnist/lengths_new_s0.001/seed100.json
+exists /mnt/c/Users/Kaustav/Desktop/ricciflow/continual_learning/results/tuning/fmnist/lengths_new_s0.1/seed100.json
+exists /mnt/c/Users/Kaustav/Desktop/ricciflow/continual_learning/results/tuning/fmnist/lengths_new_s0.01/seed100.json
+exists /mnt/c/Users/Kaustav/Desktop/ricciflow/continual_learning/results/tuning/fmnist/lengths_new_s1/seed100.json
+exists /mnt/c/Users/Kaustav/Desktop/ricciflow/continual_learning/results/tuning/fmnist/lengths_mem_s0.01/seed100.json
+exists /mnt/c/Users/Kaustav/Desktop/ricciflow/continual_learning/results/tuning/fmnist/lengths_mem_s0.001/seed100.json
+exists /mnt/c/Users/Kaustav/Desktop/ricciflow/continual_learning/results/tuning/fmnist/lengths_mem_s0.1/seed100.json
+exists /mnt/c/Users/Kaustav/Desktop/ricciflow/continual_learning/results/tuning/fmnist/lengths_mem_s1/seed100.json
+exists /mnt/c/Users/Kaustav/Desktop/ricciflow/continual_learning/results/tuning/fmnist/rel_new_s0.1/seed100.json
+exists /mnt/c/Users/Kaustav/Desktop/ricciflow/continual_learning/results/tuning/fmnist/rel_new_s1/seed100.json
+exists /mnt/c/Users/Kaustav/Desktop/ricciflow/continual_learning/results/tuning/fmnist/rel_new_s10/seed100.json
+exists /mnt/c/Users/Kaustav/Desktop/ricciflow/continual_learning/results/tuning/fmnist/rel_new_s100/seed100.json
+exists /mnt/c/Users/Kaustav/Desktop/ricciflow/continual_learning/results/tuning/fmnist/rel_mem_s0.1/seed100.json
+exists /mnt/c/Users/Kaustav/Desktop/ricciflow/continual_learning/results/tuning/fmnist/rel_mem_s1/seed100.json
+exists /mnt/c/Users/Kaustav/Desktop/ricciflow/continual_learning/results/tuning/fmnist/rel_mem_s10/seed100.json
+exists /mnt/c/Users/Kaustav/Desktop/ricciflow/continual_learning/results/tuning/fmnist/rel_mem_s100/seed100.json
+exists /mnt/c/Users/Kaustav/Desktop/ricciflow/continual_learning/results/tuning/fmnist/feat_new_s0.1/seed100.json
+exists /mnt/c/Users/Kaustav/Desktop/ricciflow/continual_learning/results/tuning/fmnist/feat_new_s1/seed100.json
+exists /mnt/c/Users/Kaustav/Desktop/ricciflow/continual_learning/results/tuning/fmnist/feat_new_s10/seed100.json
+exists /mnt/c/Users/Kaustav/Desktop/ricciflow/continual_learning/results/tuning/fmnist/feat_new_s100/seed100.json
+exists /mnt/c/Users/Kaustav/Desktop/ricciflow/continual_learning/results/tuning/fmnist/feat_mem_s0.1/seed100.json
+exists /mnt/c/Users/Kaustav/Desktop/ricciflow/continual_learning/results/tuning/fmnist/feat_mem_s1/seed100.json
+exists /mnt/c/Users/Kaustav/Desktop/ricciflow/continual_learning/results/tuning/fmnist/feat_mem_s10/seed100.json
+exists /mnt/c/Users/Kaustav/Desktop/ricciflow/continual_learning/results/tuning/fmnist/feat_mem_s100/seed100.json
+exists /mnt/c/Users/Kaustav/Desktop/ricciflow/continual_learning/results/tuning/fmnist/ricci_mem_s10/seed100.json
+exists /mnt/c/Users/Kaustav/Desktop/ricciflow/continual_learning/results/tuning/fmnist/ricci_new_s0.0001/seed100.json
+exists /mnt/c/Users/Kaustav/Desktop/ricciflow/continual_learning/results/tuning/fmnist/rel_mem_s1000/seed100.json
+exists /mnt/c/Users/Kaustav/Desktop/ricciflow/continual_learning/results/tuning/fmnist/feat_mem_s1000/seed100.json
+exists /mnt/c/Users/Kaustav/Desktop/ricciflow/continual_learning/results/tuning/fmnist/feat_mem_s10000/seed100.json
+exists /mnt/c/Users/Kaustav/Desktop/ricciflow/continual_learning/results/tuning/fmnist/rel_mem_s10000/seed100.json
+fmnist chosen {'ricci_new': 0.001, 'ricci_mem': 1.0, 'lengths_new': 0.1, 'lengths_mem': 0.1, 'rel_new': 10.0, 'rel_mem': 1000.0, 'feat_new': 10.0, 'feat_mem': 10000.0}
+exists /mnt/c/Users/Kaustav/Desktop/ricciflow/continual_learning/results/final/fmnist/lengths_new_s0.1/seed0.json
+exists /mnt/c/Users/Kaustav/Desktop/ricciflow/continual_learning/results/final/fmnist/lengths_mem_s0.1/seed0.json
+exists /mnt/c/Users/Kaustav/Desktop/ricciflow/continual_learning/results/final/fmnist/ricci_mem_s1/seed0.json
+exists /mnt/c/Users/Kaustav/Desktop/ricciflow/continual_learning/results/final/fmnist/ricci_new_s0.001/seed0.json
+exists /mnt/c/Users/Kaustav/Desktop/ricciflow/continual_learning/results/final/fmnist/rel_mem_s1000/seed0.json
+exists /mnt/c/Users/Kaustav/Desktop/ricciflow/continual_learning/results/final/fmnist/rel_new_s10/seed0.json
+exists /mnt/c/Users/Kaustav/Desktop/ricciflow/continual_learning/results/final/fmnist/feat_new_s10/seed0.json
+exists /mnt/c/Users/Kaustav/Desktop/ricciflow/continual_learning/results/final/fmnist/feat_mem_s10000/seed0.json
+exists /mnt/c/Users/Kaustav/Desktop/ricciflow/continual_learning/results/final/fmnist/finetune/seed0.json
+exists /mnt/c/Users/Kaustav/Desktop/ricciflow/continual_learning/results/final/fmnist/ricci_new_s0.001/seed1.json
+exists /mnt/c/Users/Kaustav/Desktop/ricciflow/continual_learning/results/final/fmnist/ricci_mem_s1/seed1.json
+exists /mnt/c/Users/Kaustav/Desktop/ricciflow/continual_learning/results/final/fmnist/lengths_new_s0.1/seed1.json
+exists /mnt/c/Users/Kaustav/Desktop/ricciflow/continual_learning/results/final/fmnist/rel_new_s10/seed1.json
+exists /mnt/c/Users/Kaustav/Desktop/ricciflow/continual_learning/results/final/fmnist/lengths_mem_s0.1/seed1.json
+exists /mnt/c/Users/Kaustav/Desktop/ricciflow/continual_learning/results/final/fmnist/rel_mem_s1000/seed1.json
+exists /mnt/c/Users/Kaustav/Desktop/ricciflow/continual_learning/results/final/fmnist/feat_new_s10/seed1.json
+exists /mnt/c/Users/Kaustav/Desktop/ricciflow/continual_learning/results/final/fmnist/feat_mem_s10000/seed1.json
+exists /mnt/c/Users/Kaustav/Desktop/ricciflow/continual_learning/results/final/fmnist/finetune/seed1.json
+exists /mnt/c/Users/Kaustav/Desktop/ricciflow/continual_learning/results/final/fmnist/ricci_new_s0.001/seed2.json
+exists /mnt/c/Users/Kaustav/Desktop/ricciflow/continual_learning/results/final/fmnist/ricci_mem_s1/seed2.json
+exists /mnt/c/Users/Kaustav/Desktop/ricciflow/continual_learning/results/final/fmnist/lengths_new_s0.1/seed2.json
+exists /mnt/c/Users/Kaustav/Desktop/ricciflow/continual_learning/results/final/fmnist/lengths_mem_s0.1/seed2.json
+exists /mnt/c/Users/Kaustav/Desktop/ricciflow/continual_learning/results/final/fmnist/rel_new_s10/seed2.json
+exists /mnt/c/Users/Kaustav/Desktop/ricciflow/continual_learning/results/final/fmnist/rel_mem_s1000/seed2.json
+exists /mnt/c/Users/Kaustav/Desktop/ricciflow/continual_learning/results/final/fmnist/feat_new_s10/seed2.json
+exists /mnt/c/Users/Kaustav/Desktop/ricciflow/continual_learning/results/final/fmnist/feat_mem_s10000/seed2.json
+exists /mnt/c/Users/Kaustav/Desktop/ricciflow/continual_learning/results/final/fmnist/finetune/seed2.json
+exists /mnt/c/Users/Kaustav/Desktop/ricciflow/continual_learning/results/tuning/mnist/ricci_new_s0.001/seed100.json
+exists /mnt/c/Users/Kaustav/Desktop/ricciflow/continual_learning/results/tuning/mnist/ricci_new_s1/seed100.json
+exists /mnt/c/Users/Kaustav/Desktop/ricciflow/continual_learning/results/tuning/mnist/ricci_new_s0.1/seed100.json
+exists /mnt/c/Users/Kaustav/Desktop/ricciflow/continual_learning/results/tuning/mnist/ricci_new_s0.01/seed100.json
+exists /mnt/c/Users/Kaustav/Desktop/ricciflow/continual_learning/results/tuning/mnist/ricci_mem_s0.01/seed100.json
+exists /mnt/c/Users/Kaustav/Desktop/ricciflow/continual_learning/results/tuning/mnist/ricci_mem_s0.001/seed100.json
+exists /mnt/c/Users/Kaustav/Desktop/ricciflow/continual_learning/results/tuning/mnist/ricci_mem_s0.1/seed100.json
+exists /mnt/c/Users/Kaustav/Desktop/ricciflow/continual_learning/results/tuning/mnist/ricci_mem_s1/seed100.json
+exists /mnt/c/Users/Kaustav/Desktop/ricciflow/continual_learning/results/tuning/mnist/lengths_new_s0.001/seed100.json
+exists /mnt/c/Users/Kaustav/Desktop/ricciflow/continual_learning/results/tuning/mnist/lengths_new_s1/seed100.json
+exists /mnt/c/Users/Kaustav/Desktop/ricciflow/continual_learning/results/tuning/mnist/lengths_new_s0.1/seed100.json
+exists /mnt/c/Users/Kaustav/Desktop/ricciflow/continual_learning/results/tuning/mnist/lengths_new_s0.01/seed100.json
+exists /mnt/c/Users/Kaustav/Desktop/ricciflow/continual_learning/results/tuning/mnist/lengths_mem_s0.001/seed100.json
+exists /mnt/c/Users/Kaustav/Desktop/ricciflow/continual_learning/results/tuning/mnist/lengths_mem_s0.01/seed100.json
+exists /mnt/c/Users/Kaustav/Desktop/ricciflow/continual_learning/results/tuning/mnist/lengths_mem_s0.1/seed100.json
+exists /mnt/c/Users/Kaustav/Desktop/ricciflow/continual_learning/results/tuning/mnist/lengths_mem_s1/seed100.json
+exists /mnt/c/Users/Kaustav/Desktop/ricciflow/continual_learning/results/tuning/mnist/rel_new_s0.1/seed100.json
+exists /mnt/c/Users/Kaustav/Desktop/ricciflow/continual_learning/results/tuning/mnist/rel_new_s1/seed100.json
+exists /mnt/c/Users/Kaustav/Desktop/ricciflow/continual_learning/results/tuning/mnist/rel_new_s10/seed100.json
+exists /mnt/c/Users/Kaustav/Desktop/ricciflow/continual_learning/results/tuning/mnist/rel_new_s100/seed100.json
+exists /mnt/c/Users/Kaustav/Desktop/ricciflow/continual_learning/results/tuning/mnist/rel_mem_s10/seed100.json
+exists /mnt/c/Users/Kaustav/Desktop/ricciflow/continual_learning/results/tuning/mnist/rel_mem_s0.1/seed100.json
+exists /mnt/c/Users/Kaustav/Desktop/ricciflow/continual_learning/results/tuning/mnist/rel_mem_s1/seed100.json
+exists /mnt/c/Users/Kaustav/Desktop/ricciflow/continual_learning/results/tuning/mnist/rel_mem_s100/seed100.json
+exists /mnt/c/Users/Kaustav/Desktop/ricciflow/continual_learning/results/tuning/mnist/feat_new_s1/seed100.json
+exists /mnt/c/Users/Kaustav/Desktop/ricciflow/continual_learning/results/tuning/mnist/feat_new_s0.1/seed100.json
+exists /mnt/c/Users/Kaustav/Desktop/ricciflow/continual_learning/results/tuning/mnist/feat_new_s100/seed100.json
+exists /mnt/c/Users/Kaustav/Desktop/ricciflow/continual_learning/results/tuning/mnist/feat_new_s10/seed100.json
+exists /mnt/c/Users/Kaustav/Desktop/ricciflow/continual_learning/results/tuning/mnist/feat_mem_s0.1/seed100.json
+exists /mnt/c/Users/Kaustav/Desktop/ricciflow/continual_learning/results/tuning/mnist/feat_mem_s1/seed100.json
+exists /mnt/c/Users/Kaustav/Desktop/ricciflow/continual_learning/results/tuning/mnist/feat_mem_s10/seed100.json
+exists /mnt/c/Users/Kaustav/Desktop/ricciflow/continual_learning/results/tuning/mnist/feat_mem_s100/seed100.json
+mnist feat_mem_s0.01 seed100: avg 84.4 learned 99.4 forgetting 18.7 old-task probe 94.1 capped 0.00 66s
+mnist rel_new_s0.01 seed100: avg 77.8 learned 99.4 forgetting 27.0 old-task probe 95.5 capped 0.00 197s
+mnist lengths_mem_s10 seed100: avg 82.7 learned 96.4 forgetting 17.1 old-task probe 95.1 capped 0.60 421s
+mnist lengths_mem_s100 seed100: avg 92.4 learned 95.8 forgetting 4.2 old-task probe 95.0 capped 1.00 458s
+mnist chosen {'ricci_new': 0.1, 'ricci_mem': 0.01, 'lengths_new': 0.01, 'lengths_mem': 100.0, 'rel_new': 0.1, 'rel_mem': 1.0, 'feat_new': 1.0, 'feat_mem': 0.1}
+mnist lengths_new_s0.01 seed0: avg 73.4 learned 99.1 forgetting 32.1 old-task probe 89.4 capped 0.00 481s
+mnist lengths_mem_s100 seed0: avg 92.0 learned 93.9 forgetting 2.4 old-task probe 96.6 capped 0.88 529s
+mnist rel_new_s0.1 seed0: avg 67.8 learned 99.1 forgetting 39.1 old-task probe 87.7 capped 0.00 276s
+mnist ricci_new_s0.1 seed0: avg 70.2 learned 97.9 forgetting 34.7 old-task probe 92.9 capped 0.00 771s
+mnist ricci_mem_s0.01 seed0: avg 64.3 learned 99.3 forgetting 43.8 old-task probe 82.2 capped 0.00 815s
+mnist rel_mem_s1 seed0: avg 84.6 learned 99.1 forgetting 18.1 old-task probe 93.4 capped 0.00 316s
+mnist feat_new_s1 seed0: avg 84.7 learned 99.2 forgetting 18.1 old-task probe 91.4 capped 0.00 111s
+mnist finetune seed0: avg 71.9 learned 99.0 forgetting 33.8 old-task probe 88.9 capped 0.00 70s
+mnist feat_mem_s0.1 seed0: avg 85.2 learned 98.8 forgetting 17.0 old-task probe 88.7 capped 0.00 116s
+mnist lengths_mem_s100 seed1: avg 93.3 learned 95.9 forgetting 3.3 old-task probe 94.7 capped 1.00 471s
+mnist lengths_new_s0.01 seed1: avg 64.8 learned 99.3 forgetting 43.1 old-task probe 94.0 capped 0.00 482s
+mnist ricci_new_s0.1 seed1: avg 64.3 learned 98.8 forgetting 43.0 old-task probe 90.7 capped 0.00 764s
+mnist ricci_mem_s0.01 seed1: avg 88.8 learned 99.1 forgetting 12.9 old-task probe 96.9 capped 0.00 738s
+mnist rel_new_s0.1 seed1: avg 56.1 learned 99.4 forgetting 54.1 old-task probe 90.8 capped 0.00 260s
+mnist rel_mem_s1 seed1: avg 85.9 learned 99.3 forgetting 16.8 old-task probe 97.2 capped 0.00 262s
+mnist finetune seed1: avg 67.0 learned 99.5 forgetting 40.6 old-task probe 83.8 capped 0.00 59s
+mnist feat_new_s1 seed1: avg 71.8 learned 99.4 forgetting 34.5 old-task probe 90.1 capped 0.00 96s
+mnist feat_mem_s0.1 seed1: avg 88.1 learned 99.4 forgetting 14.1 old-task probe 95.2 capped 0.00 104s
+mnist lengths_new_s0.01 seed2: avg 60.6 learned 99.1 forgetting 48.2 old-task probe 85.7 capped 0.00 478s
+mnist lengths_mem_s100 seed2: avg 94.9 learned 97.6 forgetting 3.4 old-task probe 95.3 capped 0.98 476s
+mnist ricci_new_s0.1 seed2: avg 77.0 learned 98.9 forgetting 27.3 old-task probe 91.7 capped 0.00 706s
+mnist ricci_mem_s0.01 seed2: avg 84.8 learned 99.2 forgetting 17.9 old-task probe 93.5 capped 0.00 716s
+mnist rel_new_s0.1 seed2: avg 60.2 learned 99.3 forgetting 48.9 old-task probe 93.2 capped 0.00 241s
+mnist feat_new_s1 seed2: avg 85.2 learned 99.1 forgetting 17.3 old-task probe 93.2 capped 0.00 94s
+mnist rel_mem_s1 seed2: avg 92.4 learned 99.2 forgetting 8.5 old-task probe 94.6 capped 0.00 242s
+mnist finetune seed2: avg 72.0 learned 99.3 forgetting 34.2 old-task probe 83.3 capped 0.00 55s
+mnist feat_mem_s0.1 seed2: avg 91.3 learned 99.2 forgetting 9.9 old-task probe 93.3 capped 0.00 99s
+cifar10 ricci_new_s0.01 seed100: avg 61.0 learned 91.0 forgetting 37.5 old-task probe 80.2 capped 0.00 3019s
+cifar10 ricci_new_s0.001 seed100: avg 59.8 learned 90.7 forgetting 38.6 old-task probe 79.8 capped 0.00 3035s
+cifar10 ricci_new_s1 seed100: avg 73.0 learned 90.0 forgetting 21.2 old-task probe 85.8 capped 0.14 3051s
+cifar10 ricci_new_s0.1 seed100: avg 71.9 learned 90.2 forgetting 22.9 old-task probe 84.1 capped 0.00 3100s
+cifar10 ricci_mem_s0.001 seed100: avg 61.0 learned 91.1 forgetting 37.7 old-task probe 78.6 capped 0.00 3412s
+cifar10 ricci_mem_s0.01 seed100: avg 62.3 learned 91.0 forgetting 35.9 old-task probe 81.9 capped 0.00 3423s
+cifar10 ricci_mem_s0.1 seed100: avg 76.1 learned 90.9 forgetting 18.5 old-task probe 85.9 capped 0.00 3436s
+cifar10 ricci_mem_s1 seed100: avg 81.1 learned 91.2 forgetting 12.6 old-task probe 87.1 capped 0.05 3493s
+cifar10 lengths_new_s0.01 seed100: avg 60.2 learned 90.1 forgetting 37.4 old-task probe 80.7 capped 0.00 2838s
+cifar10 lengths_new_s0.001 seed100: avg 58.0 learned 90.8 forgetting 41.1 old-task probe 78.7 capped 0.00 2942s
+cifar10 lengths_new_s0.1 seed100: avg 68.9 learned 90.6 forgetting 27.0 old-task probe 85.0 capped 0.00 2925s
+cifar10 lengths_new_s1 seed100: avg 78.1 learned 90.4 forgetting 15.4 old-task probe 86.1 capped 0.03 2844s
+cifar10 lengths_mem_s0.001 seed100: avg 59.3 learned 91.4 forgetting 40.1 old-task probe 78.6 capped 0.00 2880s
+cifar10 lengths_mem_s1 seed100: avg 78.6 learned 91.3 forgetting 15.9 old-task probe 86.9 capped 0.02 2910s
+cifar10 lengths_mem_s0.01 seed100: avg 59.3 learned 90.3 forgetting 38.8 old-task probe 79.5 capped 0.00 2973s
+cifar10 lengths_mem_s0.1 seed100: avg 76.2 learned 90.1 forgetting 17.4 old-task probe 83.9 capped 0.00 2971s
+cifar10 rel_new_s0.1 seed100: avg 68.1 learned 91.3 forgetting 29.0 old-task probe 81.9 capped 0.00 1698s
+cifar10 rel_new_s1 seed100: avg 65.9 learned 90.4 forgetting 30.5 old-task probe 81.7 capped 0.00 1628s
+cifar10 rel_new_s10 seed100: avg 65.9 learned 90.5 forgetting 30.7 old-task probe 82.4 capped 0.08 1624s
+cifar10 rel_new_s100 seed100: avg 74.7 learned 89.3 forgetting 18.2 old-task probe 85.2 capped 0.90 1672s
+cifar10 rel_mem_s0.1 seed100: avg 67.9 learned 90.4 forgetting 28.1 old-task probe 83.9 capped 0.00 2423s
+cifar10 rel_mem_s1 seed100: avg 79.0 learned 90.9 forgetting 14.9 old-task probe 85.5 capped 0.00 2347s
+cifar10 rel_mem_s10 seed100: avg 79.0 learned 90.4 forgetting 14.3 old-task probe 86.4 capped 0.03 2350s
+cifar10 rel_mem_s100 seed100: avg 79.1 learned 90.4 forgetting 14.2 old-task probe 86.6 capped 0.26 2303s
+cifar10 feat_new_s0.1 seed100: avg 69.9 learned 90.8 forgetting 26.1 old-task probe 80.7 capped 0.00 747s
+cifar10 feat_new_s1 seed100: avg 73.6 learned 89.0 forgetting 19.2 old-task probe 86.4 capped 0.01 752s
+cifar10 feat_new_s10 seed100: avg 87.4 learned 89.0 forgetting 2.0 old-task probe 87.5 capped 0.30 757s
+cifar10 feat_new_s100 seed100: avg 86.5 learned 87.5 forgetting 1.2 old-task probe 86.8 capped 1.00 747s
+cifar10 feat_mem_s0.1 seed100: avg 62.1 learned 90.4 forgetting 35.3 old-task probe 81.7 capped 0.00 753s
+cifar10 feat_mem_s1 seed100: avg 70.8 learned 90.5 forgetting 24.6 old-task probe 84.6 capped 0.01 756s
+cifar10 feat_mem_s10 seed100: avg 77.1 learned 89.4 forgetting 15.3 old-task probe 86.7 capped 0.15 750s
+cifar10 feat_mem_s100 seed100: avg 78.1 learned 89.0 forgetting 13.7 old-task probe 86.1 capped 0.99 736s
+cifar10 lengths_new_s10 seed100: avg 83.3 learned 89.2 forgetting 7.4 old-task probe 87.4 capped 0.70 1002s
+cifar10 ricci_new_s10 seed100: avg 72.7 learned 88.9 forgetting 20.3 old-task probe 86.6 capped 0.99 1064s
+cifar10 lengths_mem_s10 seed100: avg 81.6 learned 90.9 forgetting 11.7 old-task probe 87.7 capped 0.26 1073s
+cifar10 ricci_mem_s10 seed100: avg 84.0 learned 90.6 forgetting 8.2 old-task probe 87.9 capped 0.60 1160s
+cifar10 feat_mem_s1000 seed100: avg 78.1 learned 88.6 forgetting 13.1 old-task probe 86.0 capped 1.00 560s
+cifar10 rel_new_s1000 seed100: avg 73.5 learned 89.1 forgetting 19.5 old-task probe 85.3 capped 1.00 669s
+cifar10 rel_mem_s1000 seed100: avg 81.4 learned 90.4 forgetting 11.2 old-task probe 87.6 capped 1.00 713s
+cifar10 rel_mem_s10000 seed100: avg 83.0 learned 90.3 forgetting 9.2 old-task probe 88.0 capped 1.00 970s
+cifar10 lengths_new_s100 seed100: avg 81.6 learned 89.3 forgetting 9.7 old-task probe 87.8 capped 1.00 1037s
+cifar10 lengths_mem_s100 seed100: avg 80.6 learned 90.0 forgetting 11.8 old-task probe 87.0 capped 0.96 1068s
+cifar10 ricci_mem_s100 seed100: avg 84.4 learned 90.3 forgetting 7.4 old-task probe 87.8 capped 1.00 1155s
+cifar10 feat_mem_s10000 seed100: avg 77.9 learned 88.8 forgetting 13.6 old-task probe 86.2 capped 1.00 450s
+cifar10 chosen {'ricci_new': 1.0, 'ricci_mem': 100.0, 'lengths_new': 10.0, 'lengths_mem': 10.0, 'rel_new': 100.0, 'rel_mem': 10000.0, 'feat_new': 10.0, 'feat_mem': 1000.0}
+cifar10 lengths_new_s10 seed0: avg 75.5 learned 88.8 forgetting 16.6 old-task probe 83.6 capped 0.73 1079s
+cifar10 lengths_mem_s10 seed0: avg 80.4 learned 89.8 forgetting 11.7 old-task probe 85.9 capped 0.29 1226s
+cifar10 ricci_new_s1 seed0: avg 75.4 learned 89.4 forgetting 17.5 old-task probe 85.4 capped 0.27 1239s
+cifar10 ricci_mem_s100 seed0: avg 79.3 learned 89.1 forgetting 12.3 old-task probe 85.9 capped 1.00 1605s
+cifar10 feat_new_s10 seed0: avg 83.2 learned 88.8 forgetting 7.0 old-task probe 87.0 capped 0.29 864s
+cifar10 feat_mem_s1000 seed0: avg 79.8 learned 88.0 forgetting 10.2 old-task probe 85.3 capped 1.00 747s
+cifar10 rel_new_s100 seed0: avg 74.3 learned 89.2 forgetting 18.7 old-task probe 82.7 capped 0.71 1318s
+cifar10 finetune seed0: avg 67.7 learned 91.0 forgetting 29.1 old-task probe 74.9 capped 0.00 332s
+cifar10 rel_mem_s10000 seed0: avg 78.8 learned 89.6 forgetting 13.5 old-task probe 85.6 capped 1.00 1283s
+cifar10 ricci_new_s1 seed1: avg 65.7 learned 89.9 forgetting 30.2 old-task probe 85.1 capped 0.10 1186s
+cifar10 lengths_new_s10 seed1: avg 77.3 learned 88.4 forgetting 13.9 old-task probe 86.9 capped 0.66 1132s
+cifar10 ricci_mem_s100 seed1: avg 85.0 learned 89.9 forgetting 6.2 old-task probe 87.7 capped 1.00 1349s
+cifar10 lengths_mem_s10 seed1: avg 79.2 learned 90.0 forgetting 13.4 old-task probe 87.7 capped 0.32 1238s
+cifar10 feat_new_s10 seed1: avg 85.4 learned 89.2 forgetting 4.7 old-task probe 88.2 capped 0.30 627s
+cifar10 rel_new_s100 seed1: avg 70.1 learned 88.6 forgetting 23.2 old-task probe 85.9 capped 0.78 898s
+cifar10 feat_mem_s1000 seed1: avg 82.5 learned 88.9 forgetting 8.0 old-task probe 86.7 capped 1.00 716s
+cifar10 rel_mem_s10000 seed1: avg 79.0 learned 89.7 forgetting 13.3 old-task probe 87.2 capped 1.00 1077s
+cifar10 finetune seed1: avg 62.1 learned 91.3 forgetting 36.5 old-task probe 75.5 capped 0.00 403s
+cifar10 ricci_new_s1 seed2: avg 71.4 learned 89.5 forgetting 22.7 old-task probe 85.0 capped 0.10 1280s
+cifar10 lengths_new_s10 seed2: avg 82.5 learned 89.5 forgetting 8.7 old-task probe 88.3 capped 0.73 1120s
+cifar10 ricci_mem_s100 seed2: avg 84.2 learned 90.4 forgetting 7.7 old-task probe 87.7 capped 1.00 1343s
+cifar10 lengths_mem_s10 seed2: avg 85.5 learned 90.7 forgetting 6.4 old-task probe 87.9 capped 0.29 1209s
+cifar10 feat_new_s10 seed2: avg 85.2 learned 88.9 forgetting 4.6 old-task probe 87.7 capped 0.32 590s
+cifar10 rel_new_s100 seed2: avg 78.1 learned 89.7 forgetting 14.5 old-task probe 86.8 capped 0.72 834s
+cifar10 feat_mem_s1000 seed2: avg 76.8 learned 88.2 forgetting 14.2 old-task probe 85.5 capped 1.00 652s
+cifar10 rel_mem_s10000 seed2: avg 82.0 learned 89.7 forgetting 9.7 old-task probe 87.0 capped 1.00 890s
+cifar10 finetune seed2: avg 57.6 learned 91.6 forgetting 42.4 old-task probe 80.3 capped 0.00 276s

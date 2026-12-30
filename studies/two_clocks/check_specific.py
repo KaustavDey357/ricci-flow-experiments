@@ -14,7 +14,7 @@ def specific(a, b, A, y):
     return pearson(res(K), res(lb - la))
 
 
-X, y = C.load_train(os.path.expanduser("~/projects/Ricci-Flow_Feature-Geometry/data")); _, _, p = C.split_indices(y); yp = torch.tensor(y[p])
+X, y = C.load_train(os.path.join(os.path.dirname(os.path.abspath(__file__)), "../../data")); _, _, p = C.split_indices(y); yp = torch.tensor(y[p])
 x = torch.tensor(X[p] / 255., dtype=torch.float32); x = (x - x.mean((0, 2, 3), keepdim=True)) / x.std((0, 2, 3), keepdim=True)
 def move(h, kind, eps, k):
     A = knn_graph(h, k); K = curvature(A, "approx_orc"); deg = A.sum(1, keepdim=True)

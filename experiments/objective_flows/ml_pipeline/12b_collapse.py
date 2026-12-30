@@ -1,7 +1,7 @@
 """Neural-collapse link: for each class, is the layer step where it tightens most also the step where its curvature rises most / evens out most?"""
 import json, os, numpy as np
 from pathlib import Path
-R = Path(os.path.expanduser("~/objective_flows_runs/final"))
+R = Path(os.path.join(os.path.dirname(os.path.abspath(__file__)), "../../../runs/objective_flows/final"))
 for s in ["untrained", "ce", "reg", "simclr", "vicreg", "ae", "ce_randlab"]:
     up = ev = n = 0; steps = []
     for f in R.glob(f"{s}/seed*/done.json"):

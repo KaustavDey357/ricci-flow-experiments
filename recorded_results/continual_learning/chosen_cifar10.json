@@ -1,0 +1,10 @@
+{
+ "ricci_new": 1.0,
+ "ricci_mem": 100.0,
+ "lengths_new": 10.0,
+ "lengths_mem": 10.0,
+ "rel_new": 100.0,
+ "rel_mem": 10000.0,
+ "feat_new": 10.0,
+ "feat_mem": 1000.0
+}

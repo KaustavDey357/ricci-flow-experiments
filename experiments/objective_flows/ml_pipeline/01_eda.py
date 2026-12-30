@@ -13,7 +13,7 @@ import guard
 import flow_metrics as fm
 from backbone import ResNet18
 torch.set_num_threads(2)
-DATA = Path(os.environ.get("RICCI_DATA", os.path.expanduser("~/projects/Ricci-Flow_Feature-Geometry/data")))
+DATA = Path(os.environ.get("RICCI_DATA", os.path.join(os.path.dirname(os.path.abspath(__file__)), "../../../data")))
 NAMES = "plane car bird cat deer dog frog horse ship truck".split()
 
 

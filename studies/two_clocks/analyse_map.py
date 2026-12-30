@@ -3,7 +3,7 @@ import json, torch, numpy as np, pandas as pd
 from analyse import *
 from measure import gram_rows
 import common as C, os
-X, y = C.load_train(os.path.expanduser("~/projects/Ricci-Flow_Feature-Geometry/data")); _, _, p = C.split_indices(y); yp = torch.tensor(y[p])
+X, y = C.load_train(os.path.join(os.path.dirname(os.path.abspath(__file__)), "../../data")); _, _, p = C.split_indices(y); yp = torch.tensor(y[p])
 torch.set_num_threads(2); rows = []
 def G(c, s, what, yy):
     z = np.load(R / c / f"seed{s}/features.npz"); L = int(z["n_layers"])

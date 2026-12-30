@@ -42,7 +42,7 @@ def main():
     a = a.parse_args(); dev = a.device; torch.set_num_threads(2)
     out = HERE / a.out; out.mkdir(parents=True, exist_ok=True)
     if (out / "done.json").exists(): print("skip", out); return
-    X, y = C.load_train(os.environ.get("CIFAR_ROOT", os.path.expanduser("~/projects/Ricci-Flow_Feature-Geometry/data")))
+    X, y = C.load_train(os.environ.get("CIFAR_ROOT", os.path.join(os.path.dirname(os.path.abspath(__file__)), "../../data")))
     tr, va, _ = C.split_indices(y)
     if a.limit: tr, va = tr[:a.limit], va[:a.limit]
     st = json.loads((HERE / "ml_pipeline/pixel_stats.json").read_text())

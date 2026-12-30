@@ -1,6 +1,7 @@
 #!/bin/bash
+. "$(dirname "$(readlink -f "$0")")/../../env.sh"
 # Tuning (seed 100) -> choose strengths -> final runs (seeds 0 1 2). Resumable: finished runs are skipped.
-D=$(cd "$(dirname "$0")" && pwd); R=$D/results; PY=$HOME/projects/Ricci-Flow_Feature-Geometry/.venv/bin/python
+D=$(cd "$(dirname "$0")" && pwd); R=$D/results
 export OMP_NUM_THREADS=2 PYTHONDONTWRITEBYTECODE=1
 mkdir -p $R; cd $D
 {

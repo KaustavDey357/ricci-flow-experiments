@@ -12,7 +12,7 @@ N = 1000
 
 
 def images():
-    d = pickle.load(open(os.path.expanduser("~/projects/Ricci-Flow_Feature-Geometry/data/cifar-10-batches-py/test_batch"), "rb"), encoding="latin1")
+    d = pickle.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "../../data/cifar-10-batches-py/test_batch"), "rb"), encoding="latin1")
     y = np.array(d["labels"]); rng = np.random.default_rng(0)
     cls = [rng.permutation(np.where(y == c)[0]) for c in range(10)]
     for r in range(2):

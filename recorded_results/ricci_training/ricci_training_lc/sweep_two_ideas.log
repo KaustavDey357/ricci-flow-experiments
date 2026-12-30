@@ -1,0 +1,1503 @@
+=== attempt 1 Mon Dec 14 20:31:07 UTC 2026
+exists results/ricci_training_lc/circles/n16/ce_d8/seed0.json
+circles n16/ceRS_lam0.1_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed0: probe_last=69.3 knn=70.7 head=71.10000252723694 ricci_coef=None train 5s
+exists results/ricci_training_lc/circles/n32/ce_d8/seed0.json
+circles n16/ceRS_lam1.0_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed0: probe_last=62.0 knn=51.7 head=53.60000133514404 ricci_coef=None train 5s
+circles n16/ceB_lam0.1_s1000_m2.0_from-1_approx_orc_k25_d8 seed0: probe_last=71.9 knn=72.0 head=72.00000286102295 ricci_coef=None train 5s
+circles n16/ceB_lam1.0_s1000_m2.0_from-1_approx_orc_k25_d8 seed0: probe_last=79.6 knn=80.0 head=79.40000295639038 ricci_coef=None train 5s
+exists results/ricci_training_lc/circles/n64/ce_d8/seed0.json
+circles n32/ceRS_lam0.1_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed0: probe_last=73.1 knn=73.4 head=72.2000002861023 ricci_coef=None train 5s
+circles n32/ceRS_lam1.0_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed0: probe_last=52.0 knn=53.6 head=51.99999809265137 ricci_coef=None train 5s
+circles n32/ceB_lam0.1_s1000_m2.0_from-1_approx_orc_k25_d8 seed0: probe_last=91.7 knn=92.0 head=92.59999990463257 ricci_coef=None train 6s
+circles n32/ceB_lam1.0_s1000_m2.0_from-1_approx_orc_k25_d8 seed0: probe_last=98.2 knn=91.2 head=89.20000195503235 ricci_coef=None train 6s
+exists results/ricci_training_lc/circles/n128/ce_d8/seed0.json
+circles n64/ceRS_lam0.1_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed0: probe_last=96.1 knn=96.1 head=96.39999866485596 ricci_coef=None train 7s
+circles n64/ceRS_lam1.0_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed0: probe_last=83.0 knn=94.3 head=71.79999947547913 ricci_coef=None train 7s
+circles n64/ceB_lam0.1_s1000_m2.0_from-1_approx_orc_k25_d8 seed0: probe_last=99.4 knn=99.3 head=99.29999709129333 ricci_coef=None train 9s
+circles n64/ceB_lam1.0_s1000_m2.0_from-1_approx_orc_k25_d8 seed0: probe_last=99.6 knn=99.8 head=99.09999966621399 ricci_coef=None train 9s
+exists results/ricci_training_lc/circles/n256/ce_d8/seed0.json
+circles n128/ceRS_lam0.1_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed0: probe_last=82.6 knn=93.7 head=65.20000100135803 ricci_coef=None train 10s
+circles n128/ceB_lam0.1_s1000_m2.0_from-1_approx_orc_k25_d8 seed0: probe_last=100.0 knn=100.0 head=100.0 ricci_coef=None train 12s
+circles n128/ceRS_lam1.0_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed0: probe_last=94.9 knn=98.1 head=73.29999804496765 ricci_coef=None train 10s
+circles n128/ceB_lam1.0_s1000_m2.0_from-1_approx_orc_k25_d8 seed0: probe_last=99.8 knn=99.9 head=99.80000257492065 ricci_coef=None train 12s
+exists results/ricci_training_lc/circles/n1000/ce_d8/seed0.json
+circles n256/ceRS_lam0.1_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed0: probe_last=93.4 knn=98.3 head=60.600000619888306 ricci_coef=None train 17s
+circles n256/ceRS_lam1.0_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed0: probe_last=86.6 knn=99.3 head=69.9999988079071 ricci_coef=None train 19s
+circles n256/ceB_lam0.1_s1000_m2.0_from-1_approx_orc_k25_d8 seed0: probe_last=99.6 knn=99.6 head=99.59999918937683 ricci_coef=None train 22s
+circles n256/ceB_lam1.0_s1000_m2.0_from-1_approx_orc_k25_d8 seed0: probe_last=99.8 knn=99.5 head=97.69999980926514 ricci_coef=None train 26s
+exists results/ricci_training_lc/4circles/n16/ce_d8/seed0.json
+4circles n16/ceRS_lam0.1_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed0: probe_last=69.6 knn=69.2 head=69.80000138282776 ricci_coef=None train 12s
+circles n1000/ceRS_lam0.1_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed0: probe_last=100.0 knn=99.9 head=50.0 ricci_coef=None train 52s
+circles n1000/ceRS_lam1.0_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed0: probe_last=98.2 knn=99.9 head=50.0 ricci_coef=None train 51s
+4circles n16/ceB_lam0.1_s1000_m2.0_from-1_approx_orc_k25_d8 seed0: probe_last=68.0 knn=68.6 head=68.50000023841858 ricci_coef=None train 10s
+4circles n16/ceRS_lam1.0_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed0: probe_last=65.6 knn=64.9 head=55.900001525878906 ricci_coef=None train 8s
+circles n1000/ceB_lam0.1_s1000_m2.0_from-1_approx_orc_k25_d8 seed0: probe_last=100.0 knn=100.0 head=99.29999709129333 ricci_coef=None train 67s
+exists results/ricci_training_lc/4circles/n32/ce_d8/seed0.json
+4circles n16/ceB_lam1.0_s1000_m2.0_from-1_approx_orc_k25_d8 seed0: probe_last=46.3 knn=83.7 head=48.899999260902405 ricci_coef=None train 7s
+circles n1000/ceB_lam1.0_s1000_m2.0_from-1_approx_orc_k25_d8 seed0: probe_last=99.9 knn=99.9 head=50.0 ricci_coef=None train 65s
+4circles n32/ceRS_lam0.1_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed0: probe_last=75.8 knn=75.2 head=75.90000033378601 ricci_coef=None train 6s
+exists results/ricci_training_lc/4circles/n64/ce_d8/seed0.json
+4circles n32/ceRS_lam1.0_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed0: probe_last=58.7 knn=70.6 head=38.600000739097595 ricci_coef=None train 5s
+4circles n32/ceB_lam0.1_s1000_m2.0_from-1_approx_orc_k25_d8 seed0: probe_last=56.6 knn=72.6 head=55.69999814033508 ricci_coef=None train 7s
+4circles n32/ceB_lam1.0_s1000_m2.0_from-1_approx_orc_k25_d8 seed0: probe_last=52.6 knn=72.2 head=52.799999713897705 ricci_coef=None train 6s
+4circles n64/ceRS_lam0.1_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed0: probe_last=51.5 knn=55.6 head=42.80000030994415 ricci_coef=None train 6s
+exists results/ricci_training_lc/4circles/n128/ce_d8/seed0.json
+4circles n64/ceRS_lam1.0_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed0: probe_last=64.9 knn=74.4 head=41.80000126361847 ricci_coef=None train 6s
+4circles n64/ceB_lam0.1_s1000_m2.0_from-1_approx_orc_k25_d8 seed0: probe_last=53.5 knn=76.2 head=49.300000071525574 ricci_coef=None train 8s
+4circles n64/ceB_lam1.0_s1000_m2.0_from-1_approx_orc_k25_d8 seed0: probe_last=60.4 knn=77.0 head=55.19999861717224 ricci_coef=None train 7s
+exists results/ricci_training_lc/4circles/n256/ce_d8/seed0.json
+4circles n128/ceRS_lam0.1_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed0: probe_last=66.8 knn=80.7 head=61.000001430511475 ricci_coef=None train 9s
+4circles n128/ceRS_lam1.0_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed0: probe_last=62.4 knn=81.1 head=49.799999594688416 ricci_coef=None train 9s
+4circles n128/ceB_lam0.1_s1000_m2.0_from-1_approx_orc_k25_d8 seed0: probe_last=60.3 knn=79.9 head=58.49999785423279 ricci_coef=None train 12s
+4circles n128/ceB_lam1.0_s1000_m2.0_from-1_approx_orc_k25_d8 seed0: probe_last=69.2 knn=78.8 head=57.200002670288086 ricci_coef=None train 11s
+exists results/ricci_training_lc/4circles/n1000/ce_d8/seed0.json
+4circles n256/ceRS_lam0.1_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed0: probe_last=58.3 knn=78.8 head=60.9000027179718 ricci_coef=None train 16s
+4circles n256/ceB_lam0.1_s1000_m2.0_from-1_approx_orc_k25_d8 seed0: probe_last=69.0 knn=86.1 head=39.30000066757202 ricci_coef=None train 20s
+4circles n256/ceRS_lam1.0_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed0: probe_last=60.7 knn=82.2 head=58.20000171661377 ricci_coef=None train 17s
+4circles n256/ceB_lam1.0_s1000_m2.0_from-1_approx_orc_k25_d8 seed0: probe_last=64.2 knn=87.4 head=16.300000250339508 ricci_coef=None train 21s
+exists results/ricci_training_lc/cylinders/n16/ce_d8/seed0.json
+cylinders n16/ceRS_lam0.1_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed0: probe_last=70.8 knn=69.5 head=70.70000171661377 ricci_coef=None train 11s
+4circles n1000/ceRS_lam0.1_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed0: probe_last=81.0 knn=95.1 head=83.70000123977661 ricci_coef=None train 46s
+4circles n1000/ceRS_lam1.0_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed0: probe_last=81.2 knn=94.3 head=83.70000123977661 ricci_coef=None train 48s
+cylinders n16/ceRS_lam1.0_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed0: probe_last=73.2 knn=69.8 head=73.19999933242798 ricci_coef=None train 8s
+cylinders n16/ceB_lam0.1_s1000_m2.0_from-1_approx_orc_k25_d8 seed0: probe_last=70.3 knn=70.2 head=70.09999752044678 ricci_coef=None train 11s
+exists results/ricci_training_lc/cylinders/n32/ce_d8/seed0.json
+4circles n1000/ceB_lam0.1_s1000_m2.0_from-1_approx_orc_k25_d8 seed0: probe_last=85.1 knn=95.9 head=83.70000123977661 ricci_coef=None train 63s
+cylinders n16/ceB_lam1.0_s1000_m2.0_from-1_approx_orc_k25_d8 seed0: probe_last=57.6 knn=50.0 head=57.499998807907104 ricci_coef=None train 8s
+4circles n1000/ceB_lam1.0_s1000_m2.0_from-1_approx_orc_k25_d8 seed0: probe_last=89.8 knn=96.3 head=83.70000123977661 ricci_coef=None train 61s
+cylinders n32/ceRS_lam0.1_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed0: probe_last=67.3 knn=62.1 head=67.29999780654907 ricci_coef=None train 6s
+cylinders n32/ceRS_lam1.0_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed0: probe_last=71.0 knn=71.3 head=71.10000252723694 ricci_coef=None train 6s
+exists results/ricci_training_lc/cylinders/n64/ce_d8/seed0.json
+cylinders n32/ceB_lam0.1_s1000_m2.0_from-1_approx_orc_k25_d8 seed0: probe_last=69.9 knn=69.9 head=69.9999988079071 ricci_coef=None train 7s
+cylinders n64/ceRS_lam0.1_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed0: probe_last=80.4 knn=80.5 head=80.40000200271606 ricci_coef=None train 6s
+cylinders n32/ceB_lam1.0_s1000_m2.0_from-1_approx_orc_k25_d8 seed0: probe_last=53.0 knn=64.9 head=52.99999713897705 ricci_coef=None train 7s
+exists results/ricci_training_lc/cylinders/n128/ce_d8/seed0.json
+cylinders n64/ceRS_lam1.0_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed0: probe_last=72.9 knn=69.1 head=53.29999923706055 ricci_coef=None train 7s
+cylinders n64/ceB_lam0.1_s1000_m2.0_from-1_approx_orc_k25_d8 seed0: probe_last=81.8 knn=81.9 head=81.80000185966492 ricci_coef=None train 8s
+cylinders n64/ceB_lam1.0_s1000_m2.0_from-1_approx_orc_k25_d8 seed0: probe_last=85.9 knn=86.1 head=85.6000006198883 ricci_coef=None train 8s
+exists results/ricci_training_lc/cylinders/n256/ce_d8/seed0.json
+cylinders n128/ceRS_lam0.1_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed0: probe_last=90.0 knn=90.0 head=89.99999761581421 ricci_coef=None train 10s
+cylinders n128/ceRS_lam1.0_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed0: probe_last=80.9 knn=81.8 head=81.40000104904175 ricci_coef=None train 10s
+cylinders n128/ceB_lam0.1_s1000_m2.0_from-1_approx_orc_k25_d8 seed0: probe_last=90.8 knn=90.9 head=91.29999876022339 ricci_coef=None train 11s
+cylinders n128/ceB_lam1.0_s1000_m2.0_from-1_approx_orc_k25_d8 seed0: probe_last=92.2 knn=92.7 head=82.8000009059906 ricci_coef=None train 12s
+exists results/ricci_training_lc/cylinders/n1000/ce_d8/seed0.json
+cylinders n256/ceRS_lam0.1_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed0: probe_last=92.7 knn=92.7 head=92.69999861717224 ricci_coef=None train 16s
+cylinders n256/ceB_lam0.1_s1000_m2.0_from-1_approx_orc_k25_d8 seed0: probe_last=94.2 knn=94.2 head=94.19999718666077 ricci_coef=None train 19s
+cylinders n256/ceRS_lam1.0_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed0: probe_last=68.6 knn=82.5 head=55.69999814033508 ricci_coef=None train 17s
+cylinders n256/ceB_lam1.0_s1000_m2.0_from-1_approx_orc_k25_d8 seed0: probe_last=91.4 knn=91.9 head=91.20000004768372 ricci_coef=None train 21s
+exists results/ricci_training_lc/tori/n16/ce_d8/seed0.json
+tori n16/ceRS_lam0.1_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed0: probe_last=82.0 knn=82.0 head=81.80000185966492 ricci_coef=None train 11s
+cylinders n1000/ceRS_lam0.1_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed0: probe_last=83.3 knn=93.5 head=50.0 ricci_coef=None train 48s
+cylinders n1000/ceRS_lam1.0_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed0: probe_last=84.9 knn=94.1 head=50.0 ricci_coef=None train 49s
+tori n16/ceB_lam0.1_s1000_m2.0_from-1_approx_orc_k25_d8 seed0: probe_last=85.1 knn=84.9 head=85.10000109672546 ricci_coef=None train 10s
+tori n16/ceRS_lam1.0_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed0: probe_last=82.9 knn=83.6 head=83.49999785423279 ricci_coef=None train 8s
+cylinders n1000/ceB_lam0.1_s1000_m2.0_from-1_approx_orc_k25_d8 seed0: probe_last=97.0 knn=96.9 head=96.49999737739563 ricci_coef=None train 62s
+exists results/ricci_training_lc/tori/n32/ce_d8/seed0.json
+tori n16/ceB_lam1.0_s1000_m2.0_from-1_approx_orc_k25_d8 seed0: probe_last=76.3 knn=50.0 head=74.80000257492065 ricci_coef=None train 7s
+cylinders n1000/ceB_lam1.0_s1000_m2.0_from-1_approx_orc_k25_d8 seed0: probe_last=97.2 knn=96.9 head=50.0 ricci_coef=None train 60s
+tori n32/ceRS_lam0.1_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed0: probe_last=86.7 knn=86.7 head=86.69999837875366 ricci_coef=None train 6s
+tori n32/ceB_lam0.1_s1000_m2.0_from-1_approx_orc_k25_d8 seed0: probe_last=87.6 knn=87.5 head=87.5 ricci_coef=None train 7s
+tori n32/ceRS_lam1.0_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed0: probe_last=88.7 knn=88.2 head=88.09999823570251 ricci_coef=None train 6s
+exists results/ricci_training_lc/tori/n64/ce_d8/seed0.json
+tori n32/ceB_lam1.0_s1000_m2.0_from-1_approx_orc_k25_d8 seed0: probe_last=86.7 knn=86.6 head=86.2999975681305 ricci_coef=None train 7s
+tori n64/ceRS_lam0.1_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed0: probe_last=93.2 knn=93.3 head=93.19999814033508 ricci_coef=None train 6s
+tori n64/ceRS_lam1.0_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed0: probe_last=93.6 knn=93.8 head=93.59999895095825 ricci_coef=None train 7s
+tori n64/ceB_lam0.1_s1000_m2.0_from-1_approx_orc_k25_d8 seed0: probe_last=90.2 knn=90.5 head=90.49999713897705 ricci_coef=None train 8s
+exists results/ricci_training_lc/tori/n128/ce_d8/seed0.json
+tori n64/ceB_lam1.0_s1000_m2.0_from-1_approx_orc_k25_d8 seed0: probe_last=61.1 knn=77.5 head=61.10000014305115 ricci_coef=None train 8s
+exists results/ricci_training_lc/tori/n256/ce_d8/seed0.json
+tori n128/ceRS_lam0.1_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed0: probe_last=97.8 knn=97.8 head=97.79999852180481 ricci_coef=None train 10s
+tori n128/ceRS_lam1.0_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed0: probe_last=95.4 knn=95.7 head=95.89999914169312 ricci_coef=None train 10s
+tori n128/ceB_lam0.1_s1000_m2.0_from-1_approx_orc_k25_d8 seed0: probe_last=90.2 knn=90.2 head=89.3999993801117 ricci_coef=None train 12s
+tori n128/ceB_lam1.0_s1000_m2.0_from-1_approx_orc_k25_d8 seed0: probe_last=96.8 knn=96.9 head=96.8999981880188 ricci_coef=None train 12s
+exists results/ricci_training_lc/tori/n1000/ce_d8/seed0.json
+tori n256/ceRS_lam0.1_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed0: probe_last=94.3 knn=94.1 head=94.40000057220459 ricci_coef=None train 15s
+tori n256/ceB_lam0.1_s1000_m2.0_from-1_approx_orc_k25_d8 seed0: probe_last=97.0 knn=96.9 head=97.2000002861023 ricci_coef=None train 20s
+tori n256/ceRS_lam1.0_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed0: probe_last=95.0 knn=95.4 head=95.20000219345093 ricci_coef=None train 18s
+tori n256/ceB_lam1.0_s1000_m2.0_from-1_approx_orc_k25_d8 seed0: probe_last=96.7 knn=95.0 head=80.9000015258789 ricci_coef=None train 22s
+exists results/ricci_training_lc/mnist17/n16/ce_d8/seed0.json
+mnist17 n16/ceRS_lam0.1_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed0: probe_last=90.6 knn=91.4 head=90.70000052452087 ricci_coef=None train 11s
+tori n1000/ceRS_lam0.1_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed0: probe_last=99.0 knn=99.0 head=99.00000095367432 ricci_coef=None train 48s
+tori n1000/ceRS_lam1.0_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed0: probe_last=97.2 knn=96.9 head=96.49999737739563 ricci_coef=None train 50s
+mnist17 n16/ceB_lam0.1_s1000_m2.0_from-1_approx_orc_k25_d8 seed0: probe_last=94.1 knn=94.0 head=93.99999976158142 ricci_coef=None train 10s
+tori n1000/ceB_lam0.1_s1000_m2.0_from-1_approx_orc_k25_d8 seed0: probe_last=98.6 knn=98.5 head=98.50000143051147 ricci_coef=None train 61s
+mnist17 n16/ceRS_lam1.0_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed0: probe_last=94.7 knn=94.5 head=94.80000138282776 ricci_coef=None train 9s
+exists results/ricci_training_lc/mnist17/n32/ce_d8/seed0.json
+tori n1000/ceB_lam1.0_s1000_m2.0_from-1_approx_orc_k25_d8 seed0: probe_last=98.3 knn=98.4 head=50.0 ricci_coef=None train 60s
+mnist17 n16/ceB_lam1.0_s1000_m2.0_from-1_approx_orc_k25_d8 seed0: probe_last=94.6 knn=94.7 head=94.90000009536743 ricci_coef=None train 7s
+mnist17 n32/ceRS_lam0.1_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed0: probe_last=91.6 knn=91.9 head=91.29999876022339 ricci_coef=None train 7s
+mnist17 n32/ceB_lam0.1_s1000_m2.0_from-1_approx_orc_k25_d8 seed0: probe_last=93.6 knn=93.6 head=93.59999895095825 ricci_coef=None train 7s
+exists results/ricci_training_lc/mnist17/n64/ce_d8/seed0.json
+mnist17 n32/ceRS_lam1.0_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed0: probe_last=96.5 knn=94.3 head=96.49999737739563 ricci_coef=None train 6s
+mnist17 n32/ceB_lam1.0_s1000_m2.0_from-1_approx_orc_k25_d8 seed0: probe_last=95.1 knn=95.1 head=95.49999833106995 ricci_coef=None train 7s
+mnist17 n64/ceRS_lam0.1_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed0: probe_last=86.0 knn=80.6 head=85.19999980926514 ricci_coef=None train 7s
+mnist17 n64/ceB_lam0.1_s1000_m2.0_from-1_approx_orc_k25_d8 seed0: probe_last=96.1 knn=96.2 head=96.20000123977661 ricci_coef=None train 8s
+mnist17 n64/ceRS_lam1.0_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed0: probe_last=95.7 knn=95.9 head=95.89999914169312 ricci_coef=None train 7s
+exists results/ricci_training_lc/mnist17/n128/ce_d8/seed0.json
+mnist17 n64/ceB_lam1.0_s1000_m2.0_from-1_approx_orc_k25_d8 seed0: probe_last=95.6 knn=95.6 head=95.49999833106995 ricci_coef=None train 8s
+exists results/ricci_training_lc/mnist17/n256/ce_d8/seed0.json
+mnist17 n128/ceRS_lam0.1_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed0: probe_last=95.7 knn=95.8 head=95.70000171661377 ricci_coef=None train 10s
+mnist17 n128/ceB_lam0.1_s1000_m2.0_from-1_approx_orc_k25_d8 seed0: probe_last=96.3 knn=96.2 head=96.10000252723694 ricci_coef=None train 12s
+mnist17 n128/ceRS_lam1.0_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed0: probe_last=96.5 knn=96.5 head=97.2000002861023 ricci_coef=None train 11s
+mnist17 n128/ceB_lam1.0_s1000_m2.0_from-1_approx_orc_k25_d8 seed0: probe_last=96.4 knn=96.6 head=96.60000205039978 ricci_coef=None train 12s
+exists results/ricci_training_lc/mnist17/n1024/ce_d8/seed0.json
+mnist17 n256/ceRS_lam0.1_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed0: probe_last=95.4 knn=95.3 head=95.49999833106995 ricci_coef=None train 16s
+mnist17 n256/ceRS_lam1.0_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed0: probe_last=97.1 knn=96.6 head=97.89999723434448 ricci_coef=None train 17s
+mnist17 n256/ceB_lam0.1_s1000_m2.0_from-1_approx_orc_k25_d8 seed0: probe_last=97.3 knn=97.4 head=97.39999771118164 ricci_coef=None train 21s
+mnist17 n256/ceB_lam1.0_s1000_m2.0_from-1_approx_orc_k25_d8 seed0: probe_last=97.4 knn=97.4 head=97.50000238418579 ricci_coef=None train 21s
+exists results/ricci_training_lc/circles/n16/ce_d8/seed1.json
+circles n16/ceRS_lam0.1_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed1: probe_last=70.7 knn=67.7 head=70.80000042915344 ricci_coef=None train 10s
+mnist17 n1024/ceRS_lam0.1_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed0: probe_last=98.8 knn=98.9 head=98.69999885559082 ricci_coef=None train 48s
+circles n16/ceB_lam0.1_s1000_m2.0_from-1_approx_orc_k25_d8 seed1: probe_last=89.6 knn=89.4 head=89.20000195503235 ricci_coef=None train 10s
+mnist17 n1024/ceRS_lam1.0_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed0: probe_last=97.5 knn=98.3 head=97.50000238418579 ricci_coef=None train 49s
+circles n16/ceRS_lam1.0_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed1: probe_last=57.0 knn=51.3 head=51.39999985694885 ricci_coef=None train 8s
+mnist17 n1024/ceB_lam0.1_s1000_m2.0_from-1_approx_orc_k25_d8 seed0: probe_last=99.2 knn=99.2 head=99.19999837875366 ricci_coef=None train 61s
+exists results/ricci_training_lc/circles/n32/ce_d8/seed1.json
+circles n16/ceB_lam1.0_s1000_m2.0_from-1_approx_orc_k25_d8 seed1: probe_last=97.0 knn=96.9 head=97.10000157356262 ricci_coef=None train 7s
+circles n32/ceRS_lam0.1_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed1: probe_last=96.9 knn=97.0 head=96.8999981880188 ricci_coef=None train 6s
+mnist17 n1024/ceB_lam1.0_s1000_m2.0_from-1_approx_orc_k25_d8 seed0: probe_last=99.0 knn=99.2 head=63.30000162124634 ricci_coef=None train 62s
+circles n32/ceB_lam0.1_s1000_m2.0_from-1_approx_orc_k25_d8 seed1: probe_last=98.9 knn=99.0 head=98.90000224113464 ricci_coef=None train 8s
+exists results/ricci_training_lc/circles/n64/ce_d8/seed1.json
+circles n32/ceRS_lam1.0_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed1: probe_last=69.3 knn=66.7 head=69.59999799728394 ricci_coef=None train 7s
+circles n32/ceB_lam1.0_s1000_m2.0_from-1_approx_orc_k25_d8 seed1: probe_last=98.9 knn=99.1 head=97.79999852180481 ricci_coef=None train 6s
+circles n64/ceRS_lam0.1_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed1: probe_last=70.8 knn=71.8 head=70.49999833106995 ricci_coef=None train 6s
+exists results/ricci_training_lc/circles/n128/ce_d8/seed1.json
+circles n64/ceB_lam0.1_s1000_m2.0_from-1_approx_orc_k25_d8 seed1: probe_last=100.0 knn=99.8 head=99.19999837875366 ricci_coef=None train 7s
+circles n64/ceRS_lam1.0_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed1: probe_last=72.5 knn=89.4 head=70.20000219345093 ricci_coef=None train 6s
+circles n64/ceB_lam1.0_s1000_m2.0_from-1_approx_orc_k25_d8 seed1: probe_last=99.8 knn=99.8 head=99.6999979019165 ricci_coef=None train 7s
+exists results/ricci_training_lc/circles/n256/ce_d8/seed1.json
+circles n128/ceRS_lam0.1_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed1: probe_last=89.3 knn=89.8 head=85.6000006198883 ricci_coef=None train 10s
+circles n128/ceB_lam0.1_s1000_m2.0_from-1_approx_orc_k25_d8 seed1: probe_last=99.5 knn=99.5 head=99.50000047683716 ricci_coef=None train 12s
+circles n128/ceRS_lam1.0_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed1: probe_last=98.2 knn=97.7 head=79.60000038146973 ricci_coef=None train 10s
+circles n128/ceB_lam1.0_s1000_m2.0_from-1_approx_orc_k25_d8 seed1: probe_last=99.8 knn=99.9 head=98.00000190734863 ricci_coef=None train 11s
+exists results/ricci_training_lc/circles/n1000/ce_d8/seed1.json
+circles n256/ceRS_lam0.1_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed1: probe_last=98.2 knn=99.9 head=83.09999704360962 ricci_coef=None train 16s
+circles n256/ceB_lam0.1_s1000_m2.0_from-1_approx_orc_k25_d8 seed1: probe_last=99.8 knn=99.8 head=99.50000047683716 ricci_coef=None train 20s
+circles n256/ceRS_lam1.0_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed1: probe_last=95.6 knn=99.8 head=82.4999988079071 ricci_coef=None train 18s
+circles n256/ceB_lam1.0_s1000_m2.0_from-1_approx_orc_k25_d8 seed1: probe_last=99.9 knn=99.9 head=99.6999979019165 ricci_coef=None train 22s
+exists results/ricci_training_lc/4circles/n16/ce_d8/seed1.json
+4circles n16/ceRS_lam0.1_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed1: probe_last=58.5 knn=60.3 head=57.89999961853027 ricci_coef=None train 11s
+circles n1000/ceRS_lam0.1_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed1: probe_last=97.5 knn=99.7 head=50.0 ricci_coef=None train 46s
+4circles n16/ceB_lam0.1_s1000_m2.0_from-1_approx_orc_k25_d8 seed1: probe_last=64.5 knn=64.7 head=64.60000276565552 ricci_coef=None train 11s
+4circles n16/ceRS_lam1.0_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed1: probe_last=57.7 knn=63.4 head=43.90000104904175 ricci_coef=None train 9s
+circles n1000/ceRS_lam1.0_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed1: probe_last=79.4 knn=99.9 head=50.0 ricci_coef=None train 48s
+circles n1000/ceB_lam0.1_s1000_m2.0_from-1_approx_orc_k25_d8 seed1: probe_last=99.9 knn=100.0 head=50.0 ricci_coef=None train 61s
+exists results/ricci_training_lc/4circles/n32/ce_d8/seed1.json
+4circles n16/ceB_lam1.0_s1000_m2.0_from-1_approx_orc_k25_d8 seed1: probe_last=66.3 knn=78.8 head=53.700000047683716 ricci_coef=None train 7s
+4circles n32/ceRS_lam0.1_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed1: probe_last=56.9 knn=41.7 head=38.40000033378601 ricci_coef=None train 6s
+circles n1000/ceB_lam1.0_s1000_m2.0_from-1_approx_orc_k25_d8 seed1: probe_last=99.8 knn=100.0 head=50.0 ricci_coef=None train 58s
+4circles n32/ceRS_lam1.0_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed1: probe_last=65.1 knn=35.7 head=41.200000047683716 ricci_coef=None train 6s
+exists results/ricci_training_lc/4circles/n64/ce_d8/seed1.json
+4circles n32/ceB_lam0.1_s1000_m2.0_from-1_approx_orc_k25_d8 seed1: probe_last=72.8 knn=52.5 head=72.69999980926514 ricci_coef=None train 7s
+4circles n32/ceB_lam1.0_s1000_m2.0_from-1_approx_orc_k25_d8 seed1: probe_last=56.1 knn=40.3 head=56.09999895095825 ricci_coef=None train 7s
+4circles n64/ceRS_lam0.1_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed1: probe_last=44.9 knn=72.3 head=46.799999475479126 ricci_coef=None train 6s
+4circles n64/ceRS_lam1.0_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed1: probe_last=57.9 knn=75.3 head=63.30000162124634 ricci_coef=None train 7s
+exists results/ricci_training_lc/4circles/n128/ce_d8/seed1.json
+4circles n64/ceB_lam0.1_s1000_m2.0_from-1_approx_orc_k25_d8 seed1: probe_last=59.4 knn=73.5 head=59.60000157356262 ricci_coef=None train 8s
+4circles n64/ceB_lam1.0_s1000_m2.0_from-1_approx_orc_k25_d8 seed1: probe_last=58.7 knn=75.0 head=57.59999752044678 ricci_coef=None train 9s
+exists results/ricci_training_lc/4circles/n256/ce_d8/seed1.json
+4circles n128/ceRS_lam0.1_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed1: probe_last=66.4 knn=76.0 head=52.60000228881836 ricci_coef=None train 10s
+4circles n128/ceRS_lam1.0_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed1: probe_last=51.1 knn=77.2 head=56.00000023841858 ricci_coef=None train 10s
+4circles n128/ceB_lam0.1_s1000_m2.0_from-1_approx_orc_k25_d8 seed1: probe_last=45.6 knn=81.1 head=38.999998569488525 ricci_coef=None train 13s
+4circles n128/ceB_lam1.0_s1000_m2.0_from-1_approx_orc_k25_d8 seed1: probe_last=46.9 knn=80.2 head=52.70000100135803 ricci_coef=None train 13s
+exists results/ricci_training_lc/4circles/n1000/ce_d8/seed1.json
+4circles n256/ceRS_lam0.1_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed1: probe_last=60.3 knn=80.3 head=46.90000116825104 ricci_coef=None train 16s
+4circles n256/ceB_lam0.1_s1000_m2.0_from-1_approx_orc_k25_d8 seed1: probe_last=59.6 knn=93.6 head=75.3000020980835 ricci_coef=None train 21s
+4circles n256/ceRS_lam1.0_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed1: probe_last=64.5 knn=83.1 head=52.399998903274536 ricci_coef=None train 18s
+4circles n256/ceB_lam1.0_s1000_m2.0_from-1_approx_orc_k25_d8 seed1: probe_last=82.1 knn=92.6 head=18.700000643730164 ricci_coef=None train 23s
+exists results/ricci_training_lc/cylinders/n16/ce_d8/seed1.json
+cylinders n16/ceRS_lam0.1_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed1: probe_last=62.5 knn=63.4 head=62.800002098083496 ricci_coef=None train 11s
+4circles n1000/ceRS_lam0.1_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed1: probe_last=80.5 knn=93.4 head=81.30000233650208 ricci_coef=None train 47s
+4circles n1000/ceRS_lam1.0_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed1: probe_last=80.9 knn=95.1 head=81.30000233650208 ricci_coef=None train 48s
+cylinders n16/ceRS_lam1.0_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed1: probe_last=60.6 knn=60.1 head=60.39999723434448 ricci_coef=None train 8s
+cylinders n16/ceB_lam0.1_s1000_m2.0_from-1_approx_orc_k25_d8 seed1: probe_last=53.7 knn=50.0 head=52.89999842643738 ricci_coef=None train 11s
+4circles n1000/ceB_lam0.1_s1000_m2.0_from-1_approx_orc_k25_d8 seed1: probe_last=85.2 knn=97.9 head=81.30000233650208 ricci_coef=None train 63s
+exists results/ricci_training_lc/cylinders/n32/ce_d8/seed1.json
+cylinders n16/ceB_lam1.0_s1000_m2.0_from-1_approx_orc_k25_d8 seed1: probe_last=50.8 knn=50.0 head=48.100000619888306 ricci_coef=None train 7s
+cylinders n32/ceRS_lam0.1_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed1: probe_last=77.4 knn=77.2 head=77.30000019073486 ricci_coef=None train 6s
+4circles n1000/ceB_lam1.0_s1000_m2.0_from-1_approx_orc_k25_d8 seed1: probe_last=82.3 knn=96.6 head=81.30000233650208 ricci_coef=None train 62s
+cylinders n32/ceB_lam0.1_s1000_m2.0_from-1_approx_orc_k25_d8 seed1: probe_last=73.1 knn=74.5 head=73.90000224113464 ricci_coef=None train 8s
+cylinders n32/ceRS_lam1.0_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed1: probe_last=65.8 knn=57.3 head=61.10000014305115 ricci_coef=None train 6s
+exists results/ricci_training_lc/cylinders/n64/ce_d8/seed1.json
+cylinders n32/ceB_lam1.0_s1000_m2.0_from-1_approx_orc_k25_d8 seed1: probe_last=76.6 knn=74.7 head=63.999998569488525 ricci_coef=None train 7s
+cylinders n64/ceRS_lam0.1_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed1: probe_last=87.1 knn=86.5 head=86.79999709129333 ricci_coef=None train 6s
+cylinders n64/ceRS_lam1.0_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed1: probe_last=64.3 knn=58.6 head=58.99999737739563 ricci_coef=None train 7s
+cylinders n64/ceB_lam0.1_s1000_m2.0_from-1_approx_orc_k25_d8 seed1: probe_last=80.1 knn=78.8 head=79.00000214576721 ricci_coef=None train 8s
+exists results/ricci_training_lc/cylinders/n128/ce_d8/seed1.json
+cylinders n64/ceB_lam1.0_s1000_m2.0_from-1_approx_orc_k25_d8 seed1: probe_last=46.3 knn=78.8 head=47.90000021457672 ricci_coef=None train 9s
+exists results/ricci_training_lc/cylinders/n256/ce_d8/seed1.json
+cylinders n128/ceRS_lam0.1_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed1: probe_last=92.0 knn=92.1 head=92.10000038146973 ricci_coef=None train 10s
+cylinders n128/ceB_lam0.1_s1000_m2.0_from-1_approx_orc_k25_d8 seed1: probe_last=92.5 knn=92.4 head=92.5000011920929 ricci_coef=None train 11s
+cylinders n128/ceRS_lam1.0_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed1: probe_last=69.2 knn=70.3 head=58.60000252723694 ricci_coef=None train 10s
+cylinders n128/ceB_lam1.0_s1000_m2.0_from-1_approx_orc_k25_d8 seed1: probe_last=91.5 knn=91.5 head=91.29999876022339 ricci_coef=None train 12s
+exists results/ricci_training_lc/cylinders/n1000/ce_d8/seed1.json
+cylinders n256/ceRS_lam0.1_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed1: probe_last=63.6 knn=73.8 head=54.6999990940094 ricci_coef=None train 17s
+cylinders n256/ceB_lam0.1_s1000_m2.0_from-1_approx_orc_k25_d8 seed1: probe_last=94.8 knn=94.9 head=94.90000009536743 ricci_coef=None train 21s
+cylinders n256/ceRS_lam1.0_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed1: probe_last=64.5 knn=73.9 head=56.90000057220459 ricci_coef=None train 18s
+cylinders n256/ceB_lam1.0_s1000_m2.0_from-1_approx_orc_k25_d8 seed1: probe_last=94.4 knn=94.2 head=93.90000104904175 ricci_coef=None train 22s
+exists results/ricci_training_lc/tori/n16/ce_d8/seed1.json
+tori n16/ceRS_lam0.1_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed1: probe_last=85.7 knn=84.5 head=85.9000027179718 ricci_coef=None train 11s
+cylinders n1000/ceRS_lam0.1_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed1: probe_last=95.0 knn=92.9 head=50.0 ricci_coef=None train 48s
+tori n16/ceB_lam0.1_s1000_m2.0_from-1_approx_orc_k25_d8 seed1: probe_last=87.3 knn=87.1 head=87.59999871253967 ricci_coef=None train 10s
+tori n16/ceRS_lam1.0_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed1: probe_last=80.2 knn=79.3 head=80.19999861717224 ricci_coef=None train 8s
+cylinders n1000/ceRS_lam1.0_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed1: probe_last=93.9 knn=94.4 head=50.0 ricci_coef=None train 49s
+cylinders n1000/ceB_lam0.1_s1000_m2.0_from-1_approx_orc_k25_d8 seed1: probe_last=96.8 knn=96.8 head=50.0 ricci_coef=None train 63s
+exists results/ricci_training_lc/tori/n32/ce_d8/seed1.json
+tori n16/ceB_lam1.0_s1000_m2.0_from-1_approx_orc_k25_d8 seed1: probe_last=68.3 knn=65.8 head=69.59999799728394 ricci_coef=None train 7s
+cylinders n1000/ceB_lam1.0_s1000_m2.0_from-1_approx_orc_k25_d8 seed1: probe_last=96.9 knn=96.9 head=50.0 ricci_coef=None train 60s
+tori n32/ceRS_lam0.1_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed1: probe_last=93.5 knn=93.8 head=93.59999895095825 ricci_coef=None train 6s
+tori n32/ceRS_lam1.0_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed1: probe_last=75.3 knn=72.5 head=73.1000006198883 ricci_coef=None train 5s
+exists results/ricci_training_lc/tori/n64/ce_d8/seed1.json
+tori n32/ceB_lam0.1_s1000_m2.0_from-1_approx_orc_k25_d8 seed1: probe_last=90.7 knn=90.8 head=90.6000018119812 ricci_coef=None train 7s
+tori n64/ceRS_lam0.1_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed1: probe_last=96.9 knn=96.9 head=96.79999947547913 ricci_coef=None train 5s
+tori n32/ceB_lam1.0_s1000_m2.0_from-1_approx_orc_k25_d8 seed1: probe_last=62.8 knn=53.1 head=60.50000190734863 ricci_coef=None train 7s
+tori n64/ceRS_lam1.0_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed1: probe_last=94.9 knn=94.9 head=94.70000267028809 ricci_coef=None train 6s
+exists results/ricci_training_lc/tori/n128/ce_d8/seed1.json
+tori n64/ceB_lam0.1_s1000_m2.0_from-1_approx_orc_k25_d8 seed1: probe_last=95.1 knn=95.1 head=95.09999752044678 ricci_coef=None train 7s
+tori n64/ceB_lam1.0_s1000_m2.0_from-1_approx_orc_k25_d8 seed1: probe_last=91.2 knn=91.2 head=91.29999876022339 ricci_coef=None train 8s
+exists results/ricci_training_lc/tori/n256/ce_d8/seed1.json
+tori n128/ceRS_lam0.1_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed1: probe_last=95.8 knn=96.0 head=95.99999785423279 ricci_coef=None train 9s
+tori n128/ceRS_lam1.0_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed1: probe_last=97.2 knn=97.2 head=97.39999771118164 ricci_coef=None train 9s
+tori n128/ceB_lam0.1_s1000_m2.0_from-1_approx_orc_k25_d8 seed1: probe_last=96.6 knn=96.6 head=96.39999866485596 ricci_coef=None train 11s
+tori n128/ceB_lam1.0_s1000_m2.0_from-1_approx_orc_k25_d8 seed1: probe_last=94.1 knn=94.3 head=93.99999976158142 ricci_coef=None train 11s
+exists results/ricci_training_lc/tori/n1000/ce_d8/seed1.json
+tori n256/ceRS_lam0.1_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed1: probe_last=98.8 knn=98.8 head=98.7999975681305 ricci_coef=None train 15s
+tori n256/ceB_lam0.1_s1000_m2.0_from-1_approx_orc_k25_d8 seed1: probe_last=98.7 knn=98.6 head=98.60000014305115 ricci_coef=None train 19s
+tori n256/ceRS_lam1.0_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed1: probe_last=98.6 knn=98.6 head=98.4000027179718 ricci_coef=None train 17s
+tori n256/ceB_lam1.0_s1000_m2.0_from-1_approx_orc_k25_d8 seed1: probe_last=97.6 knn=98.0 head=97.89999723434448 ricci_coef=None train 21s
+exists results/ricci_training_lc/mnist17/n16/ce_d8/seed1.json
+mnist17 n16/ceRS_lam0.1_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed1: probe_last=94.8 knn=96.3 head=94.80000138282776 ricci_coef=None train 11s
+tori n1000/ceRS_lam0.1_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed1: probe_last=99.3 knn=99.3 head=99.40000176429749 ricci_coef=None train 45s
+tori n1000/ceRS_lam1.0_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed1: probe_last=91.5 knn=96.9 head=75.90000033378601 ricci_coef=None train 48s
+mnist17 n16/ceRS_lam1.0_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed1: probe_last=95.9 knn=95.8 head=96.10000252723694 ricci_coef=None train 9s
+mnist17 n16/ceB_lam0.1_s1000_m2.0_from-1_approx_orc_k25_d8 seed1: probe_last=94.2 knn=94.8 head=94.19999718666077 ricci_coef=None train 9s
+tori n1000/ceB_lam0.1_s1000_m2.0_from-1_approx_orc_k25_d8 seed1: probe_last=98.3 knn=99.3 head=50.0 ricci_coef=None train 60s
+exists results/ricci_training_lc/mnist17/n32/ce_d8/seed1.json
+mnist17 n16/ceB_lam1.0_s1000_m2.0_from-1_approx_orc_k25_d8 seed1: probe_last=95.7 knn=95.7 head=95.39999961853027 ricci_coef=None train 6s
+mnist17 n32/ceRS_lam0.1_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed1: probe_last=94.8 knn=94.9 head=94.40000057220459 ricci_coef=None train 6s
+tori n1000/ceB_lam1.0_s1000_m2.0_from-1_approx_orc_k25_d8 seed1: probe_last=97.4 knn=98.9 head=50.0 ricci_coef=None train 60s
+mnist17 n32/ceB_lam0.1_s1000_m2.0_from-1_approx_orc_k25_d8 seed1: probe_last=96.4 knn=96.7 head=96.70000076293945 ricci_coef=None train 7s
+exists results/ricci_training_lc/mnist17/n64/ce_d8/seed1.json
+mnist17 n32/ceRS_lam1.0_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed1: probe_last=96.9 knn=96.6 head=97.00000286102295 ricci_coef=None train 6s
+mnist17 n32/ceB_lam1.0_s1000_m2.0_from-1_approx_orc_k25_d8 seed1: probe_last=96.5 knn=96.3 head=95.99999785423279 ricci_coef=None train 7s
+mnist17 n64/ceRS_lam0.1_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed1: probe_last=96.9 knn=96.7 head=96.70000076293945 ricci_coef=None train 7s
+mnist17 n64/ceB_lam0.1_s1000_m2.0_from-1_approx_orc_k25_d8 seed1: probe_last=95.9 knn=95.9 head=95.89999914169312 ricci_coef=None train 7s
+exists results/ricci_training_lc/mnist17/n128/ce_d8/seed1.json
+mnist17 n64/ceRS_lam1.0_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed1: probe_last=96.1 knn=96.1 head=95.89999914169312 ricci_coef=None train 7s
+mnist17 n64/ceB_lam1.0_s1000_m2.0_from-1_approx_orc_k25_d8 seed1: probe_last=96.8 knn=96.7 head=96.39999866485596 ricci_coef=None train 8s
+exists results/ricci_training_lc/mnist17/n256/ce_d8/seed1.json
+mnist17 n128/ceRS_lam0.1_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed1: probe_last=97.1 knn=97.2 head=97.10000157356262 ricci_coef=None train 10s
+mnist17 n128/ceRS_lam1.0_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed1: probe_last=95.7 knn=95.7 head=95.70000171661377 ricci_coef=None train 10s
+mnist17 n128/ceB_lam0.1_s1000_m2.0_from-1_approx_orc_k25_d8 seed1: probe_last=95.9 knn=96.1 head=96.10000252723694 ricci_coef=None train 12s
+mnist17 n128/ceB_lam1.0_s1000_m2.0_from-1_approx_orc_k25_d8 seed1: probe_last=96.6 knn=96.6 head=96.60000205039978 ricci_coef=None train 12s
+exists results/ricci_training_lc/mnist17/n1024/ce_d8/seed1.json
+mnist17 n256/ceRS_lam0.1_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed1: probe_last=98.6 knn=98.8 head=98.69999885559082 ricci_coef=None train 16s
+mnist17 n256/ceRS_lam1.0_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed1: probe_last=98.3 knn=98.3 head=98.4000027179718 ricci_coef=None train 18s
+mnist17 n256/ceB_lam0.1_s1000_m2.0_from-1_approx_orc_k25_d8 seed1: probe_last=97.2 knn=97.2 head=97.39999771118164 ricci_coef=None train 23s
+mnist17 n256/ceB_lam1.0_s1000_m2.0_from-1_approx_orc_k25_d8 seed1: probe_last=97.3 knn=97.2 head=97.69999980926514 ricci_coef=None train 25s
+exists results/ricci_training_lc/circles/n16/ce_d8/seed2.json
+mnist17 n1024/ceRS_lam0.1_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed1: probe_last=98.8 knn=98.8 head=98.7999975681305 ricci_coef=None train 49s
+circles n16/ceRS_lam0.1_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed2: probe_last=83.7 knn=83.8 head=83.39999914169312 ricci_coef=None train 12s
+circles n16/ceRS_lam1.0_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed2: probe_last=52.9 knn=52.1 head=52.70000100135803 ricci_coef=None train 9s
+mnist17 n1024/ceB_lam0.1_s1000_m2.0_from-1_approx_orc_k25_d8 seed1: probe_last=98.7 knn=98.7 head=98.69999885559082 ricci_coef=None train 63s
+mnist17 n1024/ceRS_lam1.0_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed1: probe_last=98.8 knn=98.9 head=50.0 ricci_coef=None train 51s
+circles n16/ceB_lam0.1_s1000_m2.0_from-1_approx_orc_k25_d8 seed2: probe_last=76.5 knn=75.7 head=76.99999809265137 ricci_coef=None train 13s
+exists results/ricci_training_lc/circles/n32/ce_d8/seed2.json
+circles n16/ceB_lam1.0_s1000_m2.0_from-1_approx_orc_k25_d8 seed2: probe_last=40.3 knn=60.1 head=40.20000100135803 ricci_coef=None train 7s
+circles n32/ceRS_lam0.1_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed2: probe_last=93.4 knn=93.4 head=93.30000281333923 ricci_coef=None train 6s
+mnist17 n1024/ceB_lam1.0_s1000_m2.0_from-1_approx_orc_k25_d8 seed1: probe_last=98.6 knn=98.6 head=50.0 ricci_coef=None train 62s
+circles n32/ceB_lam0.1_s1000_m2.0_from-1_approx_orc_k25_d8 seed2: probe_last=94.9 knn=94.6 head=95.3000009059906 ricci_coef=None train 8s
+exists results/ricci_training_lc/circles/n64/ce_d8/seed2.json
+circles n32/ceRS_lam1.0_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed2: probe_last=65.6 knn=63.9 head=47.600001096725464 ricci_coef=None train 6s
+circles n32/ceB_lam1.0_s1000_m2.0_from-1_approx_orc_k25_d8 seed2: probe_last=92.9 knn=93.2 head=82.89999961853027 ricci_coef=None train 6s
+circles n64/ceRS_lam0.1_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed2: probe_last=65.1 knn=54.2 head=51.70000195503235 ricci_coef=None train 6s
+circles n64/ceB_lam0.1_s1000_m2.0_from-1_approx_orc_k25_d8 seed2: probe_last=98.8 knn=98.3 head=98.4000027179718 ricci_coef=None train 7s
+circles n64/ceRS_lam1.0_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed2: probe_last=51.4 knn=62.4 head=50.80000162124634 ricci_coef=None train 6s
+exists results/ricci_training_lc/circles/n128/ce_d8/seed2.json
+circles n64/ceB_lam1.0_s1000_m2.0_from-1_approx_orc_k25_d8 seed2: probe_last=97.3 knn=97.8 head=97.79999852180481 ricci_coef=None train 8s
+exists results/ricci_training_lc/circles/n256/ce_d8/seed2.json
+circles n128/ceRS_lam0.1_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed2: probe_last=95.4 knn=95.7 head=87.59999871253967 ricci_coef=None train 10s
+circles n128/ceB_lam0.1_s1000_m2.0_from-1_approx_orc_k25_d8 seed2: probe_last=99.7 knn=99.7 head=99.6999979019165 ricci_coef=None train 11s
+circles n128/ceRS_lam1.0_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed2: probe_last=60.3 knn=96.6 head=59.50000286102295 ricci_coef=None train 10s
+circles n128/ceB_lam1.0_s1000_m2.0_from-1_approx_orc_k25_d8 seed2: probe_last=99.6 knn=99.6 head=99.29999709129333 ricci_coef=None train 11s
+exists results/ricci_training_lc/circles/n1000/ce_d8/seed2.json
+circles n256/ceRS_lam0.1_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed2: probe_last=62.4 knn=96.1 head=51.30000114440918 ricci_coef=None train 16s
+circles n256/ceRS_lam1.0_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed2: probe_last=99.3 knn=99.2 head=99.29999709129333 ricci_coef=None train 17s
+circles n256/ceB_lam0.1_s1000_m2.0_from-1_approx_orc_k25_d8 seed2: probe_last=99.6 knn=99.6 head=99.59999918937683 ricci_coef=None train 20s
+circles n256/ceB_lam1.0_s1000_m2.0_from-1_approx_orc_k25_d8 seed2: probe_last=99.9 knn=99.8 head=99.6999979019165 ricci_coef=None train 22s
+exists results/ricci_training_lc/4circles/n16/ce_d8/seed2.json
+4circles n16/ceRS_lam0.1_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed2: probe_last=70.1 knn=68.7 head=70.39999961853027 ricci_coef=None train 11s
+circles n1000/ceRS_lam0.1_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed2: probe_last=63.7 knn=99.8 head=50.0 ricci_coef=None train 48s
+4circles n16/ceB_lam0.1_s1000_m2.0_from-1_approx_orc_k25_d8 seed2: probe_last=68.7 knn=63.6 head=68.90000104904175 ricci_coef=None train 11s
+4circles n16/ceRS_lam1.0_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed2: probe_last=50.4 knn=46.1 head=50.09999871253967 ricci_coef=None train 9s
+circles n1000/ceRS_lam1.0_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed2: probe_last=99.8 knn=99.7 head=50.0 ricci_coef=None train 50s
+circles n1000/ceB_lam0.1_s1000_m2.0_from-1_approx_orc_k25_d8 seed2: probe_last=99.9 knn=100.0 head=50.0 ricci_coef=None train 64s
+exists results/ricci_training_lc/4circles/n32/ce_d8/seed2.json
+4circles n16/ceB_lam1.0_s1000_m2.0_from-1_approx_orc_k25_d8 seed2: probe_last=53.0 knn=45.7 head=52.89999842643738 ricci_coef=None train 7s
+circles n1000/ceB_lam1.0_s1000_m2.0_from-1_approx_orc_k25_d8 seed2: probe_last=99.9 knn=99.9 head=50.0 ricci_coef=None train 62s
+4circles n32/ceRS_lam0.1_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed2: probe_last=73.3 knn=69.9 head=73.29999804496765 ricci_coef=None train 6s
+4circles n32/ceRS_lam1.0_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed2: probe_last=58.7 knn=59.3 head=52.99999713897705 ricci_coef=None train 5s
+exists results/ricci_training_lc/4circles/n64/ce_d8/seed2.json
+4circles n32/ceB_lam0.1_s1000_m2.0_from-1_approx_orc_k25_d8 seed2: probe_last=57.1 knn=53.1 head=54.29999828338623 ricci_coef=None train 7s
+4circles n32/ceB_lam1.0_s1000_m2.0_from-1_approx_orc_k25_d8 seed2: probe_last=55.4 knn=55.7 head=54.00000214576721 ricci_coef=None train 7s
+4circles n64/ceRS_lam0.1_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed2: probe_last=44.1 knn=68.2 head=46.99999988079071 ricci_coef=None train 6s
+exists results/ricci_training_lc/4circles/n128/ce_d8/seed2.json
+4circles n64/ceRS_lam1.0_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed2: probe_last=49.8 knn=72.3 head=46.20000123977661 ricci_coef=None train 7s
+4circles n64/ceB_lam0.1_s1000_m2.0_from-1_approx_orc_k25_d8 seed2: probe_last=49.3 knn=75.0 head=40.09999930858612 ricci_coef=None train 8s
+4circles n64/ceB_lam1.0_s1000_m2.0_from-1_approx_orc_k25_d8 seed2: probe_last=66.8 knn=71.8 head=41.200000047683716 ricci_coef=None train 8s
+exists results/ricci_training_lc/4circles/n256/ce_d8/seed2.json
+4circles n128/ceRS_lam0.1_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed2: probe_last=56.0 knn=74.2 head=40.700000524520874 ricci_coef=None train 10s
+4circles n128/ceRS_lam1.0_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed2: probe_last=48.9 knn=79.0 head=45.39999961853027 ricci_coef=None train 10s
+4circles n128/ceB_lam0.1_s1000_m2.0_from-1_approx_orc_k25_d8 seed2: probe_last=77.1 knn=77.6 head=50.700002908706665 ricci_coef=None train 12s
+4circles n128/ceB_lam1.0_s1000_m2.0_from-1_approx_orc_k25_d8 seed2: probe_last=43.5 knn=77.0 head=42.80000030994415 ricci_coef=None train 12s
+exists results/ricci_training_lc/4circles/n1000/ce_d8/seed2.json
+4circles n256/ceRS_lam0.1_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed2: probe_last=68.5 knn=86.4 head=52.60000228881836 ricci_coef=None train 16s
+4circles n256/ceB_lam0.1_s1000_m2.0_from-1_approx_orc_k25_d8 seed2: probe_last=52.2 knn=78.4 head=47.69999980926514 ricci_coef=None train 21s
+4circles n256/ceRS_lam1.0_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed2: probe_last=58.7 knn=85.9 head=47.90000021457672 ricci_coef=None train 17s
+4circles n256/ceB_lam1.0_s1000_m2.0_from-1_approx_orc_k25_d8 seed2: probe_last=65.2 knn=91.6 head=75.49999952316284 ricci_coef=None train 23s
+exists results/ricci_training_lc/cylinders/n16/ce_d8/seed2.json
+cylinders n16/ceRS_lam0.1_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed2: probe_last=63.3 knn=62.9 head=63.30000162124634 ricci_coef=None train 10s
+4circles n1000/ceRS_lam0.1_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed2: probe_last=82.8 knn=92.9 head=83.70000123977661 ricci_coef=None train 45s
+4circles n1000/ceRS_lam1.0_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed2: probe_last=83.5 knn=91.8 head=83.70000123977661 ricci_coef=None train 46s
+cylinders n16/ceRS_lam1.0_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed2: probe_last=51.8 knn=54.3 head=52.60000228881836 ricci_coef=None train 8s
+cylinders n16/ceB_lam0.1_s1000_m2.0_from-1_approx_orc_k25_d8 seed2: probe_last=67.0 knn=69.0 head=66.20000004768372 ricci_coef=None train 10s
+exists results/ricci_training_lc/cylinders/n32/ce_d8/seed2.json
+4circles n1000/ceB_lam0.1_s1000_m2.0_from-1_approx_orc_k25_d8 seed2: probe_last=83.3 knn=94.7 head=83.70000123977661 ricci_coef=None train 61s
+cylinders n16/ceB_lam1.0_s1000_m2.0_from-1_approx_orc_k25_d8 seed2: probe_last=54.2 knn=54.1 head=46.39999866485596 ricci_coef=None train 6s
+cylinders n32/ceRS_lam0.1_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed2: probe_last=74.1 knn=73.9 head=74.09999966621399 ricci_coef=None train 6s
+4circles n1000/ceB_lam1.0_s1000_m2.0_from-1_approx_orc_k25_d8 seed2: probe_last=87.1 knn=96.3 head=83.70000123977661 ricci_coef=None train 59s
+cylinders n32/ceRS_lam1.0_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed2: probe_last=50.3 knn=54.7 head=52.49999761581421 ricci_coef=None train 5s
+exists results/ricci_training_lc/cylinders/n64/ce_d8/seed2.json
+cylinders n32/ceB_lam0.1_s1000_m2.0_from-1_approx_orc_k25_d8 seed2: probe_last=70.3 knn=70.0 head=69.80000138282776 ricci_coef=None train 7s
+cylinders n32/ceB_lam1.0_s1000_m2.0_from-1_approx_orc_k25_d8 seed2: probe_last=56.0 knn=54.0 head=55.400002002716064 ricci_coef=None train 7s
+cylinders n64/ceRS_lam0.1_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed2: probe_last=84.1 knn=84.1 head=84.10000205039978 ricci_coef=None train 6s
+exists results/ricci_training_lc/cylinders/n128/ce_d8/seed2.json
+cylinders n64/ceRS_lam1.0_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed2: probe_last=62.6 knn=67.9 head=53.200000524520874 ricci_coef=None train 6s
+cylinders n64/ceB_lam0.1_s1000_m2.0_from-1_approx_orc_k25_d8 seed2: probe_last=76.5 knn=77.7 head=51.5999972820282 ricci_coef=None train 8s
+cylinders n64/ceB_lam1.0_s1000_m2.0_from-1_approx_orc_k25_d8 seed2: probe_last=74.2 knn=75.2 head=50.09999871253967 ricci_coef=None train 8s
+exists results/ricci_training_lc/cylinders/n256/ce_d8/seed2.json
+cylinders n128/ceRS_lam0.1_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed2: probe_last=89.8 knn=89.8 head=89.80000019073486 ricci_coef=None train 10s
+cylinders n128/ceRS_lam1.0_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed2: probe_last=60.1 knn=68.0 head=51.099997758865356 ricci_coef=None train 9s
+cylinders n128/ceB_lam0.1_s1000_m2.0_from-1_approx_orc_k25_d8 seed2: probe_last=77.1 knn=72.4 head=76.5999972820282 ricci_coef=None train 11s
+cylinders n128/ceB_lam1.0_s1000_m2.0_from-1_approx_orc_k25_d8 seed2: probe_last=76.1 knn=82.5 head=73.29999804496765 ricci_coef=None train 12s
+exists results/ricci_training_lc/cylinders/n1000/ce_d8/seed2.json
+cylinders n256/ceRS_lam0.1_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed2: probe_last=62.0 knn=76.2 head=55.900001525878906 ricci_coef=None train 16s
+cylinders n256/ceB_lam0.1_s1000_m2.0_from-1_approx_orc_k25_d8 seed2: probe_last=93.9 knn=93.9 head=93.80000233650208 ricci_coef=None train 21s
+cylinders n256/ceRS_lam1.0_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed2: probe_last=68.2 knn=80.0 head=53.39999794960022 ricci_coef=None train 18s
+cylinders n256/ceB_lam1.0_s1000_m2.0_from-1_approx_orc_k25_d8 seed2: probe_last=91.9 knn=92.1 head=70.80000042915344 ricci_coef=None train 23s
+exists results/ricci_training_lc/tori/n16/ce_d8/seed2.json
+tori n16/ceRS_lam0.1_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed2: probe_last=76.3 knn=81.3 head=76.09999775886536 ricci_coef=None train 11s
+cylinders n1000/ceRS_lam0.1_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed2: probe_last=93.1 knn=95.5 head=50.0 ricci_coef=None train 50s
+cylinders n1000/ceRS_lam1.0_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed2: probe_last=92.1 knn=96.0 head=50.0 ricci_coef=None train 51s
+tori n16/ceB_lam0.1_s1000_m2.0_from-1_approx_orc_k25_d8 seed2: probe_last=81.4 knn=82.3 head=80.9000015258789 ricci_coef=None train 12s
+tori n16/ceRS_lam1.0_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed2: probe_last=91.3 knn=91.6 head=90.70000052452087 ricci_coef=None train 9s
+cylinders n1000/ceB_lam0.1_s1000_m2.0_from-1_approx_orc_k25_d8 seed2: probe_last=96.9 knn=97.0 head=50.0 ricci_coef=None train 63s
+exists results/ricci_training_lc/tori/n32/ce_d8/seed2.json
+cylinders n1000/ceB_lam1.0_s1000_m2.0_from-1_approx_orc_k25_d8 seed2: probe_last=96.8 knn=96.8 head=50.0 ricci_coef=None train 62s
+tori n16/ceB_lam1.0_s1000_m2.0_from-1_approx_orc_k25_d8 seed2: probe_last=73.9 knn=74.2 head=73.50000143051147 ricci_coef=None train 7s
+tori n32/ceRS_lam0.1_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed2: probe_last=88.1 knn=84.5 head=87.5 ricci_coef=None train 6s
+tori n32/ceB_lam0.1_s1000_m2.0_from-1_approx_orc_k25_d8 seed2: probe_last=95.5 knn=95.7 head=95.80000042915344 ricci_coef=None train 7s
+tori n32/ceRS_lam1.0_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed2: probe_last=95.5 knn=95.4 head=95.39999961853027 ricci_coef=None train 5s
+exists results/ricci_training_lc/tori/n64/ce_d8/seed2.json
+tori n32/ceB_lam1.0_s1000_m2.0_from-1_approx_orc_k25_d8 seed2: probe_last=73.7 knn=74.1 head=73.90000224113464 ricci_coef=None train 7s
+tori n64/ceRS_lam0.1_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed2: probe_last=89.2 knn=85.3 head=89.3999993801117 ricci_coef=None train 6s
+tori n64/ceB_lam0.1_s1000_m2.0_from-1_approx_orc_k25_d8 seed2: probe_last=96.9 knn=96.7 head=96.70000076293945 ricci_coef=None train 8s
+tori n64/ceRS_lam1.0_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed2: probe_last=95.3 knn=95.2 head=94.90000009536743 ricci_coef=None train 7s
+exists results/ricci_training_lc/tori/n128/ce_d8/seed2.json
+tori n64/ceB_lam1.0_s1000_m2.0_from-1_approx_orc_k25_d8 seed2: probe_last=84.7 knn=82.6 head=84.20000076293945 ricci_coef=None train 8s
+exists results/ricci_training_lc/tori/n256/ce_d8/seed2.json
+tori n128/ceRS_lam0.1_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed2: probe_last=95.3 knn=95.5 head=95.49999833106995 ricci_coef=None train 10s
+tori n128/ceRS_lam1.0_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed2: probe_last=96.5 knn=96.5 head=96.49999737739563 ricci_coef=None train 10s
+tori n128/ceB_lam0.1_s1000_m2.0_from-1_approx_orc_k25_d8 seed2: probe_last=95.4 knn=95.4 head=95.3000009059906 ricci_coef=None train 12s
+tori n128/ceB_lam1.0_s1000_m2.0_from-1_approx_orc_k25_d8 seed2: probe_last=87.7 knn=88.9 head=87.5 ricci_coef=None train 12s
+exists results/ricci_training_lc/tori/n1000/ce_d8/seed2.json
+tori n256/ceRS_lam0.1_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed2: probe_last=96.9 knn=96.9 head=96.8999981880188 ricci_coef=None train 16s
+tori n256/ceB_lam0.1_s1000_m2.0_from-1_approx_orc_k25_d8 seed2: probe_last=96.7 knn=96.7 head=96.8999981880188 ricci_coef=None train 21s
+tori n256/ceRS_lam1.0_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed2: probe_last=74.8 knn=91.0 head=74.29999709129333 ricci_coef=None train 18s
+tori n256/ceB_lam1.0_s1000_m2.0_from-1_approx_orc_k25_d8 seed2: probe_last=94.8 knn=95.4 head=93.80000233650208 ricci_coef=None train 22s
+exists results/ricci_training_lc/mnist17/n16/ce_d8/seed2.json
+mnist17 n16/ceRS_lam0.1_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed2: probe_last=95.4 knn=95.7 head=95.39999961853027 ricci_coef=None train 11s
+tori n1000/ceRS_lam0.1_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed2: probe_last=99.2 knn=99.3 head=99.29999709129333 ricci_coef=None train 48s
+mnist17 n16/ceB_lam0.1_s1000_m2.0_from-1_approx_orc_k25_d8 seed2: probe_last=95.4 knn=95.4 head=95.39999961853027 ricci_coef=None train 10s
+tori n1000/ceRS_lam1.0_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed2: probe_last=83.1 knn=98.2 head=50.0 ricci_coef=None train 50s
+mnist17 n16/ceRS_lam1.0_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed2: probe_last=93.0 knn=93.1 head=93.00000071525574 ricci_coef=None train 9s
+tori n1000/ceB_lam0.1_s1000_m2.0_from-1_approx_orc_k25_d8 seed2: probe_last=99.1 knn=99.1 head=99.09999966621399 ricci_coef=None train 63s
+exists results/ricci_training_lc/mnist17/n32/ce_d8/seed2.json
+tori n1000/ceB_lam1.0_s1000_m2.0_from-1_approx_orc_k25_d8 seed2: probe_last=98.6 knn=98.8 head=50.0 ricci_coef=None train 60s
+mnist17 n16/ceB_lam1.0_s1000_m2.0_from-1_approx_orc_k25_d8 seed2: probe_last=90.8 knn=90.4 head=91.10000133514404 ricci_coef=None train 6s
+mnist17 n32/ceRS_lam0.1_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed2: probe_last=93.9 knn=93.9 head=93.69999766349792 ricci_coef=None train 6s
+mnist17 n32/ceB_lam0.1_s1000_m2.0_from-1_approx_orc_k25_d8 seed2: probe_last=96.5 knn=96.6 head=96.8999981880188 ricci_coef=None train 7s
+exists results/ricci_training_lc/mnist17/n64/ce_d8/seed2.json
+mnist17 n32/ceRS_lam1.0_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed2: probe_last=96.2 knn=95.9 head=95.80000042915344 ricci_coef=None train 6s
+mnist17 n32/ceB_lam1.0_s1000_m2.0_from-1_approx_orc_k25_d8 seed2: probe_last=97.0 knn=96.9 head=96.8999981880188 ricci_coef=None train 6s
+mnist17 n64/ceRS_lam0.1_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed2: probe_last=96.0 knn=95.8 head=92.59999990463257 ricci_coef=None train 7s
+exists results/ricci_training_lc/mnist17/n128/ce_d8/seed2.json
+mnist17 n64/ceB_lam0.1_s1000_m2.0_from-1_approx_orc_k25_d8 seed2: probe_last=97.0 knn=97.1 head=97.00000286102295 ricci_coef=None train 8s
+mnist17 n64/ceRS_lam1.0_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed2: probe_last=96.9 knn=96.9 head=96.8999981880188 ricci_coef=None train 7s
+mnist17 n64/ceB_lam1.0_s1000_m2.0_from-1_approx_orc_k25_d8 seed2: probe_last=96.2 knn=96.1 head=96.10000252723694 ricci_coef=None train 8s
+exists results/ricci_training_lc/mnist17/n256/ce_d8/seed2.json
+mnist17 n128/ceRS_lam0.1_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed2: probe_last=97.2 knn=97.4 head=97.39999771118164 ricci_coef=None train 11s
+mnist17 n128/ceRS_lam1.0_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed2: probe_last=97.7 knn=97.7 head=97.60000109672546 ricci_coef=None train 11s
+mnist17 n128/ceB_lam0.1_s1000_m2.0_from-1_approx_orc_k25_d8 seed2: probe_last=97.6 knn=97.7 head=97.69999980926514 ricci_coef=None train 12s
+mnist17 n128/ceB_lam1.0_s1000_m2.0_from-1_approx_orc_k25_d8 seed2: probe_last=97.4 knn=97.5 head=97.50000238418579 ricci_coef=None train 12s
+exists results/ricci_training_lc/mnist17/n1024/ce_d8/seed2.json
+mnist17 n256/ceRS_lam0.1_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed2: probe_last=98.3 knn=98.4 head=98.4000027179718 ricci_coef=None train 16s
+mnist17 n256/ceB_lam0.1_s1000_m2.0_from-1_approx_orc_k25_d8 seed2: probe_last=98.6 knn=98.6 head=98.60000014305115 ricci_coef=None train 21s
+mnist17 n256/ceRS_lam1.0_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed2: probe_last=98.4 knn=98.5 head=98.50000143051147 ricci_coef=None train 19s
+mnist17 n256/ceB_lam1.0_s1000_m2.0_from-1_approx_orc_k25_d8 seed2: probe_last=97.8 knn=97.8 head=97.2000002861023 ricci_coef=None train 22s
+exists results/ricci_training_lc/circles/n16/ce_d8/seed3.json
+circles n16/ceRS_lam0.1_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed3: probe_last=71.9 knn=71.8 head=71.8999981880188 ricci_coef=None train 12s
+mnist17 n1024/ceRS_lam0.1_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed2: probe_last=98.3 knn=98.4 head=98.19999933242798 ricci_coef=None train 49s
+circles n16/ceB_lam0.1_s1000_m2.0_from-1_approx_orc_k25_d8 seed3: probe_last=81.5 knn=82.4 head=82.70000219345093 ricci_coef=None train 10s
+circles n16/ceRS_lam1.0_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed3: probe_last=69.0 knn=69.0 head=68.80000233650208 ricci_coef=None train 9s
+mnist17 n1024/ceRS_lam1.0_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed2: probe_last=97.9 knn=97.9 head=98.1000006198883 ricci_coef=None train 52s
+mnist17 n1024/ceB_lam0.1_s1000_m2.0_from-1_approx_orc_k25_d8 seed2: probe_last=98.8 knn=98.7 head=98.7999975681305 ricci_coef=None train 64s
+exists results/ricci_training_lc/circles/n32/ce_d8/seed3.json
+circles n16/ceB_lam1.0_s1000_m2.0_from-1_approx_orc_k25_d8 seed3: probe_last=93.8 knn=92.9 head=92.90000200271606 ricci_coef=None train 6s
+mnist17 n1024/ceB_lam1.0_s1000_m2.0_from-1_approx_orc_k25_d8 seed2: probe_last=99.0 knn=98.9 head=50.0 ricci_coef=None train 63s
+circles n32/ceRS_lam0.1_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed3: probe_last=95.3 knn=95.1 head=96.10000252723694 ricci_coef=None train 6s
+circles n32/ceB_lam0.1_s1000_m2.0_from-1_approx_orc_k25_d8 seed3: probe_last=95.7 knn=96.5 head=96.49999737739563 ricci_coef=None train 7s
+exists results/ricci_training_lc/circles/n64/ce_d8/seed3.json
+circles n32/ceRS_lam1.0_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed3: probe_last=63.4 knn=65.2 head=49.799999594688416 ricci_coef=None train 6s
+circles n32/ceB_lam1.0_s1000_m2.0_from-1_approx_orc_k25_d8 seed3: probe_last=96.5 knn=97.9 head=97.69999980926514 ricci_coef=None train 6s
+circles n64/ceRS_lam0.1_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed3: probe_last=96.2 knn=96.5 head=96.49999737739563 ricci_coef=None train 6s
+exists results/ricci_training_lc/circles/n128/ce_d8/seed3.json
+circles n64/ceB_lam0.1_s1000_m2.0_from-1_approx_orc_k25_d8 seed3: probe_last=97.8 knn=97.8 head=98.50000143051147 ricci_coef=None train 7s
+circles n64/ceRS_lam1.0_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed3: probe_last=79.1 knn=84.9 head=52.89999842643738 ricci_coef=None train 6s
+circles n64/ceB_lam1.0_s1000_m2.0_from-1_approx_orc_k25_d8 seed3: probe_last=98.4 knn=98.1 head=98.69999885559082 ricci_coef=None train 7s
+exists results/ricci_training_lc/circles/n256/ce_d8/seed3.json
+circles n128/ceRS_lam0.1_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed3: probe_last=96.7 knn=85.0 head=73.19999933242798 ricci_coef=None train 9s
+circles n128/ceRS_lam1.0_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed3: probe_last=99.2 knn=99.2 head=99.09999966621399 ricci_coef=None train 9s
+circles n128/ceB_lam0.1_s1000_m2.0_from-1_approx_orc_k25_d8 seed3: probe_last=100.0 knn=100.0 head=100.0 ricci_coef=None train 11s
+circles n128/ceB_lam1.0_s1000_m2.0_from-1_approx_orc_k25_d8 seed3: probe_last=99.7 knn=99.8 head=97.79999852180481 ricci_coef=None train 11s
+exists results/ricci_training_lc/circles/n1000/ce_d8/seed3.json
+circles n256/ceRS_lam0.1_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed3: probe_last=97.7 knn=99.4 head=85.9000027179718 ricci_coef=None train 15s
+circles n256/ceRS_lam1.0_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed3: probe_last=99.2 knn=99.8 head=90.49999713897705 ricci_coef=None train 16s
+circles n256/ceB_lam0.1_s1000_m2.0_from-1_approx_orc_k25_d8 seed3: probe_last=99.7 knn=99.7 head=99.6999979019165 ricci_coef=None train 19s
+circles n256/ceB_lam1.0_s1000_m2.0_from-1_approx_orc_k25_d8 seed3: probe_last=99.8 knn=99.8 head=99.6999979019165 ricci_coef=None train 20s
+exists results/ricci_training_lc/4circles/n16/ce_d8/seed3.json
+4circles n16/ceRS_lam0.1_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed3: probe_last=70.7 knn=72.8 head=70.70000171661377 ricci_coef=None train 10s
+circles n1000/ceRS_lam0.1_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed3: probe_last=78.5 knn=99.9 head=50.0 ricci_coef=None train 45s
+4circles n16/ceB_lam0.1_s1000_m2.0_from-1_approx_orc_k25_d8 seed3: probe_last=65.2 knn=65.9 head=65.89999794960022 ricci_coef=None train 10s
+4circles n16/ceRS_lam1.0_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed3: probe_last=40.9 knn=73.1 head=40.50000011920929 ricci_coef=None train 8s
+circles n1000/ceRS_lam1.0_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed3: probe_last=72.4 knn=100.0 head=50.0 ricci_coef=None train 47s
+circles n1000/ceB_lam0.1_s1000_m2.0_from-1_approx_orc_k25_d8 seed3: probe_last=99.8 knn=99.9 head=99.80000257492065 ricci_coef=None train 60s
+exists results/ricci_training_lc/4circles/n32/ce_d8/seed3.json
+4circles n16/ceB_lam1.0_s1000_m2.0_from-1_approx_orc_k25_d8 seed3: probe_last=62.7 knn=39.3 head=40.99999964237213 ricci_coef=None train 7s
+circles n1000/ceB_lam1.0_s1000_m2.0_from-1_approx_orc_k25_d8 seed3: probe_last=99.8 knn=99.9 head=50.0 ricci_coef=None train 58s
+4circles n32/ceRS_lam0.1_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed3: probe_last=69.3 knn=69.6 head=69.19999718666077 ricci_coef=None train 6s
+exists results/ricci_training_lc/4circles/n64/ce_d8/seed3.json
+4circles n32/ceB_lam0.1_s1000_m2.0_from-1_approx_orc_k25_d8 seed3: probe_last=81.7 knn=81.7 head=81.80000185966492 ricci_coef=None train 7s
+4circles n32/ceRS_lam1.0_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed3: probe_last=53.0 knn=70.2 head=50.09999871253967 ricci_coef=None train 6s
+4circles n64/ceRS_lam0.1_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed3: probe_last=77.2 knn=74.9 head=75.70000290870667 ricci_coef=None train 6s
+4circles n32/ceB_lam1.0_s1000_m2.0_from-1_approx_orc_k25_d8 seed3: probe_last=62.5 knn=48.9 head=60.100001096725464 ricci_coef=None train 7s
+4circles n64/ceRS_lam1.0_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed3: probe_last=59.8 knn=69.3 head=48.60000014305115 ricci_coef=None train 6s
+exists results/ricci_training_lc/4circles/n128/ce_d8/seed3.json
+4circles n64/ceB_lam1.0_s1000_m2.0_from-1_approx_orc_k25_d8 seed3: probe_last=45.7 knn=69.9 head=45.899999141693115 ricci_coef=None train 8s
+4circles n64/ceB_lam0.1_s1000_m2.0_from-1_approx_orc_k25_d8 seed3: probe_last=71.0 knn=70.9 head=72.79999852180481 ricci_coef=None train 8s
+exists results/ricci_training_lc/4circles/n256/ce_d8/seed3.json
+4circles n128/ceRS_lam0.1_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed3: probe_last=72.2 knn=72.6 head=72.29999899864197 ricci_coef=None train 10s
+4circles n128/ceRS_lam1.0_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed3: probe_last=66.2 knn=78.9 head=59.20000076293945 ricci_coef=None train 10s
+4circles n128/ceB_lam0.1_s1000_m2.0_from-1_approx_orc_k25_d8 seed3: probe_last=62.4 knn=80.8 head=63.40000033378601 ricci_coef=None train 13s
+4circles n128/ceB_lam1.0_s1000_m2.0_from-1_approx_orc_k25_d8 seed3: probe_last=61.3 knn=80.6 head=56.69999718666077 ricci_coef=None train 12s
+exists results/ricci_training_lc/4circles/n1000/ce_d8/seed3.json
+4circles n256/ceRS_lam0.1_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed3: probe_last=64.1 knn=72.6 head=60.19999980926514 ricci_coef=None train 16s
+4circles n256/ceB_lam0.1_s1000_m2.0_from-1_approx_orc_k25_d8 seed3: probe_last=79.3 knn=91.1 head=17.800000309944153 ricci_coef=None train 21s
+4circles n256/ceRS_lam1.0_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed3: probe_last=60.9 knn=84.8 head=65.20000100135803 ricci_coef=None train 18s
+4circles n256/ceB_lam1.0_s1000_m2.0_from-1_approx_orc_k25_d8 seed3: probe_last=90.6 knn=92.5 head=17.70000010728836 ricci_coef=None train 23s
+exists results/ricci_training_lc/cylinders/n16/ce_d8/seed3.json
+cylinders n16/ceRS_lam0.1_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed3: probe_last=61.5 knn=61.4 head=61.10000014305115 ricci_coef=None train 11s
+4circles n1000/ceRS_lam0.1_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed3: probe_last=82.6 knn=89.3 head=82.20000267028809 ricci_coef=None train 48s
+4circles n1000/ceRS_lam1.0_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed3: probe_last=79.5 knn=95.1 head=82.20000267028809 ricci_coef=None train 49s
+cylinders n16/ceRS_lam1.0_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed3: probe_last=52.8 knn=55.1 head=51.499998569488525 ricci_coef=None train 8s
+cylinders n16/ceB_lam0.1_s1000_m2.0_from-1_approx_orc_k25_d8 seed3: probe_last=59.1 knn=57.2 head=53.60000133514404 ricci_coef=None train 11s
+4circles n1000/ceB_lam0.1_s1000_m2.0_from-1_approx_orc_k25_d8 seed3: probe_last=93.2 knn=97.4 head=82.20000267028809 ricci_coef=None train 64s
+exists results/ricci_training_lc/cylinders/n32/ce_d8/seed3.json
+cylinders n16/ceB_lam1.0_s1000_m2.0_from-1_approx_orc_k25_d8 seed3: probe_last=52.8 knn=55.2 head=52.399998903274536 ricci_coef=None train 7s
+4circles n1000/ceB_lam1.0_s1000_m2.0_from-1_approx_orc_k25_d8 seed3: probe_last=92.3 knn=97.6 head=82.20000267028809 ricci_coef=None train 61s
+cylinders n32/ceRS_lam0.1_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed3: probe_last=56.0 knn=56.4 head=58.70000123977661 ricci_coef=None train 6s
+cylinders n32/ceB_lam0.1_s1000_m2.0_from-1_approx_orc_k25_d8 seed3: probe_last=48.5 knn=53.5 head=49.300000071525574 ricci_coef=None train 8s
+cylinders n32/ceRS_lam1.0_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed3: probe_last=57.3 knn=54.6 head=50.700002908706665 ricci_coef=None train 6s
+exists results/ricci_training_lc/cylinders/n64/ce_d8/seed3.json
+cylinders n32/ceB_lam1.0_s1000_m2.0_from-1_approx_orc_k25_d8 seed3: probe_last=43.5 knn=59.4 head=49.39999878406525 ricci_coef=None train 7s
+cylinders n64/ceRS_lam0.1_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed3: probe_last=61.0 knn=66.9 head=54.00000214576721 ricci_coef=None train 6s
+cylinders n64/ceRS_lam1.0_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed3: probe_last=62.3 knn=68.7 head=53.39999794960022 ricci_coef=None train 6s
+exists results/ricci_training_lc/cylinders/n128/ce_d8/seed3.json
+cylinders n64/ceB_lam0.1_s1000_m2.0_from-1_approx_orc_k25_d8 seed3: probe_last=72.6 knn=73.1 head=48.69999885559082 ricci_coef=None train 9s
+cylinders n64/ceB_lam1.0_s1000_m2.0_from-1_approx_orc_k25_d8 seed3: probe_last=88.4 knn=88.6 head=89.3999993801117 ricci_coef=None train 8s
+exists results/ricci_training_lc/cylinders/n256/ce_d8/seed3.json
+cylinders n128/ceRS_lam0.1_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed3: probe_last=64.6 knn=78.1 head=51.99999809265137 ricci_coef=None train 10s
+cylinders n128/ceRS_lam1.0_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed3: probe_last=55.4 knn=73.9 head=50.80000162124634 ricci_coef=None train 11s
+cylinders n128/ceB_lam0.1_s1000_m2.0_from-1_approx_orc_k25_d8 seed3: probe_last=92.1 knn=92.6 head=92.90000200271606 ricci_coef=None train 12s
+cylinders n128/ceB_lam1.0_s1000_m2.0_from-1_approx_orc_k25_d8 seed3: probe_last=92.9 knn=92.4 head=92.59999990463257 ricci_coef=None train 12s
+exists results/ricci_training_lc/cylinders/n1000/ce_d8/seed3.json
+cylinders n256/ceRS_lam0.1_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed3: probe_last=64.0 knn=78.8 head=53.1000018119812 ricci_coef=None train 16s
+cylinders n256/ceB_lam0.1_s1000_m2.0_from-1_approx_orc_k25_d8 seed3: probe_last=94.2 knn=94.3 head=93.90000104904175 ricci_coef=None train 20s
+cylinders n256/ceRS_lam1.0_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed3: probe_last=77.5 knn=86.7 head=52.49999761581421 ricci_coef=None train 18s
+cylinders n256/ceB_lam1.0_s1000_m2.0_from-1_approx_orc_k25_d8 seed3: probe_last=94.3 knn=94.4 head=93.00000071525574 ricci_coef=None train 22s
+exists results/ricci_training_lc/tori/n16/ce_d8/seed3.json
+tori n16/ceRS_lam0.1_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed3: probe_last=84.8 knn=85.4 head=84.60000157356262 ricci_coef=None train 11s
+cylinders n1000/ceRS_lam0.1_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed3: probe_last=90.2 knn=95.3 head=50.0 ricci_coef=None train 49s
+cylinders n1000/ceRS_lam1.0_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed3: probe_last=90.9 knn=95.3 head=50.0 ricci_coef=None train 48s
+tori n16/ceB_lam0.1_s1000_m2.0_from-1_approx_orc_k25_d8 seed3: probe_last=74.5 knn=50.0 head=74.59999918937683 ricci_coef=None train 11s
+tori n16/ceRS_lam1.0_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed3: probe_last=56.4 knn=50.0 head=48.80000054836273 ricci_coef=None train 8s
+cylinders n1000/ceB_lam0.1_s1000_m2.0_from-1_approx_orc_k25_d8 seed3: probe_last=96.4 knn=96.4 head=95.80000042915344 ricci_coef=None train 61s
+exists results/ricci_training_lc/tori/n32/ce_d8/seed3.json
+tori n16/ceB_lam1.0_s1000_m2.0_from-1_approx_orc_k25_d8 seed3: probe_last=68.9 knn=50.0 head=67.40000247955322 ricci_coef=None train 7s
+tori n32/ceRS_lam0.1_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed3: probe_last=84.5 knn=84.7 head=84.3999981880188 ricci_coef=None train 6s
+cylinders n1000/ceB_lam1.0_s1000_m2.0_from-1_approx_orc_k25_d8 seed3: probe_last=96.9 knn=97.2 head=50.0 ricci_coef=None train 59s
+tori n32/ceB_lam0.1_s1000_m2.0_from-1_approx_orc_k25_d8 seed3: probe_last=78.2 knn=77.8 head=78.1000018119812 ricci_coef=None train 7s
+exists results/ricci_training_lc/tori/n64/ce_d8/seed3.json
+tori n32/ceRS_lam1.0_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed3: probe_last=92.0 knn=93.2 head=90.70000052452087 ricci_coef=None train 6s
+tori n64/ceRS_lam0.1_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed3: probe_last=92.3 knn=90.3 head=91.29999876022339 ricci_coef=None train 6s
+tori n32/ceB_lam1.0_s1000_m2.0_from-1_approx_orc_k25_d8 seed3: probe_last=63.9 knn=80.8 head=54.100000858306885 ricci_coef=None train 7s
+tori n64/ceB_lam0.1_s1000_m2.0_from-1_approx_orc_k25_d8 seed3: probe_last=94.9 knn=94.8 head=94.80000138282776 ricci_coef=None train 8s
+exists results/ricci_training_lc/tori/n128/ce_d8/seed3.json
+tori n64/ceRS_lam1.0_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed3: probe_last=76.0 knn=78.8 head=76.49999856948853 ricci_coef=None train 6s
+tori n64/ceB_lam1.0_s1000_m2.0_from-1_approx_orc_k25_d8 seed3: probe_last=69.2 knn=73.2 head=68.90000104904175 ricci_coef=None train 8s
+exists results/ricci_training_lc/tori/n256/ce_d8/seed3.json
+tori n128/ceRS_lam0.1_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed3: probe_last=96.0 knn=96.5 head=95.89999914169312 ricci_coef=None train 9s
+tori n128/ceB_lam0.1_s1000_m2.0_from-1_approx_orc_k25_d8 seed3: probe_last=95.2 knn=94.4 head=87.1999979019165 ricci_coef=None train 11s
+tori n128/ceRS_lam1.0_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed3: probe_last=81.4 knn=88.3 head=78.29999923706055 ricci_coef=None train 10s
+tori n128/ceB_lam1.0_s1000_m2.0_from-1_approx_orc_k25_d8 seed3: probe_last=94.1 knn=92.7 head=77.20000147819519 ricci_coef=None train 12s
+exists results/ricci_training_lc/tori/n1000/ce_d8/seed3.json
+tori n256/ceRS_lam0.1_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed3: probe_last=99.2 knn=99.2 head=99.09999966621399 ricci_coef=None train 16s
+tori n256/ceB_lam0.1_s1000_m2.0_from-1_approx_orc_k25_d8 seed3: probe_last=95.8 knn=96.1 head=74.50000047683716 ricci_coef=None train 20s
+tori n256/ceRS_lam1.0_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed3: probe_last=80.8 knn=95.5 head=72.10000157356262 ricci_coef=None train 18s
+tori n256/ceB_lam1.0_s1000_m2.0_from-1_approx_orc_k25_d8 seed3: probe_last=95.5 knn=95.2 head=71.39999866485596 ricci_coef=None train 22s
+exists results/ricci_training_lc/mnist17/n16/ce_d8/seed3.json
+mnist17 n16/ceRS_lam0.1_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed3: probe_last=94.6 knn=84.4 head=94.49999928474426 ricci_coef=None train 10s
+tori n1000/ceRS_lam0.1_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed3: probe_last=99.2 knn=99.2 head=99.19999837875366 ricci_coef=None train 47s
+mnist17 n16/ceB_lam0.1_s1000_m2.0_from-1_approx_orc_k25_d8 seed3: probe_last=93.5 knn=88.4 head=90.49999713897705 ricci_coef=None train 9s
+tori n1000/ceRS_lam1.0_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed3: probe_last=74.4 knn=98.8 head=50.0 ricci_coef=None train 48s
+mnist17 n16/ceRS_lam1.0_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed3: probe_last=95.6 knn=92.7 head=96.29999995231628 ricci_coef=None train 8s
+tori n1000/ceB_lam0.1_s1000_m2.0_from-1_approx_orc_k25_d8 seed3: probe_last=95.8 knn=98.8 head=50.0 ricci_coef=None train 60s
+exists results/ricci_training_lc/mnist17/n32/ce_d8/seed3.json
+mnist17 n16/ceB_lam1.0_s1000_m2.0_from-1_approx_orc_k25_d8 seed3: probe_last=86.1 knn=84.8 head=85.00000238418579 ricci_coef=None train 6s
+tori n1000/ceB_lam1.0_s1000_m2.0_from-1_approx_orc_k25_d8 seed3: probe_last=97.8 knn=98.7 head=50.0 ricci_coef=None train 58s
+mnist17 n32/ceRS_lam0.1_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed3: probe_last=94.6 knn=94.5 head=94.59999799728394 ricci_coef=None train 7s
+mnist17 n32/ceB_lam0.1_s1000_m2.0_from-1_approx_orc_k25_d8 seed3: probe_last=95.1 knn=94.2 head=94.90000009536743 ricci_coef=None train 7s
+exists results/ricci_training_lc/mnist17/n64/ce_d8/seed3.json
+mnist17 n32/ceRS_lam1.0_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed3: probe_last=94.0 knn=94.2 head=94.90000009536743 ricci_coef=None train 5s
+mnist17 n32/ceB_lam1.0_s1000_m2.0_from-1_approx_orc_k25_d8 seed3: probe_last=94.2 knn=94.9 head=95.20000219345093 ricci_coef=None train 6s
+mnist17 n64/ceRS_lam0.1_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed3: probe_last=92.3 knn=92.2 head=94.80000138282776 ricci_coef=None train 6s
+exists results/ricci_training_lc/mnist17/n128/ce_d8/seed3.json
+mnist17 n64/ceB_lam0.1_s1000_m2.0_from-1_approx_orc_k25_d8 seed3: probe_last=96.8 knn=96.1 head=96.79999947547913 ricci_coef=None train 7s
+mnist17 n64/ceRS_lam1.0_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed3: probe_last=94.3 knn=94.5 head=95.70000171661377 ricci_coef=None train 7s
+mnist17 n64/ceB_lam1.0_s1000_m2.0_from-1_approx_orc_k25_d8 seed3: probe_last=96.1 knn=96.1 head=96.39999866485596 ricci_coef=None train 7s
+exists results/ricci_training_lc/mnist17/n256/ce_d8/seed3.json
+mnist17 n128/ceRS_lam0.1_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed3: probe_last=94.6 knn=94.5 head=94.59999799728394 ricci_coef=None train 10s
+mnist17 n128/ceRS_lam1.0_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed3: probe_last=94.8 knn=94.8 head=96.20000123977661 ricci_coef=None train 10s
+mnist17 n128/ceB_lam0.1_s1000_m2.0_from-1_approx_orc_k25_d8 seed3: probe_last=94.8 knn=94.7 head=95.89999914169312 ricci_coef=None train 11s
+mnist17 n128/ceB_lam1.0_s1000_m2.0_from-1_approx_orc_k25_d8 seed3: probe_last=93.7 knn=93.9 head=94.30000185966492 ricci_coef=None train 11s
+exists results/ricci_training_lc/mnist17/n1024/ce_d8/seed3.json
+mnist17 n256/ceRS_lam0.1_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed3: probe_last=97.7 knn=97.6 head=97.50000238418579 ricci_coef=None train 16s
+mnist17 n256/ceB_lam0.1_s1000_m2.0_from-1_approx_orc_k25_d8 seed3: probe_last=97.8 knn=97.7 head=97.69999980926514 ricci_coef=None train 20s
+mnist17 n256/ceRS_lam1.0_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed3: probe_last=97.5 knn=97.5 head=98.00000190734863 ricci_coef=None train 18s
+mnist17 n256/ceB_lam1.0_s1000_m2.0_from-1_approx_orc_k25_d8 seed3: probe_last=97.5 knn=97.3 head=97.60000109672546 ricci_coef=None train 22s
+exists results/ricci_training_lc/circles/n16/ce_d8/seed4.json
+circles n16/ceRS_lam0.1_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed4: probe_last=68.3 knn=68.3 head=69.49999928474426 ricci_coef=None train 11s
+mnist17 n1024/ceRS_lam0.1_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed3: probe_last=98.5 knn=98.2 head=98.50000143051147 ricci_coef=None train 49s
+circles n16/ceB_lam0.1_s1000_m2.0_from-1_approx_orc_k25_d8 seed4: probe_last=69.5 knn=69.5 head=69.70000267028809 ricci_coef=None train 10s
+mnist17 n1024/ceRS_lam1.0_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed3: probe_last=97.5 knn=97.5 head=50.0 ricci_coef=None train 52s
+circles n16/ceRS_lam1.0_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed4: probe_last=51.4 knn=53.2 head=51.99999809265137 ricci_coef=None train 9s
+mnist17 n1024/ceB_lam0.1_s1000_m2.0_from-1_approx_orc_k25_d8 seed3: probe_last=98.6 knn=98.6 head=98.50000143051147 ricci_coef=None train 64s
+exists results/ricci_training_lc/circles/n32/ce_d8/seed4.json
+circles n16/ceB_lam1.0_s1000_m2.0_from-1_approx_orc_k25_d8 seed4: probe_last=76.6 knn=76.0 head=53.200000524520874 ricci_coef=None train 7s
+mnist17 n1024/ceB_lam1.0_s1000_m2.0_from-1_approx_orc_k25_d8 seed3: probe_last=98.4 knn=98.2 head=50.0 ricci_coef=None train 64s
+circles n32/ceRS_lam0.1_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed4: probe_last=76.8 knn=76.9 head=77.30000019073486 ricci_coef=None train 7s
+circles n32/ceB_lam0.1_s1000_m2.0_from-1_approx_orc_k25_d8 seed4: probe_last=80.0 knn=80.2 head=80.19999861717224 ricci_coef=None train 7s
+exists results/ricci_training_lc/circles/n64/ce_d8/seed4.json
+circles n32/ceRS_lam1.0_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed4: probe_last=80.2 knn=81.3 head=82.40000009536743 ricci_coef=None train 6s
+circles n32/ceB_lam1.0_s1000_m2.0_from-1_approx_orc_k25_d8 seed4: probe_last=98.6 knn=97.4 head=91.79999828338623 ricci_coef=None train 6s
+circles n64/ceRS_lam0.1_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed4: probe_last=96.5 knn=97.0 head=97.39999771118164 ricci_coef=None train 6s
+exists results/ricci_training_lc/circles/n128/ce_d8/seed4.json
+circles n64/ceB_lam0.1_s1000_m2.0_from-1_approx_orc_k25_d8 seed4: probe_last=100.0 knn=99.8 head=100.0 ricci_coef=None train 7s
+circles n64/ceRS_lam1.0_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed4: probe_last=95.3 knn=98.3 head=69.19999718666077 ricci_coef=None train 6s
+circles n64/ceB_lam1.0_s1000_m2.0_from-1_approx_orc_k25_d8 seed4: probe_last=99.6 knn=99.7 head=99.50000047683716 ricci_coef=None train 7s
+exists results/ricci_training_lc/circles/n256/ce_d8/seed4.json
+circles n128/ceRS_lam0.1_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed4: probe_last=96.5 knn=97.8 head=91.79999828338623 ricci_coef=None train 10s
+circles n128/ceB_lam0.1_s1000_m2.0_from-1_approx_orc_k25_d8 seed4: probe_last=99.6 knn=99.6 head=99.59999918937683 ricci_coef=None train 11s
+circles n128/ceRS_lam1.0_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed4: probe_last=98.9 knn=99.5 head=95.70000171661377 ricci_coef=None train 10s
+circles n128/ceB_lam1.0_s1000_m2.0_from-1_approx_orc_k25_d8 seed4: probe_last=99.7 knn=99.7 head=99.80000257492065 ricci_coef=None train 11s
+exists results/ricci_training_lc/circles/n1000/ce_d8/seed4.json
+circles n256/ceRS_lam0.1_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed4: probe_last=88.6 knn=98.8 head=86.40000224113464 ricci_coef=None train 16s
+circles n256/ceB_lam0.1_s1000_m2.0_from-1_approx_orc_k25_d8 seed4: probe_last=99.9 knn=99.8 head=99.80000257492065 ricci_coef=None train 20s
+circles n256/ceRS_lam1.0_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed4: probe_last=100.0 knn=99.9 head=98.69999885559082 ricci_coef=None train 18s
+circles n256/ceB_lam1.0_s1000_m2.0_from-1_approx_orc_k25_d8 seed4: probe_last=100.0 knn=99.8 head=82.40000009536743 ricci_coef=None train 21s
+exists results/ricci_training_lc/4circles/n16/ce_d8/seed4.json
+4circles n16/ceRS_lam0.1_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed4: probe_last=59.0 knn=56.7 head=61.29999756813049 ricci_coef=None train 11s
+circles n1000/ceRS_lam0.1_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed4: probe_last=96.0 knn=99.7 head=50.0 ricci_coef=None train 47s
+4circles n16/ceB_lam0.1_s1000_m2.0_from-1_approx_orc_k25_d8 seed4: probe_last=72.2 knn=55.6 head=73.69999885559082 ricci_coef=None train 11s
+circles n1000/ceRS_lam1.0_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed4: probe_last=100.0 knn=99.9 head=50.0 ricci_coef=None train 49s
+4circles n16/ceRS_lam1.0_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed4: probe_last=65.6 knn=59.4 head=69.30000185966492 ricci_coef=None train 8s
+circles n1000/ceB_lam0.1_s1000_m2.0_from-1_approx_orc_k25_d8 seed4: probe_last=99.8 knn=99.9 head=50.0 ricci_coef=None train 61s
+exists results/ricci_training_lc/4circles/n32/ce_d8/seed4.json
+circles n1000/ceB_lam1.0_s1000_m2.0_from-1_approx_orc_k25_d8 seed4: probe_last=99.8 knn=99.9 head=50.0 ricci_coef=None train 60s
+4circles n16/ceB_lam1.0_s1000_m2.0_from-1_approx_orc_k25_d8 seed4: probe_last=47.1 knn=47.5 head=50.90000033378601 ricci_coef=None train 7s
+4circles n32/ceRS_lam0.1_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed4: probe_last=60.3 knn=44.7 head=54.100000858306885 ricci_coef=None train 6s
+exists results/ricci_training_lc/4circles/n64/ce_d8/seed4.json
+4circles n32/ceRS_lam1.0_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed4: probe_last=60.5 knn=54.4 head=55.19999861717224 ricci_coef=None train 5s
+4circles n32/ceB_lam0.1_s1000_m2.0_from-1_approx_orc_k25_d8 seed4: probe_last=61.2 knn=67.0 head=46.0999995470047 ricci_coef=None train 7s
+4circles n32/ceB_lam1.0_s1000_m2.0_from-1_approx_orc_k25_d8 seed4: probe_last=47.5 knn=67.9 head=46.799999475479126 ricci_coef=None train 7s
+4circles n64/ceRS_lam0.1_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed4: probe_last=81.0 knn=81.6 head=81.99999928474426 ricci_coef=None train 7s
+exists results/ricci_training_lc/4circles/n128/ce_d8/seed4.json
+4circles n64/ceRS_lam1.0_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed4: probe_last=57.0 knn=68.8 head=46.99999988079071 ricci_coef=None train 7s
+4circles n64/ceB_lam0.1_s1000_m2.0_from-1_approx_orc_k25_d8 seed4: probe_last=58.7 knn=75.6 head=58.60000252723694 ricci_coef=None train 8s
+4circles n64/ceB_lam1.0_s1000_m2.0_from-1_approx_orc_k25_d8 seed4: probe_last=47.5 knn=71.7 head=47.79999852180481 ricci_coef=None train 8s
+exists results/ricci_training_lc/4circles/n256/ce_d8/seed4.json
+4circles n128/ceRS_lam0.1_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed4: probe_last=69.1 knn=67.1 head=60.9000027179718 ricci_coef=None train 10s
+4circles n128/ceRS_lam1.0_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed4: probe_last=64.6 knn=79.1 head=58.70000123977661 ricci_coef=None train 10s
+4circles n128/ceB_lam0.1_s1000_m2.0_from-1_approx_orc_k25_d8 seed4: probe_last=40.8 knn=85.0 head=52.10000276565552 ricci_coef=None train 13s
+4circles n128/ceB_lam1.0_s1000_m2.0_from-1_approx_orc_k25_d8 seed4: probe_last=64.9 knn=82.9 head=69.90000009536743 ricci_coef=None train 12s
+exists results/ricci_training_lc/4circles/n1000/ce_d8/seed4.json
+4circles n256/ceRS_lam0.1_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed4: probe_last=74.6 knn=69.7 head=70.89999914169312 ricci_coef=None train 16s
+4circles n256/ceB_lam0.1_s1000_m2.0_from-1_approx_orc_k25_d8 seed4: probe_last=78.8 knn=93.0 head=62.800002098083496 ricci_coef=None train 22s
+4circles n256/ceRS_lam1.0_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed4: probe_last=65.3 knn=87.3 head=67.79999732971191 ricci_coef=None train 18s
+4circles n256/ceB_lam1.0_s1000_m2.0_from-1_approx_orc_k25_d8 seed4: probe_last=75.1 knn=91.1 head=88.20000290870667 ricci_coef=None train 24s
+exists results/ricci_training_lc/cylinders/n16/ce_d8/seed4.json
+4circles n1000/ceRS_lam0.1_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed4: probe_last=85.6 knn=88.3 head=85.6000006198883 ricci_coef=None train 47s
+cylinders n16/ceRS_lam0.1_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed4: probe_last=64.0 knn=64.0 head=63.30000162124634 ricci_coef=None train 11s
+cylinders n16/ceRS_lam1.0_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed4: probe_last=54.4 knn=48.9 head=53.200000524520874 ricci_coef=None train 8s
+4circles n1000/ceRS_lam1.0_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed4: probe_last=85.6 knn=95.8 head=85.6000006198883 ricci_coef=None train 48s
+cylinders n16/ceB_lam0.1_s1000_m2.0_from-1_approx_orc_k25_d8 seed4: probe_last=47.6 knn=50.1 head=47.49999940395355 ricci_coef=None train 11s
+exists results/ricci_training_lc/cylinders/n32/ce_d8/seed4.json
+4circles n1000/ceB_lam0.1_s1000_m2.0_from-1_approx_orc_k25_d8 seed4: probe_last=89.8 knn=97.5 head=85.6000006198883 ricci_coef=None train 66s
+cylinders n16/ceB_lam1.0_s1000_m2.0_from-1_approx_orc_k25_d8 seed4: probe_last=50.3 knn=37.2 head=60.600000619888306 ricci_coef=None train 7s
+cylinders n32/ceRS_lam0.1_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed4: probe_last=62.1 knn=62.2 head=62.00000047683716 ricci_coef=None train 6s
+4circles n1000/ceB_lam1.0_s1000_m2.0_from-1_approx_orc_k25_d8 seed4: probe_last=91.1 knn=96.9 head=85.6000006198883 ricci_coef=None train 63s
+cylinders n32/ceRS_lam1.0_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed4: probe_last=56.4 knn=55.6 head=48.39999973773956 ricci_coef=None train 6s
+exists results/ricci_training_lc/cylinders/n64/ce_d8/seed4.json
+cylinders n32/ceB_lam0.1_s1000_m2.0_from-1_approx_orc_k25_d8 seed4: probe_last=52.0 knn=53.7 head=51.99999809265137 ricci_coef=None train 7s
+cylinders n32/ceB_lam1.0_s1000_m2.0_from-1_approx_orc_k25_d8 seed4: probe_last=57.6 knn=60.5 head=45.19999921321869 ricci_coef=None train 7s
+cylinders n64/ceRS_lam0.1_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed4: probe_last=65.5 knn=56.5 head=52.30000019073486 ricci_coef=None train 6s
+cylinders n64/ceRS_lam1.0_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed4: probe_last=73.4 knn=72.6 head=64.20000195503235 ricci_coef=None train 6s
+cylinders n64/ceB_lam0.1_s1000_m2.0_from-1_approx_orc_k25_d8 seed4: probe_last=87.7 knn=87.5 head=84.50000286102295 ricci_coef=None train 7s
+exists results/ricci_training_lc/cylinders/n128/ce_d8/seed4.json
+cylinders n64/ceB_lam1.0_s1000_m2.0_from-1_approx_orc_k25_d8 seed4: probe_last=87.8 knn=87.0 head=67.29999780654907 ricci_coef=None train 7s
+exists results/ricci_training_lc/cylinders/n256/ce_d8/seed4.json
+cylinders n128/ceRS_lam0.1_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed4: probe_last=75.5 knn=67.7 head=66.10000133514404 ricci_coef=None train 9s
+cylinders n128/ceRS_lam1.0_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed4: probe_last=77.4 knn=78.5 head=57.099997997283936 ricci_coef=None train 10s
+cylinders n128/ceB_lam0.1_s1000_m2.0_from-1_approx_orc_k25_d8 seed4: probe_last=94.3 knn=93.7 head=92.69999861717224 ricci_coef=None train 11s
+cylinders n128/ceB_lam1.0_s1000_m2.0_from-1_approx_orc_k25_d8 seed4: probe_last=93.0 knn=93.4 head=50.199997425079346 ricci_coef=None train 11s
+exists results/ricci_training_lc/cylinders/n1000/ce_d8/seed4.json
+cylinders n256/ceRS_lam0.1_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed4: probe_last=76.2 knn=88.5 head=63.89999985694885 ricci_coef=None train 15s
+cylinders n256/ceB_lam0.1_s1000_m2.0_from-1_approx_orc_k25_d8 seed4: probe_last=94.6 knn=94.6 head=94.70000267028809 ricci_coef=None train 20s
+cylinders n256/ceRS_lam1.0_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed4: probe_last=62.9 knn=87.8 head=48.69999885559082 ricci_coef=None train 17s
+cylinders n256/ceB_lam1.0_s1000_m2.0_from-1_approx_orc_k25_d8 seed4: probe_last=94.8 knn=94.7 head=73.60000014305115 ricci_coef=None train 21s
+exists results/ricci_training_lc/tori/n16/ce_d8/seed4.json
+tori n16/ceRS_lam0.1_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed4: probe_last=81.1 knn=81.6 head=81.00000023841858 ricci_coef=None train 10s
+cylinders n1000/ceRS_lam0.1_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed4: probe_last=94.7 knn=95.8 head=64.30000066757202 ricci_coef=None train 44s
+tori n16/ceRS_lam1.0_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed4: probe_last=84.5 knn=84.6 head=84.89999771118164 ricci_coef=None train 8s
+tori n16/ceB_lam0.1_s1000_m2.0_from-1_approx_orc_k25_d8 seed4: probe_last=87.6 knn=87.4 head=87.40000128746033 ricci_coef=None train 9s
+cylinders n1000/ceRS_lam1.0_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed4: probe_last=65.1 knn=95.4 head=50.0 ricci_coef=None train 46s
+cylinders n1000/ceB_lam0.1_s1000_m2.0_from-1_approx_orc_k25_d8 seed4: probe_last=96.6 knn=96.5 head=65.20000100135803 ricci_coef=None train 59s
+exists results/ricci_training_lc/tori/n32/ce_d8/seed4.json
+tori n16/ceB_lam1.0_s1000_m2.0_from-1_approx_orc_k25_d8 seed4: probe_last=87.6 knn=87.4 head=87.5 ricci_coef=None train 6s
+tori n32/ceRS_lam0.1_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed4: probe_last=87.9 knn=87.8 head=87.8000020980835 ricci_coef=None train 6s
+cylinders n1000/ceB_lam1.0_s1000_m2.0_from-1_approx_orc_k25_d8 seed4: probe_last=96.7 knn=96.3 head=90.20000100135803 ricci_coef=None train 58s
+tori n32/ceB_lam0.1_s1000_m2.0_from-1_approx_orc_k25_d8 seed4: probe_last=88.9 knn=88.8 head=89.30000066757202 ricci_coef=None train 7s
+tori n32/ceRS_lam1.0_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed4: probe_last=89.5 knn=89.3 head=89.49999809265137 ricci_coef=None train 6s
+exists results/ricci_training_lc/tori/n64/ce_d8/seed4.json
+tori n32/ceB_lam1.0_s1000_m2.0_from-1_approx_orc_k25_d8 seed4: probe_last=89.2 knn=89.1 head=89.0999972820282 ricci_coef=None train 6s
+tori n64/ceRS_lam0.1_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed4: probe_last=94.8 knn=94.8 head=94.80000138282776 ricci_coef=None train 6s
+tori n64/ceB_lam0.1_s1000_m2.0_from-1_approx_orc_k25_d8 seed4: probe_last=96.1 knn=96.0 head=95.99999785423279 ricci_coef=None train 7s
+exists results/ricci_training_lc/tori/n128/ce_d8/seed4.json
+tori n64/ceRS_lam1.0_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed4: probe_last=95.0 knn=94.8 head=94.90000009536743 ricci_coef=None train 7s
+tori n64/ceB_lam1.0_s1000_m2.0_from-1_approx_orc_k25_d8 seed4: probe_last=94.6 knn=94.8 head=94.70000267028809 ricci_coef=None train 7s
+exists results/ricci_training_lc/tori/n256/ce_d8/seed4.json
+tori n128/ceRS_lam0.1_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed4: probe_last=96.5 knn=96.4 head=96.20000123977661 ricci_coef=None train 10s
+tori n128/ceRS_lam1.0_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed4: probe_last=97.7 knn=97.5 head=97.69999980926514 ricci_coef=None train 10s
+tori n128/ceB_lam0.1_s1000_m2.0_from-1_approx_orc_k25_d8 seed4: probe_last=96.5 knn=96.4 head=96.49999737739563 ricci_coef=None train 12s
+tori n128/ceB_lam1.0_s1000_m2.0_from-1_approx_orc_k25_d8 seed4: probe_last=94.2 knn=94.2 head=93.09999942779541 ricci_coef=None train 11s
+exists results/ricci_training_lc/tori/n1000/ce_d8/seed4.json
+tori n256/ceRS_lam0.1_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed4: probe_last=97.6 knn=97.6 head=97.50000238418579 ricci_coef=None train 15s
+tori n256/ceB_lam0.1_s1000_m2.0_from-1_approx_orc_k25_d8 seed4: probe_last=98.3 knn=98.2 head=98.19999933242798 ricci_coef=None train 21s
+tori n256/ceRS_lam1.0_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed4: probe_last=83.2 knn=94.2 head=73.1000006198883 ricci_coef=None train 18s
+tori n256/ceB_lam1.0_s1000_m2.0_from-1_approx_orc_k25_d8 seed4: probe_last=96.5 knn=96.8 head=96.70000076293945 ricci_coef=None train 22s
+exists results/ricci_training_lc/mnist17/n16/ce_d8/seed4.json
+mnist17 n16/ceRS_lam0.1_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed4: probe_last=92.5 knn=93.4 head=92.59999990463257 ricci_coef=None train 11s
+tori n1000/ceRS_lam0.1_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed4: probe_last=99.5 knn=99.4 head=99.29999709129333 ricci_coef=None train 47s
+mnist17 n16/ceB_lam0.1_s1000_m2.0_from-1_approx_orc_k25_d8 seed4: probe_last=96.6 knn=96.6 head=96.49999737739563 ricci_coef=None train 10s
+mnist17 n16/ceRS_lam1.0_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed4: probe_last=93.2 knn=93.4 head=93.19999814033508 ricci_coef=None train 9s
+tori n1000/ceB_lam0.1_s1000_m2.0_from-1_approx_orc_k25_d8 seed4: probe_last=99.6 knn=99.6 head=99.59999918937683 ricci_coef=None train 61s
+tori n1000/ceRS_lam1.0_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed4: probe_last=85.8 knn=97.4 head=79.79999780654907 ricci_coef=None train 50s
+exists results/ricci_training_lc/mnist17/n32/ce_d8/seed4.json
+mnist17 n16/ceB_lam1.0_s1000_m2.0_from-1_approx_orc_k25_d8 seed4: probe_last=96.4 knn=96.4 head=96.39999866485596 ricci_coef=None train 7s
+tori n1000/ceB_lam1.0_s1000_m2.0_from-1_approx_orc_k25_d8 seed4: probe_last=99.0 knn=99.1 head=67.69999861717224 ricci_coef=None train 62s
+mnist17 n32/ceRS_lam0.1_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed4: probe_last=96.5 knn=96.2 head=96.49999737739563 ricci_coef=None train 6s
+mnist17 n32/ceB_lam0.1_s1000_m2.0_from-1_approx_orc_k25_d8 seed4: probe_last=97.5 knn=97.2 head=97.50000238418579 ricci_coef=None train 7s
+mnist17 n32/ceRS_lam1.0_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed4: probe_last=97.7 knn=97.9 head=97.69999980926514 ricci_coef=None train 7s
+exists results/ricci_training_lc/mnist17/n64/ce_d8/seed4.json
+mnist17 n32/ceB_lam1.0_s1000_m2.0_from-1_approx_orc_k25_d8 seed4: probe_last=97.6 knn=97.5 head=97.60000109672546 ricci_coef=None train 6s
+mnist17 n64/ceRS_lam0.1_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed4: probe_last=98.6 knn=98.2 head=98.19999933242798 ricci_coef=None train 6s
+mnist17 n64/ceB_lam0.1_s1000_m2.0_from-1_approx_orc_k25_d8 seed4: probe_last=97.9 knn=97.8 head=97.79999852180481 ricci_coef=None train 8s
+exists results/ricci_training_lc/mnist17/n128/ce_d8/seed4.json
+mnist17 n64/ceRS_lam1.0_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed4: probe_last=97.6 knn=97.6 head=97.50000238418579 ricci_coef=None train 7s
+mnist17 n64/ceB_lam1.0_s1000_m2.0_from-1_approx_orc_k25_d8 seed4: probe_last=98.3 knn=98.4 head=98.29999804496765 ricci_coef=None train 8s
+exists results/ricci_training_lc/mnist17/n256/ce_d8/seed4.json
+mnist17 n128/ceRS_lam0.1_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed4: probe_last=97.5 knn=97.5 head=97.50000238418579 ricci_coef=None train 10s
+mnist17 n128/ceRS_lam1.0_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed4: probe_last=98.5 knn=98.5 head=98.4000027179718 ricci_coef=None train 10s
+mnist17 n128/ceB_lam0.1_s1000_m2.0_from-1_approx_orc_k25_d8 seed4: probe_last=98.1 knn=97.9 head=97.89999723434448 ricci_coef=None train 12s
+mnist17 n128/ceB_lam1.0_s1000_m2.0_from-1_approx_orc_k25_d8 seed4: probe_last=98.4 knn=98.4 head=98.4000027179718 ricci_coef=None train 12s
+exists results/ricci_training_lc/mnist17/n1024/ce_d8/seed4.json
+mnist17 n256/ceRS_lam0.1_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed4: probe_last=98.0 knn=98.2 head=98.00000190734863 ricci_coef=None train 17s
+mnist17 n256/ceRS_lam1.0_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed4: probe_last=98.1 knn=98.0 head=98.00000190734863 ricci_coef=None train 18s
+mnist17 n256/ceB_lam0.1_s1000_m2.0_from-1_approx_orc_k25_d8 seed4: probe_last=98.8 knn=98.7 head=98.69999885559082 ricci_coef=None train 22s
+mnist17 n256/ceB_lam1.0_s1000_m2.0_from-1_approx_orc_k25_d8 seed4: probe_last=98.6 knn=98.6 head=98.7999975681305 ricci_coef=None train 22s
+exists results/ricci_training_lc/circles/n16/ce_d8/seed5.json
+circles n16/ceRS_lam0.1_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed5: probe_last=89.6 knn=90.4 head=90.6000018119812 ricci_coef=None train 11s
+mnist17 n1024/ceRS_lam0.1_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed4: probe_last=98.4 knn=98.1 head=98.1000006198883 ricci_coef=None train 49s
+circles n16/ceB_lam0.1_s1000_m2.0_from-1_approx_orc_k25_d8 seed5: probe_last=92.9 knn=93.0 head=93.90000104904175 ricci_coef=None train 10s
+mnist17 n1024/ceRS_lam1.0_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed4: probe_last=98.7 knn=98.5 head=98.60000014305115 ricci_coef=None train 52s
+circles n16/ceRS_lam1.0_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed5: probe_last=83.4 knn=82.7 head=83.99999737739563 ricci_coef=None train 9s
+mnist17 n1024/ceB_lam0.1_s1000_m2.0_from-1_approx_orc_k25_d8 seed4: probe_last=98.2 knn=98.2 head=98.19999933242798 ricci_coef=None train 64s
+exists results/ricci_training_lc/circles/n32/ce_d8/seed5.json
+circles n16/ceB_lam1.0_s1000_m2.0_from-1_approx_orc_k25_d8 seed5: probe_last=90.3 knn=90.8 head=91.39999747276306 ricci_coef=None train 7s
+mnist17 n1024/ceB_lam1.0_s1000_m2.0_from-1_approx_orc_k25_d8 seed4: probe_last=97.7 knn=97.9 head=50.0 ricci_coef=None train 63s
+circles n32/ceRS_lam0.1_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed5: probe_last=93.6 knn=93.8 head=94.70000267028809 ricci_coef=None train 7s
+circles n32/ceB_lam0.1_s1000_m2.0_from-1_approx_orc_k25_d8 seed5: probe_last=98.7 knn=99.0 head=99.09999966621399 ricci_coef=None train 8s
+exists results/ricci_training_lc/circles/n64/ce_d8/seed5.json
+circles n32/ceRS_lam1.0_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed5: probe_last=65.0 knn=65.1 head=65.2999997138977 ricci_coef=None train 6s
+circles n32/ceB_lam1.0_s1000_m2.0_from-1_approx_orc_k25_d8 seed5: probe_last=99.5 knn=99.1 head=98.4000027179718 ricci_coef=None train 6s
+circles n64/ceRS_lam0.1_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed5: probe_last=99.0 knn=99.4 head=99.6999979019165 ricci_coef=None train 6s
+exists results/ricci_training_lc/circles/n128/ce_d8/seed5.json
+circles n64/ceB_lam0.1_s1000_m2.0_from-1_approx_orc_k25_d8 seed5: probe_last=99.9 knn=99.9 head=99.80000257492065 ricci_coef=None train 7s
+circles n64/ceRS_lam1.0_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed5: probe_last=95.0 knn=93.9 head=60.29999852180481 ricci_coef=None train 6s
+circles n64/ceB_lam1.0_s1000_m2.0_from-1_approx_orc_k25_d8 seed5: probe_last=99.6 knn=99.6 head=99.59999918937683 ricci_coef=None train 7s
+exists results/ricci_training_lc/circles/n256/ce_d8/seed5.json
+circles n128/ceRS_lam0.1_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed5: probe_last=99.3 knn=99.4 head=99.6999979019165 ricci_coef=None train 10s
+circles n128/ceB_lam0.1_s1000_m2.0_from-1_approx_orc_k25_d8 seed5: probe_last=99.7 knn=99.7 head=99.6999979019165 ricci_coef=None train 11s
+circles n128/ceRS_lam1.0_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed5: probe_last=99.6 knn=99.7 head=97.69999980926514 ricci_coef=None train 11s
+circles n128/ceB_lam1.0_s1000_m2.0_from-1_approx_orc_k25_d8 seed5: probe_last=99.9 knn=100.0 head=100.0 ricci_coef=None train 12s
+exists results/ricci_training_lc/circles/n1000/ce_d8/seed5.json
+circles n256/ceRS_lam0.1_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed5: probe_last=99.5 knn=99.7 head=99.80000257492065 ricci_coef=None train 16s
+circles n256/ceB_lam0.1_s1000_m2.0_from-1_approx_orc_k25_d8 seed5: probe_last=99.8 knn=99.8 head=99.80000257492065 ricci_coef=None train 20s
+circles n256/ceRS_lam1.0_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed5: probe_last=97.9 knn=99.2 head=97.39999771118164 ricci_coef=None train 18s
+circles n256/ceB_lam1.0_s1000_m2.0_from-1_approx_orc_k25_d8 seed5: probe_last=99.9 knn=99.9 head=99.90000128746033 ricci_coef=None train 20s
+exists results/ricci_training_lc/4circles/n16/ce_d8/seed5.json
+4circles n16/ceRS_lam0.1_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed5: probe_last=72.6 knn=72.8 head=73.1000006198883 ricci_coef=None train 11s
+circles n1000/ceRS_lam0.1_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed5: probe_last=100.0 knn=99.9 head=50.0 ricci_coef=None train 46s
+4circles n16/ceB_lam0.1_s1000_m2.0_from-1_approx_orc_k25_d8 seed5: probe_last=67.9 knn=58.2 head=67.29999780654907 ricci_coef=None train 10s
+4circles n16/ceRS_lam1.0_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed5: probe_last=63.1 knn=72.0 head=52.89999842643738 ricci_coef=None train 9s
+circles n1000/ceRS_lam1.0_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed5: probe_last=99.9 knn=99.9 head=50.0 ricci_coef=None train 48s
+circles n1000/ceB_lam0.1_s1000_m2.0_from-1_approx_orc_k25_d8 seed5: probe_last=100.0 knn=100.0 head=50.0 ricci_coef=None train 60s
+exists results/ricci_training_lc/4circles/n32/ce_d8/seed5.json
+4circles n16/ceB_lam1.0_s1000_m2.0_from-1_approx_orc_k25_d8 seed5: probe_last=56.0 knn=40.3 head=56.199997663497925 ricci_coef=None train 6s
+circles n1000/ceB_lam1.0_s1000_m2.0_from-1_approx_orc_k25_d8 seed5: probe_last=100.0 knn=100.0 head=50.0 ricci_coef=None train 58s
+4circles n32/ceRS_lam0.1_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed5: probe_last=80.5 knn=80.6 head=80.9000015258789 ricci_coef=None train 6s
+4circles n32/ceB_lam0.1_s1000_m2.0_from-1_approx_orc_k25_d8 seed5: probe_last=74.9 knn=67.4 head=65.70000052452087 ricci_coef=None train 7s
+4circles n32/ceRS_lam1.0_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed5: probe_last=51.4 knn=66.9 head=50.49999952316284 ricci_coef=None train 5s
+exists results/ricci_training_lc/4circles/n64/ce_d8/seed5.json
+4circles n32/ceB_lam1.0_s1000_m2.0_from-1_approx_orc_k25_d8 seed5: probe_last=55.9 knn=57.3 head=55.900001525878906 ricci_coef=None train 7s
+4circles n64/ceRS_lam0.1_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed5: probe_last=51.4 knn=63.0 head=52.49999761581421 ricci_coef=None train 6s
+4circles n64/ceRS_lam1.0_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed5: probe_last=51.3 knn=64.8 head=49.50000047683716 ricci_coef=None train 6s
+exists results/ricci_training_lc/4circles/n128/ce_d8/seed5.json
+4circles n64/ceB_lam1.0_s1000_m2.0_from-1_approx_orc_k25_d8 seed5: probe_last=56.8 knn=71.7 head=34.59999859333038 ricci_coef=None train 7s
+4circles n64/ceB_lam0.1_s1000_m2.0_from-1_approx_orc_k25_d8 seed5: probe_last=65.9 knn=72.2 head=70.20000219345093 ricci_coef=None train 7s
+exists results/ricci_training_lc/4circles/n256/ce_d8/seed5.json
+4circles n128/ceRS_lam0.1_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed5: probe_last=62.2 knn=70.7 head=62.199997901916504 ricci_coef=None train 9s
+4circles n128/ceRS_lam1.0_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed5: probe_last=62.7 knn=80.9 head=61.400002241134644 ricci_coef=None train 10s
+4circles n128/ceB_lam0.1_s1000_m2.0_from-1_approx_orc_k25_d8 seed5: probe_last=53.2 knn=82.2 head=56.49999976158142 ricci_coef=None train 12s
+4circles n128/ceB_lam1.0_s1000_m2.0_from-1_approx_orc_k25_d8 seed5: probe_last=83.4 knn=82.0 head=54.6999990940094 ricci_coef=None train 12s
+exists results/ricci_training_lc/4circles/n1000/ce_d8/seed5.json
+4circles n256/ceRS_lam0.1_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed5: probe_last=70.2 knn=78.4 head=57.999998331069946 ricci_coef=None train 15s
+4circles n256/ceB_lam0.1_s1000_m2.0_from-1_approx_orc_k25_d8 seed5: probe_last=84.0 knn=90.0 head=33.799999952316284 ricci_coef=None train 20s
+4circles n256/ceRS_lam1.0_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed5: probe_last=61.3 knn=83.2 head=44.49999928474426 ricci_coef=None train 17s
+4circles n256/ceB_lam1.0_s1000_m2.0_from-1_approx_orc_k25_d8 seed5: probe_last=70.4 knn=88.5 head=71.79999947547913 ricci_coef=None train 22s
+exists results/ricci_training_lc/cylinders/n16/ce_d8/seed5.json
+cylinders n16/ceRS_lam0.1_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed5: probe_last=54.2 knn=54.0 head=54.29999828338623 ricci_coef=None train 11s
+4circles n1000/ceRS_lam0.1_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed5: probe_last=81.9 knn=94.8 head=83.99999737739563 ricci_coef=None train 47s
+cylinders n16/ceRS_lam1.0_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed5: probe_last=51.2 knn=50.6 head=50.599998235702515 ricci_coef=None train 8s
+4circles n1000/ceRS_lam1.0_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed5: probe_last=81.1 knn=95.6 head=83.99999737739563 ricci_coef=None train 49s
+cylinders n16/ceB_lam0.1_s1000_m2.0_from-1_approx_orc_k25_d8 seed5: probe_last=50.0 knn=49.9 head=49.90000128746033 ricci_coef=None train 10s
+4circles n1000/ceB_lam0.1_s1000_m2.0_from-1_approx_orc_k25_d8 seed5: probe_last=89.2 knn=96.6 head=83.99999737739563 ricci_coef=None train 64s
+exists results/ricci_training_lc/cylinders/n32/ce_d8/seed5.json
+4circles n1000/ceB_lam1.0_s1000_m2.0_from-1_approx_orc_k25_d8 seed5: probe_last=87.9 knn=96.7 head=83.99999737739563 ricci_coef=None train 59s
+cylinders n32/ceRS_lam0.1_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed5: probe_last=62.5 knn=64.6 head=63.499999046325684 ricci_coef=None train 6s
+cylinders n16/ceB_lam1.0_s1000_m2.0_from-1_approx_orc_k25_d8 seed5: probe_last=46.2 knn=46.7 head=46.59999907016754 ricci_coef=None train 6s
+cylinders n32/ceB_lam0.1_s1000_m2.0_from-1_approx_orc_k25_d8 seed5: probe_last=62.0 knn=46.2 head=61.29999756813049 ricci_coef=None train 7s
+exists results/ricci_training_lc/cylinders/n64/ce_d8/seed5.json
+cylinders n32/ceRS_lam1.0_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed5: probe_last=47.8 knn=51.7 head=46.90000116825104 ricci_coef=None train 6s
+cylinders n32/ceB_lam1.0_s1000_m2.0_from-1_approx_orc_k25_d8 seed5: probe_last=66.3 knn=40.3 head=65.2999997138977 ricci_coef=None train 7s
+cylinders n64/ceRS_lam0.1_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed5: probe_last=50.5 knn=63.4 head=51.30000114440918 ricci_coef=None train 7s
+cylinders n64/ceRS_lam1.0_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed5: probe_last=52.6 knn=55.2 head=49.799999594688416 ricci_coef=None train 7s
+exists results/ricci_training_lc/cylinders/n128/ce_d8/seed5.json
+cylinders n64/ceB_lam0.1_s1000_m2.0_from-1_approx_orc_k25_d8 seed5: probe_last=50.5 knn=65.1 head=61.29999756813049 ricci_coef=None train 8s
+cylinders n64/ceB_lam1.0_s1000_m2.0_from-1_approx_orc_k25_d8 seed5: probe_last=55.6 knn=57.3 head=54.19999957084656 ricci_coef=None train 9s
+exists results/ricci_training_lc/cylinders/n256/ce_d8/seed5.json
+cylinders n128/ceRS_lam0.1_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed5: probe_last=56.9 knn=68.2 head=48.30000102519989 ricci_coef=None train 10s
+cylinders n128/ceRS_lam1.0_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed5: probe_last=51.0 knn=72.4 head=44.600000977516174 ricci_coef=None train 9s
+cylinders n128/ceB_lam0.1_s1000_m2.0_from-1_approx_orc_k25_d8 seed5: probe_last=65.7 knn=72.7 head=49.09999966621399 ricci_coef=None train 13s
+cylinders n128/ceB_lam1.0_s1000_m2.0_from-1_approx_orc_k25_d8 seed5: probe_last=71.8 knn=74.4 head=40.40000140666962 ricci_coef=None train 13s
+exists results/ricci_training_lc/cylinders/n1000/ce_d8/seed5.json
+cylinders n256/ceRS_lam0.1_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed5: probe_last=75.6 knn=78.5 head=62.99999952316284 ricci_coef=None train 16s
+cylinders n256/ceB_lam0.1_s1000_m2.0_from-1_approx_orc_k25_d8 seed5: probe_last=80.0 knn=87.7 head=76.39999985694885 ricci_coef=None train 22s
+cylinders n256/ceRS_lam1.0_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed5: probe_last=79.0 knn=81.2 head=62.90000081062317 ricci_coef=None train 18s
+cylinders n256/ceB_lam1.0_s1000_m2.0_from-1_approx_orc_k25_d8 seed5: probe_last=92.8 knn=93.1 head=50.0 ricci_coef=None train 22s
+exists results/ricci_training_lc/tori/n16/ce_d8/seed5.json
+tori n16/ceRS_lam0.1_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed5: probe_last=58.8 knn=71.3 head=59.299999475479126 ricci_coef=None train 11s
+cylinders n1000/ceRS_lam0.1_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed5: probe_last=92.6 knn=95.3 head=50.0 ricci_coef=None train 46s
+tori n16/ceB_lam0.1_s1000_m2.0_from-1_approx_orc_k25_d8 seed5: probe_last=70.2 knn=70.4 head=70.3000009059906 ricci_coef=None train 10s
+tori n16/ceRS_lam1.0_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed5: probe_last=57.7 knn=69.9 head=57.499998807907104 ricci_coef=None train 9s
+cylinders n1000/ceRS_lam1.0_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed5: probe_last=93.3 knn=96.4 head=50.0 ricci_coef=None train 48s
+cylinders n1000/ceB_lam0.1_s1000_m2.0_from-1_approx_orc_k25_d8 seed5: probe_last=96.9 knn=97.4 head=50.0 ricci_coef=None train 62s
+exists results/ricci_training_lc/tori/n32/ce_d8/seed5.json
+cylinders n1000/ceB_lam1.0_s1000_m2.0_from-1_approx_orc_k25_d8 seed5: probe_last=96.8 knn=96.4 head=50.0 ricci_coef=None train 59s
+tori n16/ceB_lam1.0_s1000_m2.0_from-1_approx_orc_k25_d8 seed5: probe_last=67.7 knn=67.8 head=68.90000104904175 ricci_coef=None train 6s
+tori n32/ceRS_lam0.1_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed5: probe_last=85.2 knn=84.9 head=83.70000123977661 ricci_coef=None train 6s
+tori n32/ceRS_lam1.0_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed5: probe_last=92.2 knn=92.3 head=91.90000295639038 ricci_coef=None train 5s
+exists results/ricci_training_lc/tori/n64/ce_d8/seed5.json
+tori n32/ceB_lam0.1_s1000_m2.0_from-1_approx_orc_k25_d8 seed5: probe_last=91.7 knn=92.1 head=92.40000247955322 ricci_coef=None train 6s
+tori n32/ceB_lam1.0_s1000_m2.0_from-1_approx_orc_k25_d8 seed5: probe_last=88.1 knn=89.7 head=89.70000147819519 ricci_coef=None train 6s
+tori n64/ceRS_lam0.1_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed5: probe_last=96.3 knn=96.3 head=96.39999866485596 ricci_coef=None train 6s
+exists results/ricci_training_lc/tori/n128/ce_d8/seed5.json
+tori n64/ceRS_lam1.0_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed5: probe_last=77.6 knn=88.3 head=71.49999737739563 ricci_coef=None train 6s
+tori n64/ceB_lam0.1_s1000_m2.0_from-1_approx_orc_k25_d8 seed5: probe_last=95.9 knn=96.1 head=95.80000042915344 ricci_coef=None train 7s
+tori n64/ceB_lam1.0_s1000_m2.0_from-1_approx_orc_k25_d8 seed5: probe_last=94.9 knn=94.8 head=94.80000138282776 ricci_coef=None train 7s
+exists results/ricci_training_lc/tori/n256/ce_d8/seed5.json
+tori n128/ceRS_lam0.1_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed5: probe_last=97.4 knn=97.4 head=97.50000238418579 ricci_coef=None train 9s
+tori n128/ceRS_lam1.0_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed5: probe_last=85.0 knn=89.0 head=78.70000004768372 ricci_coef=None train 10s
+tori n128/ceB_lam0.1_s1000_m2.0_from-1_approx_orc_k25_d8 seed5: probe_last=96.8 knn=96.8 head=96.79999947547913 ricci_coef=None train 11s
+tori n128/ceB_lam1.0_s1000_m2.0_from-1_approx_orc_k25_d8 seed5: probe_last=96.1 knn=96.3 head=50.0 ricci_coef=None train 11s
+exists results/ricci_training_lc/tori/n1000/ce_d8/seed5.json
+tori n256/ceRS_lam0.1_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed5: probe_last=97.7 knn=97.6 head=97.69999980926514 ricci_coef=None train 15s
+tori n256/ceB_lam0.1_s1000_m2.0_from-1_approx_orc_k25_d8 seed5: probe_last=97.4 knn=97.5 head=97.50000238418579 ricci_coef=None train 20s
+tori n256/ceRS_lam1.0_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed5: probe_last=94.4 knn=94.2 head=85.19999980926514 ricci_coef=None train 17s
+tori n256/ceB_lam1.0_s1000_m2.0_from-1_approx_orc_k25_d8 seed5: probe_last=97.3 knn=97.3 head=96.70000076293945 ricci_coef=None train 21s
+exists results/ricci_training_lc/mnist17/n16/ce_d8/seed5.json
+mnist17 n16/ceRS_lam0.1_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed5: probe_last=92.2 knn=91.3 head=92.90000200271606 ricci_coef=None train 11s
+tori n1000/ceRS_lam0.1_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed5: probe_last=96.1 knn=96.6 head=96.60000205039978 ricci_coef=None train 48s
+mnist17 n16/ceB_lam0.1_s1000_m2.0_from-1_approx_orc_k25_d8 seed5: probe_last=90.0 knn=90.9 head=91.10000133514404 ricci_coef=None train 11s
+tori n1000/ceRS_lam1.0_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed5: probe_last=83.3 knn=97.8 head=50.0 ricci_coef=None train 49s
+mnist17 n16/ceRS_lam1.0_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed5: probe_last=92.0 knn=92.4 head=90.89999794960022 ricci_coef=None train 9s
+tori n1000/ceB_lam0.1_s1000_m2.0_from-1_approx_orc_k25_d8 seed5: probe_last=99.4 knn=99.4 head=50.0 ricci_coef=None train 62s
+exists results/ricci_training_lc/mnist17/n32/ce_d8/seed5.json
+mnist17 n16/ceB_lam1.0_s1000_m2.0_from-1_approx_orc_k25_d8 seed5: probe_last=92.6 knn=92.6 head=92.59999990463257 ricci_coef=None train 6s
+mnist17 n32/ceRS_lam0.1_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed5: probe_last=96.6 knn=96.7 head=96.60000205039978 ricci_coef=None train 6s
+tori n1000/ceB_lam1.0_s1000_m2.0_from-1_approx_orc_k25_d8 seed5: probe_last=99.7 knn=99.8 head=50.0 ricci_coef=None train 63s
+mnist17 n32/ceB_lam0.1_s1000_m2.0_from-1_approx_orc_k25_d8 seed5: probe_last=96.6 knn=96.4 head=96.49999737739563 ricci_coef=None train 8s
+mnist17 n32/ceRS_lam1.0_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed5: probe_last=95.8 knn=95.9 head=95.80000042915344 ricci_coef=None train 6s
+exists results/ricci_training_lc/mnist17/n64/ce_d8/seed5.json
+mnist17 n32/ceB_lam1.0_s1000_m2.0_from-1_approx_orc_k25_d8 seed5: probe_last=96.3 knn=96.2 head=96.10000252723694 ricci_coef=None train 7s
+mnist17 n64/ceRS_lam0.1_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed5: probe_last=96.7 knn=96.7 head=96.70000076293945 ricci_coef=None train 7s
+mnist17 n64/ceB_lam0.1_s1000_m2.0_from-1_approx_orc_k25_d8 seed5: probe_last=97.9 knn=97.7 head=97.79999852180481 ricci_coef=None train 8s
+exists results/ricci_training_lc/mnist17/n128/ce_d8/seed5.json
+mnist17 n64/ceRS_lam1.0_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed5: probe_last=97.3 knn=97.3 head=97.39999771118164 ricci_coef=None train 7s
+mnist17 n64/ceB_lam1.0_s1000_m2.0_from-1_approx_orc_k25_d8 seed5: probe_last=97.9 knn=98.0 head=97.60000109672546 ricci_coef=None train 8s
+exists results/ricci_training_lc/mnist17/n256/ce_d8/seed5.json
+mnist17 n128/ceRS_lam0.1_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed5: probe_last=97.3 knn=97.3 head=97.29999899864197 ricci_coef=None train 10s
+mnist17 n128/ceRS_lam1.0_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed5: probe_last=97.0 knn=97.1 head=97.39999771118164 ricci_coef=None train 10s
+mnist17 n128/ceB_lam0.1_s1000_m2.0_from-1_approx_orc_k25_d8 seed5: probe_last=98.3 knn=98.7 head=98.29999804496765 ricci_coef=None train 12s
+mnist17 n128/ceB_lam1.0_s1000_m2.0_from-1_approx_orc_k25_d8 seed5: probe_last=98.5 knn=98.5 head=98.60000014305115 ricci_coef=None train 12s
+exists results/ricci_training_lc/mnist17/n1024/ce_d8/seed5.json
+mnist17 n256/ceRS_lam0.1_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed5: probe_last=97.6 knn=97.8 head=97.60000109672546 ricci_coef=None train 16s
+mnist17 n256/ceB_lam0.1_s1000_m2.0_from-1_approx_orc_k25_d8 seed5: probe_last=98.5 knn=98.4 head=98.4000027179718 ricci_coef=None train 20s
+mnist17 n256/ceRS_lam1.0_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed5: probe_last=98.1 knn=98.2 head=98.1000006198883 ricci_coef=None train 17s
+mnist17 n256/ceB_lam1.0_s1000_m2.0_from-1_approx_orc_k25_d8 seed5: probe_last=97.9 knn=98.2 head=98.29999804496765 ricci_coef=None train 22s
+exists results/ricci_training_lc/circles/n16/ce_d8/seed6.json
+circles n16/ceRS_lam0.1_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed6: probe_last=81.0 knn=80.9 head=80.9000015258789 ricci_coef=None train 10s
+mnist17 n1024/ceRS_lam0.1_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed5: probe_last=98.3 knn=98.4 head=50.0 ricci_coef=None train 47s
+circles n16/ceB_lam0.1_s1000_m2.0_from-1_approx_orc_k25_d8 seed6: probe_last=83.8 knn=83.5 head=83.89999866485596 ricci_coef=None train 9s
+circles n16/ceRS_lam1.0_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed6: probe_last=74.8 knn=71.9 head=70.70000171661377 ricci_coef=None train 8s
+mnist17 n1024/ceB_lam0.1_s1000_m2.0_from-1_approx_orc_k25_d8 seed5: probe_last=98.7 knn=98.7 head=98.69999885559082 ricci_coef=None train 60s
+mnist17 n1024/ceRS_lam1.0_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed5: probe_last=98.2 knn=98.1 head=96.39999866485596 ricci_coef=None train 52s
+exists results/ricci_training_lc/circles/n32/ce_d8/seed6.json
+circles n16/ceB_lam1.0_s1000_m2.0_from-1_approx_orc_k25_d8 seed6: probe_last=87.8 knn=90.1 head=95.70000171661377 ricci_coef=None train 6s
+mnist17 n1024/ceB_lam1.0_s1000_m2.0_from-1_approx_orc_k25_d8 seed5: probe_last=98.2 knn=98.6 head=50.0 ricci_coef=None train 61s
+circles n32/ceRS_lam0.1_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed6: probe_last=97.4 knn=97.4 head=97.2000002861023 ricci_coef=None train 6s
+circles n32/ceRS_lam1.0_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed6: probe_last=62.6 knn=75.1 head=62.90000081062317 ricci_coef=None train 5s
+circles n32/ceB_lam0.1_s1000_m2.0_from-1_approx_orc_k25_d8 seed6: probe_last=95.8 knn=96.0 head=96.10000252723694 ricci_coef=None train 7s
+exists results/ricci_training_lc/circles/n64/ce_d8/seed6.json
+circles n32/ceB_lam1.0_s1000_m2.0_from-1_approx_orc_k25_d8 seed6: probe_last=64.7 knn=82.2 head=66.00000262260437 ricci_coef=None train 6s
+circles n64/ceRS_lam0.1_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed6: probe_last=99.1 knn=99.1 head=99.09999966621399 ricci_coef=None train 6s
+exists results/ricci_training_lc/circles/n128/ce_d8/seed6.json
+circles n64/ceB_lam0.1_s1000_m2.0_from-1_approx_orc_k25_d8 seed6: probe_last=99.2 knn=99.3 head=99.29999709129333 ricci_coef=None train 7s
+circles n64/ceRS_lam1.0_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed6: probe_last=91.7 knn=90.6 head=77.20000147819519 ricci_coef=None train 6s
+circles n64/ceB_lam1.0_s1000_m2.0_from-1_approx_orc_k25_d8 seed6: probe_last=99.9 knn=99.7 head=99.40000176429749 ricci_coef=None train 8s
+exists results/ricci_training_lc/circles/n256/ce_d8/seed6.json
+circles n128/ceRS_lam0.1_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed6: probe_last=88.4 knn=85.3 head=78.20000052452087 ricci_coef=None train 10s
+circles n128/ceRS_lam1.0_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed6: probe_last=99.0 knn=99.5 head=98.90000224113464 ricci_coef=None train 10s
+circles n128/ceB_lam0.1_s1000_m2.0_from-1_approx_orc_k25_d8 seed6: probe_last=99.9 knn=99.8 head=99.90000128746033 ricci_coef=None train 11s
+circles n128/ceB_lam1.0_s1000_m2.0_from-1_approx_orc_k25_d8 seed6: probe_last=100.0 knn=100.0 head=99.80000257492065 ricci_coef=None train 12s
+exists results/ricci_training_lc/circles/n1000/ce_d8/seed6.json
+circles n256/ceRS_lam0.1_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed6: probe_last=99.7 knn=99.9 head=87.99999952316284 ricci_coef=None train 16s
+circles n256/ceRS_lam1.0_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed6: probe_last=99.5 knn=99.9 head=87.1999979019165 ricci_coef=None train 17s
+circles n256/ceB_lam0.1_s1000_m2.0_from-1_approx_orc_k25_d8 seed6: probe_last=100.0 knn=99.9 head=100.0 ricci_coef=None train 21s
+circles n256/ceB_lam1.0_s1000_m2.0_from-1_approx_orc_k25_d8 seed6: probe_last=100.0 knn=100.0 head=100.0 ricci_coef=None train 21s
+exists results/ricci_training_lc/4circles/n16/ce_d8/seed6.json
+4circles n16/ceRS_lam0.1_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed6: probe_last=48.4 knn=48.2 head=48.60000014305115 ricci_coef=None train 11s
+circles n1000/ceRS_lam0.1_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed6: probe_last=100.0 knn=100.0 head=50.0 ricci_coef=None train 47s
+4circles n16/ceB_lam0.1_s1000_m2.0_from-1_approx_orc_k25_d8 seed6: probe_last=42.1 knn=46.7 head=42.399999499320984 ricci_coef=None train 11s
+4circles n16/ceRS_lam1.0_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed6: probe_last=50.5 knn=50.3 head=50.199997425079346 ricci_coef=None train 9s
+circles n1000/ceRS_lam1.0_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed6: probe_last=99.9 knn=99.8 head=50.0 ricci_coef=None train 49s
+circles n1000/ceB_lam0.1_s1000_m2.0_from-1_approx_orc_k25_d8 seed6: probe_last=99.9 knn=99.9 head=99.90000128746033 ricci_coef=None train 60s
+exists results/ricci_training_lc/4circles/n32/ce_d8/seed6.json
+circles n1000/ceB_lam1.0_s1000_m2.0_from-1_approx_orc_k25_d8 seed6: probe_last=100.0 knn=99.9 head=57.099997997283936 ricci_coef=None train 59s
+4circles n16/ceB_lam1.0_s1000_m2.0_from-1_approx_orc_k25_d8 seed6: probe_last=46.2 knn=46.0 head=44.999998807907104 ricci_coef=None train 7s
+4circles n32/ceRS_lam0.1_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed6: probe_last=70.6 knn=69.6 head=71.20000123977661 ricci_coef=None train 6s
+4circles n32/ceB_lam0.1_s1000_m2.0_from-1_approx_orc_k25_d8 seed6: probe_last=58.6 knn=56.5 head=59.3999981880188 ricci_coef=None train 8s
+exists results/ricci_training_lc/4circles/n64/ce_d8/seed6.json
+4circles n32/ceRS_lam1.0_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed6: probe_last=49.1 knn=59.0 head=41.4000004529953 ricci_coef=None train 6s
+4circles n64/ceRS_lam0.1_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed6: probe_last=85.2 knn=85.1 head=85.79999804496765 ricci_coef=None train 6s
+4circles n32/ceB_lam1.0_s1000_m2.0_from-1_approx_orc_k25_d8 seed6: probe_last=56.7 knn=54.5 head=57.499998807907104 ricci_coef=None train 7s
+4circles n64/ceB_lam0.1_s1000_m2.0_from-1_approx_orc_k25_d8 seed6: probe_last=87.3 knn=86.1 head=80.29999732971191 ricci_coef=None train 8s
+exists results/ricci_training_lc/4circles/n128/ce_d8/seed6.json
+4circles n64/ceRS_lam1.0_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed6: probe_last=85.6 knn=82.5 head=76.2000024318695 ricci_coef=None train 7s
+4circles n64/ceB_lam1.0_s1000_m2.0_from-1_approx_orc_k25_d8 seed6: probe_last=88.5 knn=88.3 head=92.5000011920929 ricci_coef=None train 8s
+exists results/ricci_training_lc/4circles/n256/ce_d8/seed6.json
+4circles n128/ceRS_lam0.1_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed6: probe_last=78.3 knn=78.0 head=78.29999923706055 ricci_coef=None train 10s
+4circles n128/ceRS_lam1.0_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed6: probe_last=67.3 knn=79.7 head=49.09999966621399 ricci_coef=None train 10s
+4circles n128/ceB_lam0.1_s1000_m2.0_from-1_approx_orc_k25_d8 seed6: probe_last=66.4 knn=78.7 head=51.899999380111694 ricci_coef=None train 12s
+4circles n128/ceB_lam1.0_s1000_m2.0_from-1_approx_orc_k25_d8 seed6: probe_last=82.2 knn=82.4 head=16.599999368190765 ricci_coef=None train 13s
+exists results/ricci_training_lc/4circles/n1000/ce_d8/seed6.json
+4circles n256/ceRS_lam0.1_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed6: probe_last=82.0 knn=82.4 head=66.69999957084656 ricci_coef=None train 16s
+4circles n256/ceB_lam0.1_s1000_m2.0_from-1_approx_orc_k25_d8 seed6: probe_last=80.2 knn=94.5 head=16.599999368190765 ricci_coef=None train 20s
+4circles n256/ceRS_lam1.0_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed6: probe_last=71.9 knn=84.6 head=61.29999756813049 ricci_coef=None train 18s
+4circles n256/ceB_lam1.0_s1000_m2.0_from-1_approx_orc_k25_d8 seed6: probe_last=88.8 knn=94.6 head=83.39999914169312 ricci_coef=None train 23s
+exists results/ricci_training_lc/cylinders/n16/ce_d8/seed6.json
+cylinders n16/ceRS_lam0.1_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed6: probe_last=57.4 knn=54.3 head=57.89999961853027 ricci_coef=None train 10s
+4circles n1000/ceRS_lam0.1_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed6: probe_last=80.5 knn=94.8 head=83.39999914169312 ricci_coef=None train 47s
+cylinders n16/ceB_lam0.1_s1000_m2.0_from-1_approx_orc_k25_d8 seed6: probe_last=58.3 knn=58.0 head=58.30000042915344 ricci_coef=None train 9s
+4circles n1000/ceRS_lam1.0_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed6: probe_last=80.7 knn=95.4 head=83.39999914169312 ricci_coef=None train 48s
+cylinders n16/ceRS_lam1.0_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed6: probe_last=59.3 knn=53.6 head=59.10000205039978 ricci_coef=None train 8s
+4circles n1000/ceB_lam0.1_s1000_m2.0_from-1_approx_orc_k25_d8 seed6: probe_last=91.7 knn=97.1 head=83.39999914169312 ricci_coef=None train 62s
+exists results/ricci_training_lc/cylinders/n32/ce_d8/seed6.json
+cylinders n32/ceRS_lam0.1_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed6: probe_last=78.9 knn=78.7 head=79.00000214576721 ricci_coef=None train 6s
+cylinders n16/ceB_lam1.0_s1000_m2.0_from-1_approx_orc_k25_d8 seed6: probe_last=54.2 knn=49.7 head=50.999999046325684 ricci_coef=None train 6s
+4circles n1000/ceB_lam1.0_s1000_m2.0_from-1_approx_orc_k25_d8 seed6: probe_last=85.4 knn=96.1 head=83.39999914169312 ricci_coef=None train 60s
+cylinders n32/ceB_lam0.1_s1000_m2.0_from-1_approx_orc_k25_d8 seed6: probe_last=60.3 knn=56.4 head=59.89999771118164 ricci_coef=None train 7s
+cylinders n32/ceRS_lam1.0_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed6: probe_last=51.0 knn=53.6 head=51.20000243186951 ricci_coef=None train 6s
+exists results/ricci_training_lc/cylinders/n64/ce_d8/seed6.json
+cylinders n32/ceB_lam1.0_s1000_m2.0_from-1_approx_orc_k25_d8 seed6: probe_last=50.6 knn=61.8 head=50.90000033378601 ricci_coef=None train 6s
+cylinders n64/ceRS_lam0.1_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed6: probe_last=79.1 knn=79.1 head=78.39999794960022 ricci_coef=None train 6s
+cylinders n64/ceRS_lam1.0_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed6: probe_last=52.7 knn=72.4 head=47.09999859333038 ricci_coef=None train 6s
+exists results/ricci_training_lc/cylinders/n128/ce_d8/seed6.json
+cylinders n64/ceB_lam0.1_s1000_m2.0_from-1_approx_orc_k25_d8 seed6: probe_last=73.2 knn=65.5 head=72.2000002861023 ricci_coef=None train 8s
+cylinders n64/ceB_lam1.0_s1000_m2.0_from-1_approx_orc_k25_d8 seed6: probe_last=66.5 knn=67.4 head=47.29999899864197 ricci_coef=None train 8s
+exists results/ricci_training_lc/cylinders/n256/ce_d8/seed6.json
+cylinders n128/ceRS_lam0.1_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed6: probe_last=75.6 knn=74.6 head=57.59999752044678 ricci_coef=None train 10s
+cylinders n128/ceRS_lam1.0_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed6: probe_last=67.3 knn=72.7 head=46.20000123977661 ricci_coef=None train 10s
+cylinders n128/ceB_lam0.1_s1000_m2.0_from-1_approx_orc_k25_d8 seed6: probe_last=87.9 knn=87.6 head=87.5 ricci_coef=None train 12s
+cylinders n128/ceB_lam1.0_s1000_m2.0_from-1_approx_orc_k25_d8 seed6: probe_last=87.5 knn=88.0 head=87.09999918937683 ricci_coef=None train 13s
+exists results/ricci_training_lc/cylinders/n1000/ce_d8/seed6.json
+cylinders n256/ceRS_lam0.1_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed6: probe_last=94.9 knn=94.9 head=94.30000185966492 ricci_coef=None train 16s
+cylinders n256/ceB_lam0.1_s1000_m2.0_from-1_approx_orc_k25_d8 seed6: probe_last=93.7 knn=94.0 head=93.90000104904175 ricci_coef=None train 21s
+cylinders n256/ceRS_lam1.0_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed6: probe_last=69.5 knn=81.9 head=66.50000214576721 ricci_coef=None train 18s
+cylinders n256/ceB_lam1.0_s1000_m2.0_from-1_approx_orc_k25_d8 seed6: probe_last=93.0 knn=93.3 head=92.59999990463257 ricci_coef=None train 23s
+exists results/ricci_training_lc/tori/n16/ce_d8/seed6.json
+tori n16/ceRS_lam0.1_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed6: probe_last=72.2 knn=70.0 head=70.99999785423279 ricci_coef=None train 11s
+cylinders n1000/ceRS_lam0.1_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed6: probe_last=85.6 knn=88.7 head=82.4999988079071 ricci_coef=None train 49s
+tori n16/ceB_lam0.1_s1000_m2.0_from-1_approx_orc_k25_d8 seed6: probe_last=77.2 knn=75.8 head=76.99999809265137 ricci_coef=None train 10s
+cylinders n1000/ceRS_lam1.0_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed6: probe_last=75.2 knn=96.3 head=50.0 ricci_coef=None train 49s
+cylinders n1000/ceB_lam0.1_s1000_m2.0_from-1_approx_orc_k25_d8 seed6: probe_last=96.1 knn=96.1 head=95.70000171661377 ricci_coef=None train 62s
+tori n16/ceRS_lam1.0_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed6: probe_last=58.8 knn=58.9 head=58.20000171661377 ricci_coef=None train 8s
+exists results/ricci_training_lc/tori/n32/ce_d8/seed6.json
+tori n16/ceB_lam1.0_s1000_m2.0_from-1_approx_orc_k25_d8 seed6: probe_last=72.6 knn=72.8 head=73.19999933242798 ricci_coef=None train 6s
+cylinders n1000/ceB_lam1.0_s1000_m2.0_from-1_approx_orc_k25_d8 seed6: probe_last=96.2 knn=96.2 head=50.0 ricci_coef=None train 60s
+tori n32/ceRS_lam0.1_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed6: probe_last=94.9 knn=94.9 head=94.80000138282776 ricci_coef=None train 6s
+tori n32/ceB_lam0.1_s1000_m2.0_from-1_approx_orc_k25_d8 seed6: probe_last=97.1 knn=96.9 head=96.8999981880188 ricci_coef=None train 7s
+exists results/ricci_training_lc/tori/n64/ce_d8/seed6.json
+tori n32/ceRS_lam1.0_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed6: probe_last=92.5 knn=92.8 head=92.59999990463257 ricci_coef=None train 6s
+tori n32/ceB_lam1.0_s1000_m2.0_from-1_approx_orc_k25_d8 seed6: probe_last=95.2 knn=94.5 head=94.40000057220459 ricci_coef=None train 6s
+tori n64/ceRS_lam0.1_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed6: probe_last=95.7 knn=95.6 head=96.10000252723694 ricci_coef=None train 6s
+tori n64/ceB_lam0.1_s1000_m2.0_from-1_approx_orc_k25_d8 seed6: probe_last=97.4 knn=97.1 head=97.00000286102295 ricci_coef=None train 7s
+exists results/ricci_training_lc/tori/n128/ce_d8/seed6.json
+tori n64/ceRS_lam1.0_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed6: probe_last=95.3 knn=95.3 head=95.3000009059906 ricci_coef=None train 6s
+tori n64/ceB_lam1.0_s1000_m2.0_from-1_approx_orc_k25_d8 seed6: probe_last=97.2 knn=97.2 head=97.29999899864197 ricci_coef=None train 7s
+exists results/ricci_training_lc/tori/n256/ce_d8/seed6.json
+tori n128/ceRS_lam0.1_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed6: probe_last=97.1 knn=97.0 head=97.2000002861023 ricci_coef=None train 10s
+tori n128/ceRS_lam1.0_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed6: probe_last=93.9 knn=93.6 head=93.50000023841858 ricci_coef=None train 10s
+tori n128/ceB_lam0.1_s1000_m2.0_from-1_approx_orc_k25_d8 seed6: probe_last=97.6 knn=98.0 head=97.79999852180481 ricci_coef=None train 12s
+tori n128/ceB_lam1.0_s1000_m2.0_from-1_approx_orc_k25_d8 seed6: probe_last=98.3 knn=98.3 head=98.29999804496765 ricci_coef=None train 12s
+exists results/ricci_training_lc/tori/n1000/ce_d8/seed6.json
+tori n256/ceRS_lam0.1_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed6: probe_last=99.2 knn=99.2 head=99.40000176429749 ricci_coef=None train 16s
+tori n256/ceB_lam0.1_s1000_m2.0_from-1_approx_orc_k25_d8 seed6: probe_last=98.9 knn=99.1 head=99.09999966621399 ricci_coef=None train 20s
+tori n256/ceRS_lam1.0_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed6: probe_last=98.3 knn=98.4 head=98.4000027179718 ricci_coef=None train 18s
+tori n256/ceB_lam1.0_s1000_m2.0_from-1_approx_orc_k25_d8 seed6: probe_last=98.7 knn=98.6 head=98.50000143051147 ricci_coef=None train 21s
+exists results/ricci_training_lc/mnist17/n16/ce_d8/seed6.json
+mnist17 n16/ceRS_lam0.1_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed6: probe_last=95.2 knn=95.3 head=95.3000009059906 ricci_coef=None train 12s
+tori n1000/ceRS_lam0.1_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed6: probe_last=99.1 knn=99.2 head=99.19999837875366 ricci_coef=None train 47s
+mnist17 n16/ceB_lam0.1_s1000_m2.0_from-1_approx_orc_k25_d8 seed6: probe_last=94.4 knn=94.9 head=94.90000009536743 ricci_coef=None train 10s
+tori n1000/ceRS_lam1.0_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed6: probe_last=92.0 knn=95.4 head=66.90000295639038 ricci_coef=None train 49s
+mnist17 n16/ceRS_lam1.0_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed6: probe_last=95.7 knn=95.6 head=95.49999833106995 ricci_coef=None train 8s
+tori n1000/ceB_lam0.1_s1000_m2.0_from-1_approx_orc_k25_d8 seed6: probe_last=99.6 knn=99.6 head=99.59999918937683 ricci_coef=None train 60s
+exists results/ricci_training_lc/mnist17/n32/ce_d8/seed6.json
+mnist17 n16/ceB_lam1.0_s1000_m2.0_from-1_approx_orc_k25_d8 seed6: probe_last=95.8 knn=96.1 head=96.10000252723694 ricci_coef=None train 6s
+tori n1000/ceB_lam1.0_s1000_m2.0_from-1_approx_orc_k25_d8 seed6: probe_last=99.5 knn=99.5 head=50.0 ricci_coef=None train 59s
+mnist17 n32/ceRS_lam0.1_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed6: probe_last=96.0 knn=95.9 head=95.89999914169312 ricci_coef=None train 6s
+mnist17 n32/ceB_lam0.1_s1000_m2.0_from-1_approx_orc_k25_d8 seed6: probe_last=96.1 knn=94.9 head=95.99999785423279 ricci_coef=None train 7s
+exists results/ricci_training_lc/mnist17/n64/ce_d8/seed6.json
+mnist17 n32/ceRS_lam1.0_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed6: probe_last=96.6 knn=96.6 head=96.39999866485596 ricci_coef=None train 5s
+mnist17 n32/ceB_lam1.0_s1000_m2.0_from-1_approx_orc_k25_d8 seed6: probe_last=97.0 knn=96.9 head=96.8999981880188 ricci_coef=None train 6s
+mnist17 n64/ceRS_lam0.1_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed6: probe_last=96.0 knn=95.7 head=95.70000171661377 ricci_coef=None train 6s
+exists results/ricci_training_lc/mnist17/n128/ce_d8/seed6.json
+mnist17 n64/ceB_lam0.1_s1000_m2.0_from-1_approx_orc_k25_d8 seed6: probe_last=97.5 knn=96.6 head=97.00000286102295 ricci_coef=None train 7s
+mnist17 n64/ceRS_lam1.0_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed6: probe_last=96.6 knn=96.5 head=96.29999995231628 ricci_coef=None train 7s
+mnist17 n64/ceB_lam1.0_s1000_m2.0_from-1_approx_orc_k25_d8 seed6: probe_last=95.5 knn=95.6 head=95.49999833106995 ricci_coef=None train 8s
+exists results/ricci_training_lc/mnist17/n256/ce_d8/seed6.json
+mnist17 n128/ceRS_lam0.1_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed6: probe_last=97.3 knn=97.2 head=97.2000002861023 ricci_coef=None train 10s
+mnist17 n128/ceRS_lam1.0_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed6: probe_last=97.3 knn=97.3 head=96.60000205039978 ricci_coef=None train 10s
+mnist17 n128/ceB_lam0.1_s1000_m2.0_from-1_approx_orc_k25_d8 seed6: probe_last=95.9 knn=96.2 head=95.99999785423279 ricci_coef=None train 12s
+mnist17 n128/ceB_lam1.0_s1000_m2.0_from-1_approx_orc_k25_d8 seed6: probe_last=97.2 knn=97.1 head=96.8999981880188 ricci_coef=None train 12s
+exists results/ricci_training_lc/mnist17/n1024/ce_d8/seed6.json
+mnist17 n256/ceRS_lam0.1_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed6: probe_last=97.0 knn=96.9 head=96.8999981880188 ricci_coef=None train 16s
+mnist17 n256/ceB_lam0.1_s1000_m2.0_from-1_approx_orc_k25_d8 seed6: probe_last=97.4 knn=97.4 head=97.39999771118164 ricci_coef=None train 20s
+mnist17 n256/ceRS_lam1.0_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed6: probe_last=97.4 knn=97.4 head=97.10000157356262 ricci_coef=None train 18s
+mnist17 n256/ceB_lam1.0_s1000_m2.0_from-1_approx_orc_k25_d8 seed6: probe_last=97.8 knn=97.7 head=97.50000238418579 ricci_coef=None train 23s
+exists results/ricci_training_lc/circles/n16/ce_d8/seed7.json
+circles n16/ceRS_lam0.1_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed7: probe_last=63.3 knn=61.6 head=62.199997901916504 ricci_coef=None train 12s
+mnist17 n1024/ceRS_lam0.1_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed6: probe_last=98.8 knn=98.7 head=98.69999885559082 ricci_coef=None train 49s
+circles n16/ceRS_lam1.0_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed7: probe_last=56.6 knn=50.0 head=51.99999809265137 ricci_coef=None train 9s
+mnist17 n1024/ceRS_lam1.0_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed6: probe_last=98.6 knn=98.6 head=98.60000014305115 ricci_coef=None train 51s
+circles n16/ceB_lam0.1_s1000_m2.0_from-1_approx_orc_k25_d8 seed7: probe_last=69.2 knn=69.2 head=69.40000057220459 ricci_coef=None train 12s
+mnist17 n1024/ceB_lam0.1_s1000_m2.0_from-1_approx_orc_k25_d8 seed6: probe_last=99.0 knn=99.1 head=99.00000095367432 ricci_coef=None train 64s
+exists results/ricci_training_lc/circles/n32/ce_d8/seed7.json
+circles n16/ceB_lam1.0_s1000_m2.0_from-1_approx_orc_k25_d8 seed7: probe_last=53.0 knn=50.0 head=52.10000276565552 ricci_coef=None train 7s
+mnist17 n1024/ceB_lam1.0_s1000_m2.0_from-1_approx_orc_k25_d8 seed6: probe_last=98.9 knn=98.9 head=93.09999942779541 ricci_coef=None train 63s
+circles n32/ceRS_lam0.1_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed7: probe_last=88.8 knn=88.7 head=88.09999823570251 ricci_coef=None train 7s
+circles n32/ceB_lam0.1_s1000_m2.0_from-1_approx_orc_k25_d8 seed7: probe_last=91.5 knn=91.3 head=91.29999876022339 ricci_coef=None train 8s
+exists results/ricci_training_lc/circles/n64/ce_d8/seed7.json
+circles n32/ceRS_lam1.0_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed7: probe_last=60.5 knn=62.4 head=53.39999794960022 ricci_coef=None train 6s
+circles n64/ceRS_lam0.1_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed7: probe_last=95.1 knn=95.0 head=94.80000138282776 ricci_coef=None train 6s
+circles n32/ceB_lam1.0_s1000_m2.0_from-1_approx_orc_k25_d8 seed7: probe_last=70.7 knn=78.9 head=64.49999809265137 ricci_coef=None train 7s
+circles n64/ceB_lam0.1_s1000_m2.0_from-1_approx_orc_k25_d8 seed7: probe_last=98.2 knn=98.4 head=98.50000143051147 ricci_coef=None train 7s
+circles n64/ceRS_lam1.0_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed7: probe_last=54.0 knn=78.7 head=52.99999713897705 ricci_coef=None train 7s
+exists results/ricci_training_lc/circles/n128/ce_d8/seed7.json
+circles n64/ceB_lam1.0_s1000_m2.0_from-1_approx_orc_k25_d8 seed7: probe_last=99.7 knn=99.8 head=99.80000257492065 ricci_coef=None train 7s
+exists results/ricci_training_lc/circles/n256/ce_d8/seed7.json
+circles n128/ceRS_lam0.1_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed7: probe_last=74.1 knn=85.4 head=51.39999985694885 ricci_coef=None train 10s
+circles n128/ceRS_lam1.0_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed7: probe_last=92.2 knn=93.6 head=52.20000147819519 ricci_coef=None train 10s
+circles n128/ceB_lam0.1_s1000_m2.0_from-1_approx_orc_k25_d8 seed7: probe_last=99.6 knn=99.7 head=99.80000257492065 ricci_coef=None train 12s
+circles n128/ceB_lam1.0_s1000_m2.0_from-1_approx_orc_k25_d8 seed7: probe_last=99.8 knn=99.8 head=99.80000257492065 ricci_coef=None train 12s
+exists results/ricci_training_lc/circles/n1000/ce_d8/seed7.json
+circles n256/ceRS_lam0.1_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed7: probe_last=62.1 knn=97.6 head=55.80000281333923 ricci_coef=None train 16s
+circles n256/ceB_lam0.1_s1000_m2.0_from-1_approx_orc_k25_d8 seed7: probe_last=99.9 knn=99.9 head=99.90000128746033 ricci_coef=None train 20s
+circles n256/ceRS_lam1.0_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed7: probe_last=79.1 knn=96.3 head=58.70000123977661 ricci_coef=None train 18s
+circles n256/ceB_lam1.0_s1000_m2.0_from-1_approx_orc_k25_d8 seed7: probe_last=100.0 knn=100.0 head=99.50000047683716 ricci_coef=None train 21s
+exists results/ricci_training_lc/4circles/n16/ce_d8/seed7.json
+4circles n16/ceRS_lam0.1_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed7: probe_last=70.9 knn=72.3 head=70.20000219345093 ricci_coef=None train 11s
+circles n1000/ceRS_lam0.1_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed7: probe_last=73.6 knn=99.9 head=50.0 ricci_coef=None train 47s
+4circles n16/ceB_lam0.1_s1000_m2.0_from-1_approx_orc_k25_d8 seed7: probe_last=50.5 knn=80.5 head=50.49999952316284 ricci_coef=None train 10s
+circles n1000/ceRS_lam1.0_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed7: probe_last=88.9 knn=99.8 head=50.0 ricci_coef=None train 47s
+4circles n16/ceRS_lam1.0_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed7: probe_last=50.7 knn=71.6 head=50.49999952316284 ricci_coef=None train 8s
+circles n1000/ceB_lam0.1_s1000_m2.0_from-1_approx_orc_k25_d8 seed7: probe_last=99.9 knn=99.9 head=50.0 ricci_coef=None train 59s
+exists results/ricci_training_lc/4circles/n32/ce_d8/seed7.json
+4circles n16/ceB_lam1.0_s1000_m2.0_from-1_approx_orc_k25_d8 seed7: probe_last=49.2 knn=71.5 head=49.2000013589859 ricci_coef=None train 6s
+4circles n32/ceRS_lam0.1_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed7: probe_last=69.8 knn=69.4 head=65.6000018119812 ricci_coef=None train 6s
+circles n1000/ceB_lam1.0_s1000_m2.0_from-1_approx_orc_k25_d8 seed7: probe_last=100.0 knn=100.0 head=50.0 ricci_coef=None train 58s
+4circles n32/ceB_lam0.1_s1000_m2.0_from-1_approx_orc_k25_d8 seed7: probe_last=33.6 knn=72.9 head=38.69999945163727 ricci_coef=None train 7s
+4circles n32/ceRS_lam1.0_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed7: probe_last=55.6 knn=49.3 head=55.09999990463257 ricci_coef=None train 5s
+exists results/ricci_training_lc/4circles/n64/ce_d8/seed7.json
+4circles n32/ceB_lam1.0_s1000_m2.0_from-1_approx_orc_k25_d8 seed7: probe_last=38.1 knn=71.0 head=38.199999928474426 ricci_coef=None train 6s
+4circles n64/ceRS_lam0.1_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed7: probe_last=58.9 knn=63.2 head=52.399998903274536 ricci_coef=None train 6s
+4circles n64/ceB_lam0.1_s1000_m2.0_from-1_approx_orc_k25_d8 seed7: probe_last=35.1 knn=62.1 head=37.00000047683716 ricci_coef=None train 7s
+4circles n64/ceRS_lam1.0_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed7: probe_last=56.3 knn=63.7 head=52.20000147819519 ricci_coef=None train 6s
+exists results/ricci_training_lc/4circles/n128/ce_d8/seed7.json
+4circles n64/ceB_lam1.0_s1000_m2.0_from-1_approx_orc_k25_d8 seed7: probe_last=69.4 knn=68.3 head=52.89999842643738 ricci_coef=None train 8s
+exists results/ricci_training_lc/4circles/n256/ce_d8/seed7.json
+4circles n128/ceRS_lam0.1_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed7: probe_last=49.5 knn=74.6 head=55.900001525878906 ricci_coef=None train 10s
+4circles n128/ceRS_lam1.0_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed7: probe_last=65.7 knn=77.1 head=52.799999713897705 ricci_coef=None train 10s
+4circles n128/ceB_lam0.1_s1000_m2.0_from-1_approx_orc_k25_d8 seed7: probe_last=64.8 knn=81.8 head=18.60000044107437 ricci_coef=None train 12s
+4circles n128/ceB_lam1.0_s1000_m2.0_from-1_approx_orc_k25_d8 seed7: probe_last=51.5 knn=80.0 head=17.100000381469727 ricci_coef=None train 13s
+exists results/ricci_training_lc/4circles/n1000/ce_d8/seed7.json
+4circles n256/ceRS_lam0.1_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed7: probe_last=64.2 knn=87.5 head=61.400002241134644 ricci_coef=None train 16s
+4circles n256/ceRS_lam1.0_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed7: probe_last=62.2 knn=82.9 head=50.700002908706665 ricci_coef=None train 17s
+4circles n256/ceB_lam0.1_s1000_m2.0_from-1_approx_orc_k25_d8 seed7: probe_last=79.8 knn=85.5 head=30.000001192092896 ricci_coef=None train 22s
+4circles n256/ceB_lam1.0_s1000_m2.0_from-1_approx_orc_k25_d8 seed7: probe_last=70.5 knn=86.3 head=70.89999914169312 ricci_coef=None train 23s
+exists results/ricci_training_lc/cylinders/n16/ce_d8/seed7.json
+4circles n1000/ceRS_lam0.1_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed7: probe_last=82.9 knn=93.6 head=82.89999961853027 ricci_coef=None train 46s
+cylinders n16/ceRS_lam0.1_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed7: probe_last=58.4 knn=58.4 head=58.89999866485596 ricci_coef=None train 11s
+cylinders n16/ceRS_lam1.0_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed7: probe_last=53.5 knn=51.5 head=51.499998569488525 ricci_coef=None train 8s
+4circles n1000/ceRS_lam1.0_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed7: probe_last=82.9 knn=94.5 head=82.89999961853027 ricci_coef=None train 48s
+cylinders n16/ceB_lam0.1_s1000_m2.0_from-1_approx_orc_k25_d8 seed7: probe_last=58.0 knn=57.8 head=57.8000009059906 ricci_coef=None train 10s
+4circles n1000/ceB_lam0.1_s1000_m2.0_from-1_approx_orc_k25_d8 seed7: probe_last=90.1 knn=95.7 head=82.89999961853027 ricci_coef=None train 63s
+exists results/ricci_training_lc/cylinders/n32/ce_d8/seed7.json
+cylinders n32/ceRS_lam0.1_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed7: probe_last=69.9 knn=70.1 head=71.10000252723694 ricci_coef=None train 6s
+cylinders n16/ceB_lam1.0_s1000_m2.0_from-1_approx_orc_k25_d8 seed7: probe_last=50.9 knn=51.9 head=49.50000047683716 ricci_coef=None train 7s
+4circles n1000/ceB_lam1.0_s1000_m2.0_from-1_approx_orc_k25_d8 seed7: probe_last=96.0 knn=96.6 head=82.89999961853027 ricci_coef=None train 61s
+cylinders n32/ceRS_lam1.0_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed7: probe_last=63.9 knn=64.4 head=62.699997425079346 ricci_coef=None train 6s
+cylinders n32/ceB_lam0.1_s1000_m2.0_from-1_approx_orc_k25_d8 seed7: probe_last=69.0 knn=69.5 head=68.69999766349792 ricci_coef=None train 8s
+exists results/ricci_training_lc/cylinders/n64/ce_d8/seed7.json
+cylinders n32/ceB_lam1.0_s1000_m2.0_from-1_approx_orc_k25_d8 seed7: probe_last=57.6 knn=45.3 head=53.89999747276306 ricci_coef=None train 7s
+cylinders n64/ceRS_lam0.1_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed7: probe_last=63.8 knn=60.2 head=59.20000076293945 ricci_coef=None train 7s
+cylinders n64/ceRS_lam1.0_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed7: probe_last=60.2 knn=57.3 head=56.90000057220459 ricci_coef=None train 7s
+exists results/ricci_training_lc/cylinders/n128/ce_d8/seed7.json
+cylinders n64/ceB_lam0.1_s1000_m2.0_from-1_approx_orc_k25_d8 seed7: probe_last=52.3 knn=73.3 head=52.399998903274536 ricci_coef=None train 8s
+cylinders n64/ceB_lam1.0_s1000_m2.0_from-1_approx_orc_k25_d8 seed7: probe_last=83.1 knn=83.0 head=83.79999995231628 ricci_coef=None train 8s
+exists results/ricci_training_lc/cylinders/n256/ce_d8/seed7.json
+cylinders n128/ceRS_lam0.1_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed7: probe_last=68.1 knn=70.1 head=54.40000295639038 ricci_coef=None train 10s
+cylinders n128/ceRS_lam1.0_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed7: probe_last=66.3 knn=64.8 head=47.40000069141388 ricci_coef=None train 10s
+cylinders n128/ceB_lam0.1_s1000_m2.0_from-1_approx_orc_k25_d8 seed7: probe_last=60.5 knn=84.1 head=50.599998235702515 ricci_coef=None train 13s
+cylinders n128/ceB_lam1.0_s1000_m2.0_from-1_approx_orc_k25_d8 seed7: probe_last=86.4 knn=82.2 head=63.099998235702515 ricci_coef=None train 13s
+exists results/ricci_training_lc/cylinders/n1000/ce_d8/seed7.json
+cylinders n256/ceRS_lam0.1_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed7: probe_last=70.0 knn=81.9 head=57.8000009059906 ricci_coef=None train 17s
+cylinders n256/ceB_lam0.1_s1000_m2.0_from-1_approx_orc_k25_d8 seed7: probe_last=87.4 knn=87.6 head=71.20000123977661 ricci_coef=None train 21s
+cylinders n256/ceRS_lam1.0_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed7: probe_last=66.0 knn=77.4 head=59.60000157356262 ricci_coef=None train 18s
+cylinders n256/ceB_lam1.0_s1000_m2.0_from-1_approx_orc_k25_d8 seed7: probe_last=88.6 knn=89.8 head=52.60000228881836 ricci_coef=None train 24s
+exists results/ricci_training_lc/tori/n16/ce_d8/seed7.json
+tori n16/ceRS_lam0.1_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed7: probe_last=89.5 knn=88.6 head=89.70000147819519 ricci_coef=None train 11s
+cylinders n1000/ceRS_lam0.1_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed7: probe_last=76.7 knn=93.2 head=50.0 ricci_coef=None train 48s
+cylinders n1000/ceRS_lam1.0_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed7: probe_last=72.0 knn=92.0 head=50.0 ricci_coef=None train 48s
+tori n16/ceRS_lam1.0_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed7: probe_last=91.3 knn=91.1 head=91.39999747276306 ricci_coef=None train 7s
+tori n16/ceB_lam0.1_s1000_m2.0_from-1_approx_orc_k25_d8 seed7: probe_last=82.9 knn=84.1 head=84.20000076293945 ricci_coef=None train 10s
+cylinders n1000/ceB_lam0.1_s1000_m2.0_from-1_approx_orc_k25_d8 seed7: probe_last=97.0 knn=97.0 head=50.0 ricci_coef=None train 61s
+exists results/ricci_training_lc/tori/n32/ce_d8/seed7.json
+cylinders n1000/ceB_lam1.0_s1000_m2.0_from-1_approx_orc_k25_d8 seed7: probe_last=96.8 knn=97.0 head=50.0 ricci_coef=None train 58s
+tori n16/ceB_lam1.0_s1000_m2.0_from-1_approx_orc_k25_d8 seed7: probe_last=82.6 knn=50.0 head=82.30000138282776 ricci_coef=None train 6s
+tori n32/ceRS_lam0.1_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed7: probe_last=86.2 knn=86.3 head=87.1999979019165 ricci_coef=None train 5s
+tori n32/ceB_lam0.1_s1000_m2.0_from-1_approx_orc_k25_d8 seed7: probe_last=84.1 knn=82.9 head=85.29999852180481 ricci_coef=None train 7s
+exists results/ricci_training_lc/tori/n64/ce_d8/seed7.json
+tori n32/ceRS_lam1.0_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed7: probe_last=90.5 knn=90.8 head=89.80000019073486 ricci_coef=None train 5s
+tori n32/ceB_lam1.0_s1000_m2.0_from-1_approx_orc_k25_d8 seed7: probe_last=85.8 knn=85.4 head=85.19999980926514 ricci_coef=None train 7s
+tori n64/ceRS_lam0.1_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed7: probe_last=96.7 knn=96.9 head=96.79999947547913 ricci_coef=None train 6s
+tori n64/ceB_lam0.1_s1000_m2.0_from-1_approx_orc_k25_d8 seed7: probe_last=96.5 knn=96.2 head=96.49999737739563 ricci_coef=None train 7s
+tori n64/ceRS_lam1.0_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed7: probe_last=81.7 knn=76.6 head=76.80000066757202 ricci_coef=None train 7s
+exists results/ricci_training_lc/tori/n128/ce_d8/seed7.json
+tori n64/ceB_lam1.0_s1000_m2.0_from-1_approx_orc_k25_d8 seed7: probe_last=97.6 knn=97.4 head=96.79999947547913 ricci_coef=None train 8s
+exists results/ricci_training_lc/tori/n256/ce_d8/seed7.json
+tori n128/ceRS_lam0.1_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed7: probe_last=97.4 knn=97.3 head=97.2000002861023 ricci_coef=None train 10s
+tori n128/ceRS_lam1.0_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed7: probe_last=84.6 knn=85.0 head=74.50000047683716 ricci_coef=None train 10s
+tori n128/ceB_lam0.1_s1000_m2.0_from-1_approx_orc_k25_d8 seed7: probe_last=98.3 knn=98.1 head=98.19999933242798 ricci_coef=None train 12s
+tori n128/ceB_lam1.0_s1000_m2.0_from-1_approx_orc_k25_d8 seed7: probe_last=97.9 knn=97.9 head=97.89999723434448 ricci_coef=None train 12s
+exists results/ricci_training_lc/tori/n1000/ce_d8/seed7.json
+tori n256/ceRS_lam0.1_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed7: probe_last=99.1 knn=99.2 head=99.29999709129333 ricci_coef=None train 16s
+tori n256/ceB_lam0.1_s1000_m2.0_from-1_approx_orc_k25_d8 seed7: probe_last=99.1 knn=99.1 head=99.09999966621399 ricci_coef=None train 21s
+tori n256/ceRS_lam1.0_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed7: probe_last=91.5 knn=95.1 head=76.80000066757202 ricci_coef=None train 18s
+tori n256/ceB_lam1.0_s1000_m2.0_from-1_approx_orc_k25_d8 seed7: probe_last=98.0 knn=98.3 head=97.89999723434448 ricci_coef=None train 22s
+exists results/ricci_training_lc/mnist17/n16/ce_d8/seed7.json
+mnist17 n16/ceRS_lam0.1_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed7: probe_last=88.7 knn=91.6 head=88.59999775886536 ricci_coef=None train 11s
+tori n1000/ceRS_lam0.1_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed7: probe_last=99.3 knn=99.5 head=99.50000047683716 ricci_coef=None train 49s
+mnist17 n16/ceB_lam0.1_s1000_m2.0_from-1_approx_orc_k25_d8 seed7: probe_last=83.2 knn=86.7 head=84.79999899864197 ricci_coef=None train 10s
+tori n1000/ceRS_lam1.0_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed7: probe_last=94.5 knn=98.6 head=50.0 ricci_coef=None train 50s
+tori n1000/ceB_lam0.1_s1000_m2.0_from-1_approx_orc_k25_d8 seed7: probe_last=97.0 knn=99.2 head=50.0 ricci_coef=None train 61s
+mnist17 n16/ceRS_lam1.0_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed7: probe_last=93.0 knn=92.9 head=93.19999814033508 ricci_coef=None train 9s
+exists results/ricci_training_lc/mnist17/n32/ce_d8/seed7.json
+mnist17 n16/ceB_lam1.0_s1000_m2.0_from-1_approx_orc_k25_d8 seed7: probe_last=92.0 knn=91.5 head=92.40000247955322 ricci_coef=None train 6s
+tori n1000/ceB_lam1.0_s1000_m2.0_from-1_approx_orc_k25_d8 seed7: probe_last=99.0 knn=99.3 head=50.0 ricci_coef=None train 61s
+mnist17 n32/ceRS_lam0.1_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed7: probe_last=96.9 knn=97.1 head=97.00000286102295 ricci_coef=None train 7s
+mnist17 n32/ceB_lam0.1_s1000_m2.0_from-1_approx_orc_k25_d8 seed7: probe_last=95.2 knn=95.3 head=95.39999961853027 ricci_coef=None train 8s
+exists results/ricci_training_lc/mnist17/n64/ce_d8/seed7.json
+mnist17 n32/ceRS_lam1.0_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed7: probe_last=96.0 knn=96.0 head=95.89999914169312 ricci_coef=None train 7s
+mnist17 n32/ceB_lam1.0_s1000_m2.0_from-1_approx_orc_k25_d8 seed7: probe_last=97.0 knn=97.3 head=97.60000109672546 ricci_coef=None train 6s
+mnist17 n64/ceRS_lam0.1_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed7: probe_last=96.1 knn=96.5 head=96.10000252723694 ricci_coef=None train 7s
+mnist17 n64/ceB_lam0.1_s1000_m2.0_from-1_approx_orc_k25_d8 seed7: probe_last=93.2 knn=94.8 head=94.40000057220459 ricci_coef=None train 7s
+exists results/ricci_training_lc/mnist17/n128/ce_d8/seed7.json
+mnist17 n64/ceRS_lam1.0_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed7: probe_last=96.1 knn=96.6 head=96.8999981880188 ricci_coef=None train 7s
+mnist17 n64/ceB_lam1.0_s1000_m2.0_from-1_approx_orc_k25_d8 seed7: probe_last=95.7 knn=96.4 head=96.29999995231628 ricci_coef=None train 8s
+exists results/ricci_training_lc/mnist17/n256/ce_d8/seed7.json
+mnist17 n128/ceRS_lam0.1_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed7: probe_last=98.4 knn=98.4 head=98.4000027179718 ricci_coef=None train 10s
+mnist17 n128/ceRS_lam1.0_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed7: probe_last=98.3 knn=98.6 head=98.60000014305115 ricci_coef=None train 10s
+mnist17 n128/ceB_lam0.1_s1000_m2.0_from-1_approx_orc_k25_d8 seed7: probe_last=97.4 knn=97.5 head=97.39999771118164 ricci_coef=None train 12s
+mnist17 n128/ceB_lam1.0_s1000_m2.0_from-1_approx_orc_k25_d8 seed7: probe_last=98.3 knn=97.8 head=98.1000006198883 ricci_coef=None train 13s
+exists results/ricci_training_lc/mnist17/n1024/ce_d8/seed7.json
+mnist17 n256/ceRS_lam0.1_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed7: probe_last=94.0 knn=93.9 head=94.19999718666077 ricci_coef=None train 17s
+mnist17 n256/ceB_lam0.1_s1000_m2.0_from-1_approx_orc_k25_d8 seed7: probe_last=97.2 knn=97.6 head=97.60000109672546 ricci_coef=None train 20s
+mnist17 n256/ceRS_lam1.0_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed7: probe_last=96.0 knn=95.9 head=75.09999871253967 ricci_coef=None train 18s
+mnist17 n256/ceB_lam1.0_s1000_m2.0_from-1_approx_orc_k25_d8 seed7: probe_last=98.3 knn=98.5 head=98.50000143051147 ricci_coef=None train 22s
+exists results/ricci_training_lc/circles/n16/ce_d8/seed8.json
+circles n16/ceRS_lam0.1_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed8: probe_last=69.7 knn=68.4 head=70.39999961853027 ricci_coef=None train 12s
+mnist17 n1024/ceRS_lam0.1_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed7: probe_last=98.2 knn=98.2 head=98.19999933242798 ricci_coef=None train 52s
+circles n16/ceB_lam0.1_s1000_m2.0_from-1_approx_orc_k25_d8 seed8: probe_last=88.0 knn=88.4 head=88.30000162124634 ricci_coef=None train 11s
+mnist17 n1024/ceRS_lam1.0_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed7: probe_last=98.4 knn=98.6 head=51.20000243186951 ricci_coef=None train 53s
+circles n16/ceRS_lam1.0_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed8: probe_last=66.9 knn=61.4 head=62.00000047683716 ricci_coef=None train 8s
+mnist17 n1024/ceB_lam0.1_s1000_m2.0_from-1_approx_orc_k25_d8 seed7: probe_last=99.0 knn=98.8 head=98.90000224113464 ricci_coef=None train 64s
+exists results/ricci_training_lc/circles/n32/ce_d8/seed8.json
+circles n16/ceB_lam1.0_s1000_m2.0_from-1_approx_orc_k25_d8 seed8: probe_last=94.5 knn=96.1 head=95.59999704360962 ricci_coef=None train 7s
+mnist17 n1024/ceB_lam1.0_s1000_m2.0_from-1_approx_orc_k25_d8 seed7: probe_last=98.6 knn=98.6 head=50.0 ricci_coef=None train 63s
+circles n32/ceRS_lam0.1_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed8: probe_last=56.8 knn=64.7 head=56.80000185966492 ricci_coef=None train 6s
+circles n32/ceB_lam0.1_s1000_m2.0_from-1_approx_orc_k25_d8 seed8: probe_last=94.1 knn=94.1 head=94.0999984741211 ricci_coef=None train 6s
+exists results/ricci_training_lc/circles/n64/ce_d8/seed8.json
+circles n32/ceRS_lam1.0_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed8: probe_last=63.1 knn=68.5 head=51.39999985694885 ricci_coef=None train 6s
+circles n32/ceB_lam1.0_s1000_m2.0_from-1_approx_orc_k25_d8 seed8: probe_last=97.6 knn=97.9 head=97.89999723434448 ricci_coef=None train 6s
+exists results/ricci_training_lc/circles/n128/ce_d8/seed8.json
+circles n64/ceRS_lam0.1_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed8: probe_last=98.6 knn=98.1 head=99.09999966621399 ricci_coef=None train 6s
+circles n64/ceB_lam0.1_s1000_m2.0_from-1_approx_orc_k25_d8 seed8: probe_last=99.1 knn=99.4 head=99.40000176429749 ricci_coef=None train 7s
+circles n64/ceRS_lam1.0_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed8: probe_last=79.7 knn=74.1 head=49.300000071525574 ricci_coef=None train 6s
+circles n64/ceB_lam1.0_s1000_m2.0_from-1_approx_orc_k25_d8 seed8: probe_last=99.3 knn=99.3 head=99.40000176429749 ricci_coef=None train 7s
+exists results/ricci_training_lc/circles/n256/ce_d8/seed8.json
+circles n128/ceRS_lam0.1_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed8: probe_last=74.0 knn=91.0 head=62.199997901916504 ricci_coef=None train 10s
+circles n128/ceB_lam0.1_s1000_m2.0_from-1_approx_orc_k25_d8 seed8: probe_last=99.7 knn=99.9 head=99.6999979019165 ricci_coef=None train 10s
+circles n128/ceRS_lam1.0_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed8: probe_last=74.6 knn=96.8 head=60.9000027179718 ricci_coef=None train 9s
+circles n128/ceB_lam1.0_s1000_m2.0_from-1_approx_orc_k25_d8 seed8: probe_last=99.9 knn=99.9 head=100.0 ricci_coef=None train 11s
+exists results/ricci_training_lc/circles/n1000/ce_d8/seed8.json
+circles n256/ceRS_lam0.1_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed8: probe_last=84.4 knn=97.4 head=64.60000276565552 ricci_coef=None train 17s
+circles n256/ceRS_lam1.0_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed8: probe_last=80.7 knn=96.7 head=67.59999990463257 ricci_coef=None train 17s
+circles n256/ceB_lam0.1_s1000_m2.0_from-1_approx_orc_k25_d8 seed8: probe_last=99.2 knn=99.2 head=99.19999837875366 ricci_coef=None train 20s
+circles n256/ceB_lam1.0_s1000_m2.0_from-1_approx_orc_k25_d8 seed8: probe_last=99.9 knn=99.9 head=99.90000128746033 ricci_coef=None train 21s
+exists results/ricci_training_lc/4circles/n16/ce_d8/seed8.json
+4circles n16/ceRS_lam0.1_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed8: probe_last=66.6 knn=61.2 head=66.50000214576721 ricci_coef=None train 11s
+circles n1000/ceRS_lam0.1_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed8: probe_last=72.6 knn=100.0 head=50.0 ricci_coef=None train 46s
+4circles n16/ceB_lam0.1_s1000_m2.0_from-1_approx_orc_k25_d8 seed8: probe_last=56.1 knn=17.1 head=55.80000281333923 ricci_coef=None train 11s
+4circles n16/ceRS_lam1.0_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed8: probe_last=30.7 knn=50.6 head=53.200000524520874 ricci_coef=None train 9s
+circles n1000/ceRS_lam1.0_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed8: probe_last=99.3 knn=100.0 head=50.0 ricci_coef=None train 48s
+circles n1000/ceB_lam0.1_s1000_m2.0_from-1_approx_orc_k25_d8 seed8: probe_last=99.9 knn=100.0 head=50.0 ricci_coef=None train 60s
+exists results/ricci_training_lc/4circles/n32/ce_d8/seed8.json
+4circles n16/ceB_lam1.0_s1000_m2.0_from-1_approx_orc_k25_d8 seed8: probe_last=59.1 knn=17.1 head=59.20000076293945 ricci_coef=None train 7s
+circles n1000/ceB_lam1.0_s1000_m2.0_from-1_approx_orc_k25_d8 seed8: probe_last=99.7 knn=99.8 head=50.0 ricci_coef=None train 58s
+4circles n32/ceRS_lam0.1_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed8: probe_last=70.6 knn=71.4 head=70.09999752044678 ricci_coef=None train 6s
+4circles n32/ceRS_lam1.0_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed8: probe_last=55.6 knn=67.8 head=47.79999852180481 ricci_coef=None train 6s
+exists results/ricci_training_lc/4circles/n64/ce_d8/seed8.json
+4circles n32/ceB_lam0.1_s1000_m2.0_from-1_approx_orc_k25_d8 seed8: probe_last=67.0 knn=68.8 head=43.799999356269836 ricci_coef=None train 8s
+4circles n32/ceB_lam1.0_s1000_m2.0_from-1_approx_orc_k25_d8 seed8: probe_last=50.9 knn=68.8 head=51.20000243186951 ricci_coef=None train 7s
+4circles n64/ceRS_lam0.1_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed8: probe_last=78.9 knn=76.6 head=77.89999842643738 ricci_coef=None train 7s
+exists results/ricci_training_lc/4circles/n128/ce_d8/seed8.json
+4circles n64/ceRS_lam1.0_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed8: probe_last=67.1 knn=73.7 head=55.09999990463257 ricci_coef=None train 6s
+4circles n64/ceB_lam0.1_s1000_m2.0_from-1_approx_orc_k25_d8 seed8: probe_last=66.2 knn=63.1 head=21.699999272823334 ricci_coef=None train 8s
+4circles n64/ceB_lam1.0_s1000_m2.0_from-1_approx_orc_k25_d8 seed8: probe_last=61.3 knn=64.6 head=51.20000243186951 ricci_coef=None train 8s
+exists results/ricci_training_lc/4circles/n256/ce_d8/seed8.json
+4circles n128/ceRS_lam0.1_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed8: probe_last=59.4 knn=68.6 head=58.399999141693115 ricci_coef=None train 10s
+4circles n128/ceRS_lam1.0_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed8: probe_last=71.0 knn=79.8 head=32.100000977516174 ricci_coef=None train 10s
+4circles n128/ceB_lam0.1_s1000_m2.0_from-1_approx_orc_k25_d8 seed8: probe_last=62.3 knn=86.9 head=85.29999852180481 ricci_coef=None train 13s
+4circles n128/ceB_lam1.0_s1000_m2.0_from-1_approx_orc_k25_d8 seed8: probe_last=92.3 knn=91.7 head=37.700000405311584 ricci_coef=None train 13s
+exists results/ricci_training_lc/4circles/n1000/ce_d8/seed8.json
+4circles n256/ceRS_lam0.1_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed8: probe_last=64.1 knn=84.9 head=56.69999718666077 ricci_coef=None train 17s
+4circles n256/ceB_lam0.1_s1000_m2.0_from-1_approx_orc_k25_d8 seed8: probe_last=93.4 knn=94.1 head=82.89999961853027 ricci_coef=None train 21s
+4circles n256/ceRS_lam1.0_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed8: probe_last=50.4 knn=86.8 head=43.39999854564667 ricci_coef=None train 18s
+4circles n256/ceB_lam1.0_s1000_m2.0_from-1_approx_orc_k25_d8 seed8: probe_last=85.9 knn=94.5 head=82.89999961853027 ricci_coef=None train 23s
+exists results/ricci_training_lc/cylinders/n16/ce_d8/seed8.json
+cylinders n16/ceRS_lam0.1_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed8: probe_last=56.5 knn=56.3 head=56.90000057220459 ricci_coef=None train 11s
+4circles n1000/ceRS_lam0.1_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed8: probe_last=82.4 knn=92.6 head=82.89999961853027 ricci_coef=None train 48s
+4circles n1000/ceRS_lam1.0_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed8: probe_last=84.5 knn=95.2 head=82.89999961853027 ricci_coef=None train 48s
+cylinders n16/ceB_lam0.1_s1000_m2.0_from-1_approx_orc_k25_d8 seed8: probe_last=63.5 knn=63.6 head=63.099998235702515 ricci_coef=None train 9s
+cylinders n16/ceRS_lam1.0_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed8: probe_last=57.5 knn=57.1 head=57.59999752044678 ricci_coef=None train 8s
+exists results/ricci_training_lc/cylinders/n32/ce_d8/seed8.json
+4circles n1000/ceB_lam0.1_s1000_m2.0_from-1_approx_orc_k25_d8 seed8: probe_last=87.3 knn=96.6 head=82.89999961853027 ricci_coef=None train 64s
+cylinders n32/ceRS_lam0.1_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed8: probe_last=83.8 knn=83.8 head=83.79999995231628 ricci_coef=None train 6s
+cylinders n16/ceB_lam1.0_s1000_m2.0_from-1_approx_orc_k25_d8 seed8: probe_last=57.1 knn=55.1 head=56.69999718666077 ricci_coef=None train 7s
+4circles n1000/ceB_lam1.0_s1000_m2.0_from-1_approx_orc_k25_d8 seed8: probe_last=86.4 knn=96.3 head=82.89999961853027 ricci_coef=None train 60s
+exists results/ricci_training_lc/cylinders/n64/ce_d8/seed8.json
+cylinders n32/ceRS_lam1.0_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed8: probe_last=62.6 knn=58.0 head=48.39999973773956 ricci_coef=None train 5s
+cylinders n32/ceB_lam0.1_s1000_m2.0_from-1_approx_orc_k25_d8 seed8: probe_last=77.2 knn=77.1 head=76.8999993801117 ricci_coef=None train 6s
+cylinders n32/ceB_lam1.0_s1000_m2.0_from-1_approx_orc_k25_d8 seed8: probe_last=42.6 knn=59.2 head=42.69999861717224 ricci_coef=None train 6s
+cylinders n64/ceRS_lam0.1_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed8: probe_last=87.5 knn=87.4 head=87.09999918937683 ricci_coef=None train 6s
+cylinders n64/ceRS_lam1.0_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed8: probe_last=59.7 knn=63.2 head=54.500001668930054 ricci_coef=None train 6s
+exists results/ricci_training_lc/cylinders/n128/ce_d8/seed8.json
+cylinders n64/ceB_lam0.1_s1000_m2.0_from-1_approx_orc_k25_d8 seed8: probe_last=85.0 knn=85.3 head=85.19999980926514 ricci_coef=None train 7s
+cylinders n64/ceB_lam1.0_s1000_m2.0_from-1_approx_orc_k25_d8 seed8: probe_last=66.3 knn=71.4 head=56.09999895095825 ricci_coef=None train 8s
+exists results/ricci_training_lc/cylinders/n256/ce_d8/seed8.json
+cylinders n128/ceRS_lam0.1_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed8: probe_last=73.9 knn=74.1 head=70.80000042915344 ricci_coef=None train 10s
+cylinders n128/ceRS_lam1.0_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed8: probe_last=60.7 knn=68.6 head=52.399998903274536 ricci_coef=None train 10s
+cylinders n128/ceB_lam0.1_s1000_m2.0_from-1_approx_orc_k25_d8 seed8: probe_last=62.9 knn=72.2 head=61.799997091293335 ricci_coef=None train 12s
+cylinders n128/ceB_lam1.0_s1000_m2.0_from-1_approx_orc_k25_d8 seed8: probe_last=47.1 knn=67.9 head=46.99999988079071 ricci_coef=None train 12s
+exists results/ricci_training_lc/cylinders/n1000/ce_d8/seed8.json
+cylinders n256/ceRS_lam0.1_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed8: probe_last=95.7 knn=95.8 head=95.80000042915344 ricci_coef=None train 16s
+cylinders n256/ceB_lam0.1_s1000_m2.0_from-1_approx_orc_k25_d8 seed8: probe_last=93.6 knn=93.7 head=93.69999766349792 ricci_coef=None train 20s
+cylinders n256/ceRS_lam1.0_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed8: probe_last=65.1 knn=84.2 head=47.90000021457672 ricci_coef=None train 17s
+cylinders n256/ceB_lam1.0_s1000_m2.0_from-1_approx_orc_k25_d8 seed8: probe_last=93.3 knn=93.5 head=93.90000104904175 ricci_coef=None train 23s
+exists results/ricci_training_lc/tori/n16/ce_d8/seed8.json
+tori n16/ceRS_lam0.1_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed8: probe_last=73.2 knn=71.8 head=72.69999980926514 ricci_coef=None train 11s
+cylinders n1000/ceRS_lam0.1_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed8: probe_last=91.0 knn=92.7 head=52.20000147819519 ricci_coef=None train 47s
+cylinders n1000/ceRS_lam1.0_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed8: probe_last=94.6 knn=97.2 head=50.0 ricci_coef=None train 49s
+tori n16/ceRS_lam1.0_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed8: probe_last=67.9 knn=68.2 head=68.4000015258789 ricci_coef=None train 8s
+tori n16/ceB_lam0.1_s1000_m2.0_from-1_approx_orc_k25_d8 seed8: probe_last=77.8 knn=77.1 head=77.20000147819519 ricci_coef=None train 10s
+cylinders n1000/ceB_lam0.1_s1000_m2.0_from-1_approx_orc_k25_d8 seed8: probe_last=97.7 knn=97.7 head=97.89999723434448 ricci_coef=None train 61s
+exists results/ricci_training_lc/tori/n32/ce_d8/seed8.json
+tori n16/ceB_lam1.0_s1000_m2.0_from-1_approx_orc_k25_d8 seed8: probe_last=79.0 knn=79.6 head=79.40000295639038 ricci_coef=None train 6s
+cylinders n1000/ceB_lam1.0_s1000_m2.0_from-1_approx_orc_k25_d8 seed8: probe_last=97.2 knn=97.6 head=50.0 ricci_coef=None train 58s
+tori n32/ceRS_lam0.1_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed8: probe_last=85.5 knn=86.8 head=86.59999966621399 ricci_coef=None train 6s
+tori n32/ceB_lam0.1_s1000_m2.0_from-1_approx_orc_k25_d8 seed8: probe_last=90.6 knn=90.6 head=91.10000133514404 ricci_coef=None train 7s
+tori n32/ceRS_lam1.0_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed8: probe_last=86.7 knn=88.2 head=87.30000257492065 ricci_coef=None train 5s
+exists results/ricci_training_lc/tori/n64/ce_d8/seed8.json
+tori n32/ceB_lam1.0_s1000_m2.0_from-1_approx_orc_k25_d8 seed8: probe_last=90.4 knn=90.3 head=90.39999842643738 ricci_coef=None train 6s
+tori n64/ceRS_lam0.1_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed8: probe_last=92.0 knn=92.1 head=92.29999780654907 ricci_coef=None train 6s
+exists results/ricci_training_lc/tori/n128/ce_d8/seed8.json
+tori n64/ceB_lam0.1_s1000_m2.0_from-1_approx_orc_k25_d8 seed8: probe_last=92.1 knn=91.9 head=92.00000166893005 ricci_coef=None train 7s
+tori n64/ceRS_lam1.0_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed8: probe_last=92.2 knn=92.0 head=92.1999990940094 ricci_coef=None train 7s
+tori n64/ceB_lam1.0_s1000_m2.0_from-1_approx_orc_k25_d8 seed8: probe_last=91.8 knn=92.0 head=91.90000295639038 ricci_coef=None train 8s
+exists results/ricci_training_lc/tori/n256/ce_d8/seed8.json
+tori n128/ceRS_lam0.1_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed8: probe_last=95.2 knn=95.1 head=95.20000219345093 ricci_coef=None train 10s
+tori n128/ceRS_lam1.0_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed8: probe_last=98.8 knn=98.8 head=98.7999975681305 ricci_coef=None train 10s
+tori n128/ceB_lam0.1_s1000_m2.0_from-1_approx_orc_k25_d8 seed8: probe_last=98.9 knn=98.9 head=98.90000224113464 ricci_coef=None train 12s
+tori n128/ceB_lam1.0_s1000_m2.0_from-1_approx_orc_k25_d8 seed8: probe_last=99.0 knn=99.0 head=99.00000095367432 ricci_coef=None train 12s
+exists results/ricci_training_lc/tori/n1000/ce_d8/seed8.json
+tori n256/ceRS_lam0.1_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed8: probe_last=98.5 knn=98.3 head=98.29999804496765 ricci_coef=None train 16s
+tori n256/ceB_lam0.1_s1000_m2.0_from-1_approx_orc_k25_d8 seed8: probe_last=98.4 knn=98.4 head=98.4000027179718 ricci_coef=None train 20s
+tori n256/ceRS_lam1.0_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed8: probe_last=98.8 knn=98.5 head=98.50000143051147 ricci_coef=None train 18s
+tori n256/ceB_lam1.0_s1000_m2.0_from-1_approx_orc_k25_d8 seed8: probe_last=98.6 knn=98.7 head=98.60000014305115 ricci_coef=None train 22s
+exists results/ricci_training_lc/mnist17/n16/ce_d8/seed8.json
+mnist17 n16/ceRS_lam0.1_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed8: probe_last=93.1 knn=93.4 head=93.09999942779541 ricci_coef=None train 12s
+tori n1000/ceRS_lam0.1_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed8: probe_last=99.3 knn=99.3 head=99.19999837875366 ricci_coef=None train 49s
+tori n1000/ceRS_lam1.0_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed8: probe_last=99.3 knn=99.3 head=99.29999709129333 ricci_coef=None train 50s
+mnist17 n16/ceB_lam0.1_s1000_m2.0_from-1_approx_orc_k25_d8 seed8: probe_last=93.8 knn=94.0 head=94.0999984741211 ricci_coef=None train 10s
+tori n1000/ceB_lam0.1_s1000_m2.0_from-1_approx_orc_k25_d8 seed8: probe_last=99.1 knn=99.1 head=99.09999966621399 ricci_coef=None train 61s
+mnist17 n16/ceRS_lam1.0_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed8: probe_last=94.5 knn=94.3 head=92.59999990463257 ricci_coef=None train 9s
+exists results/ricci_training_lc/mnist17/n32/ce_d8/seed8.json
+tori n1000/ceB_lam1.0_s1000_m2.0_from-1_approx_orc_k25_d8 seed8: probe_last=99.0 knn=99.1 head=99.19999837875366 ricci_coef=None train 59s
+mnist17 n32/ceRS_lam0.1_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed8: probe_last=95.3 knn=95.7 head=95.70000171661377 ricci_coef=None train 6s
+mnist17 n16/ceB_lam1.0_s1000_m2.0_from-1_approx_orc_k25_d8 seed8: probe_last=91.2 knn=90.5 head=88.30000162124634 ricci_coef=None train 6s
+mnist17 n32/ceB_lam0.1_s1000_m2.0_from-1_approx_orc_k25_d8 seed8: probe_last=96.9 knn=96.9 head=96.8999981880188 ricci_coef=None train 6s
+exists results/ricci_training_lc/mnist17/n64/ce_d8/seed8.json
+mnist17 n32/ceRS_lam1.0_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed8: probe_last=95.4 knn=94.8 head=94.0999984741211 ricci_coef=None train 6s
+mnist17 n32/ceB_lam1.0_s1000_m2.0_from-1_approx_orc_k25_d8 seed8: probe_last=91.3 knn=91.2 head=81.80000185966492 ricci_coef=None train 6s
+mnist17 n64/ceRS_lam0.1_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed8: probe_last=96.5 knn=96.9 head=96.79999947547913 ricci_coef=None train 6s
+mnist17 n64/ceB_lam0.1_s1000_m2.0_from-1_approx_orc_k25_d8 seed8: probe_last=97.9 knn=98.0 head=97.89999723434448 ricci_coef=None train 7s
+exists results/ricci_training_lc/mnist17/n128/ce_d8/seed8.json
+mnist17 n64/ceRS_lam1.0_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed8: probe_last=97.4 knn=97.8 head=97.60000109672546 ricci_coef=None train 6s
+mnist17 n64/ceB_lam1.0_s1000_m2.0_from-1_approx_orc_k25_d8 seed8: probe_last=97.6 knn=98.0 head=96.8999981880188 ricci_coef=None train 7s
+exists results/ricci_training_lc/mnist17/n256/ce_d8/seed8.json
+mnist17 n128/ceRS_lam0.1_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed8: probe_last=98.0 knn=98.1 head=98.1000006198883 ricci_coef=None train 10s
+mnist17 n128/ceB_lam0.1_s1000_m2.0_from-1_approx_orc_k25_d8 seed8: probe_last=98.0 knn=98.0 head=98.00000190734863 ricci_coef=None train 11s
+mnist17 n128/ceRS_lam1.0_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed8: probe_last=97.9 knn=97.6 head=97.89999723434448 ricci_coef=None train 10s
+mnist17 n128/ceB_lam1.0_s1000_m2.0_from-1_approx_orc_k25_d8 seed8: probe_last=97.7 knn=97.9 head=63.70000243186951 ricci_coef=None train 11s
+exists results/ricci_training_lc/mnist17/n1024/ce_d8/seed8.json
+mnist17 n256/ceRS_lam0.1_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed8: probe_last=97.5 knn=97.4 head=97.50000238418579 ricci_coef=None train 16s
+mnist17 n256/ceRS_lam1.0_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed8: probe_last=98.9 knn=98.5 head=98.90000224113464 ricci_coef=None train 17s
+mnist17 n256/ceB_lam0.1_s1000_m2.0_from-1_approx_orc_k25_d8 seed8: probe_last=98.8 knn=98.8 head=98.7999975681305 ricci_coef=None train 21s
+mnist17 n256/ceB_lam1.0_s1000_m2.0_from-1_approx_orc_k25_d8 seed8: probe_last=98.0 knn=97.9 head=84.10000205039978 ricci_coef=None train 22s
+exists results/ricci_training_lc/circles/n16/ce_d8/seed9.json
+circles n16/ceRS_lam0.1_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed9: probe_last=68.5 knn=67.2 head=68.99999976158142 ricci_coef=None train 12s
+mnist17 n1024/ceRS_lam0.1_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed8: probe_last=99.1 knn=99.1 head=99.09999966621399 ricci_coef=None train 50s
+circles n16/ceB_lam0.1_s1000_m2.0_from-1_approx_orc_k25_d8 seed9: probe_last=76.7 knn=77.3 head=75.19999742507935 ricci_coef=None train 10s
+circles n16/ceRS_lam1.0_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed9: probe_last=58.3 knn=61.0 head=57.999998331069946 ricci_coef=None train 9s
+mnist17 n1024/ceRS_lam1.0_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed8: probe_last=97.8 knn=88.4 head=50.0 ricci_coef=None train 54s
+mnist17 n1024/ceB_lam0.1_s1000_m2.0_from-1_approx_orc_k25_d8 seed8: probe_last=99.0 knn=99.0 head=98.90000224113464 ricci_coef=None train 65s
+exists results/ricci_training_lc/circles/n32/ce_d8/seed9.json
+circles n16/ceB_lam1.0_s1000_m2.0_from-1_approx_orc_k25_d8 seed9: probe_last=80.9 knn=82.1 head=77.39999890327454 ricci_coef=None train 8s
+mnist17 n1024/ceB_lam1.0_s1000_m2.0_from-1_approx_orc_k25_d8 seed8: probe_last=99.0 knn=99.1 head=50.0 ricci_coef=None train 65s
+circles n32/ceRS_lam0.1_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed9: probe_last=91.3 knn=91.0 head=91.10000133514404 ricci_coef=None train 7s
+exists results/ricci_training_lc/circles/n64/ce_d8/seed9.json
+circles n32/ceB_lam0.1_s1000_m2.0_from-1_approx_orc_k25_d8 seed9: probe_last=95.8 knn=96.1 head=94.59999799728394 ricci_coef=None train 7s
+circles n32/ceRS_lam1.0_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed9: probe_last=81.4 knn=81.3 head=49.2000013589859 ricci_coef=None train 7s
+circles n32/ceB_lam1.0_s1000_m2.0_from-1_approx_orc_k25_d8 seed9: probe_last=95.2 knn=95.3 head=94.59999799728394 ricci_coef=None train 6s
+circles n64/ceRS_lam0.1_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed9: probe_last=87.2 knn=88.1 head=64.20000195503235 ricci_coef=None train 6s
+exists results/ricci_training_lc/circles/n128/ce_d8/seed9.json
+circles n64/ceRS_lam1.0_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed9: probe_last=85.9 knn=86.9 head=49.300000071525574 ricci_coef=None train 7s
+circles n64/ceB_lam0.1_s1000_m2.0_from-1_approx_orc_k25_d8 seed9: probe_last=99.2 knn=99.1 head=98.90000224113464 ricci_coef=None train 7s
+circles n64/ceB_lam1.0_s1000_m2.0_from-1_approx_orc_k25_d8 seed9: probe_last=99.7 knn=99.7 head=77.39999890327454 ricci_coef=None train 8s
+exists results/ricci_training_lc/circles/n256/ce_d8/seed9.json
+circles n128/ceRS_lam0.1_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed9: probe_last=92.8 knn=98.9 head=76.80000066757202 ricci_coef=None train 10s
+circles n128/ceB_lam0.1_s1000_m2.0_from-1_approx_orc_k25_d8 seed9: probe_last=99.5 knn=99.6 head=98.29999804496765 ricci_coef=None train 11s
+circles n128/ceRS_lam1.0_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed9: probe_last=97.1 knn=98.5 head=93.99999976158142 ricci_coef=None train 10s
+circles n128/ceB_lam1.0_s1000_m2.0_from-1_approx_orc_k25_d8 seed9: probe_last=99.6 knn=99.6 head=99.00000095367432 ricci_coef=None train 12s
+exists results/ricci_training_lc/circles/n1000/ce_d8/seed9.json
+circles n256/ceRS_lam0.1_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed9: probe_last=98.7 knn=99.0 head=93.90000104904175 ricci_coef=None train 16s
+circles n256/ceB_lam0.1_s1000_m2.0_from-1_approx_orc_k25_d8 seed9: probe_last=99.7 knn=99.6 head=99.50000047683716 ricci_coef=None train 20s
+circles n256/ceRS_lam1.0_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed9: probe_last=99.8 knn=99.6 head=74.40000176429749 ricci_coef=None train 18s
+circles n256/ceB_lam1.0_s1000_m2.0_from-1_approx_orc_k25_d8 seed9: probe_last=99.9 knn=99.8 head=97.00000286102295 ricci_coef=None train 22s
+exists results/ricci_training_lc/4circles/n16/ce_d8/seed9.json
+4circles n16/ceRS_lam0.1_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed9: probe_last=84.2 knn=78.9 head=82.89999961853027 ricci_coef=None train 11s
+circles n1000/ceRS_lam0.1_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed9: probe_last=99.5 knn=99.7 head=50.0 ricci_coef=None train 47s
+4circles n16/ceB_lam0.1_s1000_m2.0_from-1_approx_orc_k25_d8 seed9: probe_last=48.3 knn=20.4 head=48.500001430511475 ricci_coef=None train 11s
+4circles n16/ceRS_lam1.0_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed9: probe_last=55.8 knn=22.7 head=47.90000021457672 ricci_coef=None train 9s
+circles n1000/ceRS_lam1.0_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed9: probe_last=99.4 knn=99.8 head=50.0 ricci_coef=None train 49s
+circles n1000/ceB_lam0.1_s1000_m2.0_from-1_approx_orc_k25_d8 seed9: probe_last=99.7 knn=99.5 head=50.0 ricci_coef=None train 62s
+exists results/ricci_training_lc/4circles/n32/ce_d8/seed9.json
+4circles n16/ceB_lam1.0_s1000_m2.0_from-1_approx_orc_k25_d8 seed9: probe_last=49.1 knn=20.3 head=48.69999885559082 ricci_coef=None train 6s
+4circles n32/ceRS_lam0.1_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed9: probe_last=59.4 knn=67.4 head=62.699997425079346 ricci_coef=None train 6s
+circles n1000/ceB_lam1.0_s1000_m2.0_from-1_approx_orc_k25_d8 seed9: probe_last=99.5 knn=99.5 head=50.0 ricci_coef=None train 60s
+4circles n32/ceB_lam0.1_s1000_m2.0_from-1_approx_orc_k25_d8 seed9: probe_last=78.0 knn=79.0 head=76.80000066757202 ricci_coef=None train 7s
+exists results/ricci_training_lc/4circles/n64/ce_d8/seed9.json
+4circles n32/ceRS_lam1.0_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed9: probe_last=58.6 knn=75.8 head=52.49999761581421 ricci_coef=None train 6s
+4circles n32/ceB_lam1.0_s1000_m2.0_from-1_approx_orc_k25_d8 seed9: probe_last=59.9 knn=71.9 head=64.3999993801117 ricci_coef=None train 6s
+4circles n64/ceRS_lam0.1_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed9: probe_last=60.7 knn=61.1 head=54.00000214576721 ricci_coef=None train 6s
+4circles n64/ceRS_lam1.0_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed9: probe_last=60.9 knn=71.6 head=50.49999952316284 ricci_coef=None train 6s
+exists results/ricci_training_lc/4circles/n128/ce_d8/seed9.json
+4circles n64/ceB_lam0.1_s1000_m2.0_from-1_approx_orc_k25_d8 seed9: probe_last=71.1 knn=67.4 head=54.19999957084656 ricci_coef=None train 8s
+4circles n64/ceB_lam1.0_s1000_m2.0_from-1_approx_orc_k25_d8 seed9: probe_last=53.0 knn=69.3 head=51.70000195503235 ricci_coef=None train 8s
+exists results/ricci_training_lc/4circles/n256/ce_d8/seed9.json
+4circles n128/ceRS_lam0.1_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed9: probe_last=61.7 knn=76.6 head=50.300002098083496 ricci_coef=None train 10s
+4circles n128/ceRS_lam1.0_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed9: probe_last=56.3 knn=77.5 head=55.299997329711914 ricci_coef=None train 9s
+4circles n128/ceB_lam0.1_s1000_m2.0_from-1_approx_orc_k25_d8 seed9: probe_last=89.4 knn=88.9 head=89.20000195503235 ricci_coef=None train 13s
+4circles n128/ceB_lam1.0_s1000_m2.0_from-1_approx_orc_k25_d8 seed9: probe_last=48.0 knn=83.0 head=61.500000953674316 ricci_coef=None train 12s
+exists results/ricci_training_lc/4circles/n1000/ce_d8/seed9.json
+4circles n256/ceRS_lam0.1_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed9: probe_last=70.3 knn=86.6 head=70.3000009059906 ricci_coef=None train 16s
+4circles n256/ceRS_lam1.0_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed9: probe_last=70.2 knn=82.4 head=60.100001096725464 ricci_coef=None train 18s
+4circles n256/ceB_lam0.1_s1000_m2.0_from-1_approx_orc_k25_d8 seed9: probe_last=84.8 knn=89.9 head=87.8000020980835 ricci_coef=None train 22s
+4circles n256/ceB_lam1.0_s1000_m2.0_from-1_approx_orc_k25_d8 seed9: probe_last=67.1 knn=92.1 head=40.20000100135803 ricci_coef=None train 23s
+exists results/ricci_training_lc/cylinders/n16/ce_d8/seed9.json
+cylinders n16/ceRS_lam0.1_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed9: probe_last=59.8 knn=60.0 head=59.89999771118164 ricci_coef=None train 11s
+4circles n1000/ceRS_lam0.1_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed9: probe_last=80.3 knn=94.2 head=84.60000157356262 ricci_coef=None train 46s
+cylinders n16/ceRS_lam1.0_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed9: probe_last=53.9 knn=54.1 head=55.000001192092896 ricci_coef=None train 8s
+cylinders n16/ceB_lam0.1_s1000_m2.0_from-1_approx_orc_k25_d8 seed9: probe_last=62.9 knn=63.3 head=63.200002908706665 ricci_coef=None train 10s
+4circles n1000/ceRS_lam1.0_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed9: probe_last=83.7 knn=94.4 head=84.60000157356262 ricci_coef=None train 48s
+exists results/ricci_training_lc/cylinders/n32/ce_d8/seed9.json
+4circles n1000/ceB_lam0.1_s1000_m2.0_from-1_approx_orc_k25_d8 seed9: probe_last=86.7 knn=95.4 head=84.60000157356262 ricci_coef=None train 65s
+cylinders n16/ceB_lam1.0_s1000_m2.0_from-1_approx_orc_k25_d8 seed9: probe_last=62.2 knn=61.5 head=62.5 ricci_coef=None train 7s
+cylinders n32/ceRS_lam0.1_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed9: probe_last=64.5 knn=64.5 head=64.89999890327454 ricci_coef=None train 6s
+4circles n1000/ceB_lam1.0_s1000_m2.0_from-1_approx_orc_k25_d8 seed9: probe_last=95.6 knn=95.5 head=84.60000157356262 ricci_coef=None train 62s
+exists results/ricci_training_lc/cylinders/n64/ce_d8/seed9.json
+cylinders n32/ceRS_lam1.0_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed9: probe_last=55.8 knn=55.8 head=55.299997329711914 ricci_coef=None train 6s
+cylinders n32/ceB_lam0.1_s1000_m2.0_from-1_approx_orc_k25_d8 seed9: probe_last=68.8 knn=68.0 head=68.4000015258789 ricci_coef=None train 7s
+cylinders n32/ceB_lam1.0_s1000_m2.0_from-1_approx_orc_k25_d8 seed9: probe_last=66.4 knn=66.9 head=64.99999761581421 ricci_coef=None train 7s
+cylinders n64/ceRS_lam0.1_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed9: probe_last=81.4 knn=81.3 head=81.30000233650208 ricci_coef=None train 7s
+exists results/ricci_training_lc/cylinders/n128/ce_d8/seed9.json
+cylinders n64/ceRS_lam1.0_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed9: probe_last=67.6 knn=66.0 head=48.500001430511475 ricci_coef=None train 6s
+cylinders n64/ceB_lam0.1_s1000_m2.0_from-1_approx_orc_k25_d8 seed9: probe_last=80.5 knn=79.3 head=79.29999828338623 ricci_coef=None train 8s
+cylinders n64/ceB_lam1.0_s1000_m2.0_from-1_approx_orc_k25_d8 seed9: probe_last=49.5 knn=68.5 head=49.300000071525574 ricci_coef=None train 8s
+exists results/ricci_training_lc/cylinders/n256/ce_d8/seed9.json
+cylinders n128/ceRS_lam0.1_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed9: probe_last=74.3 knn=76.3 head=58.20000171661377 ricci_coef=None train 10s
+cylinders n128/ceRS_lam1.0_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed9: probe_last=65.3 knn=75.7 head=56.599998474121094 ricci_coef=None train 10s
+cylinders n128/ceB_lam0.1_s1000_m2.0_from-1_approx_orc_k25_d8 seed9: probe_last=89.6 knn=89.6 head=89.70000147819519 ricci_coef=None train 12s
+cylinders n128/ceB_lam1.0_s1000_m2.0_from-1_approx_orc_k25_d8 seed9: probe_last=91.0 knn=90.6 head=89.3999993801117 ricci_coef=None train 12s
+exists results/ricci_training_lc/cylinders/n1000/ce_d8/seed9.json
+cylinders n256/ceRS_lam0.1_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed9: probe_last=70.5 knn=84.1 head=62.90000081062317 ricci_coef=None train 16s
+cylinders n256/ceB_lam0.1_s1000_m2.0_from-1_approx_orc_k25_d8 seed9: probe_last=95.2 knn=95.3 head=95.20000219345093 ricci_coef=None train 20s
+cylinders n256/ceRS_lam1.0_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed9: probe_last=88.5 knn=88.8 head=68.69999766349792 ricci_coef=None train 17s
+cylinders n256/ceB_lam1.0_s1000_m2.0_from-1_approx_orc_k25_d8 seed9: probe_last=92.7 knn=93.3 head=84.89999771118164 ricci_coef=None train 22s
+exists results/ricci_training_lc/tori/n16/ce_d8/seed9.json
+tori n16/ceRS_lam0.1_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed9: probe_last=77.1 knn=77.4 head=77.20000147819519 ricci_coef=None train 11s
+cylinders n1000/ceRS_lam0.1_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed9: probe_last=68.5 knn=94.0 head=50.0 ricci_coef=None train 48s
+tori n16/ceB_lam0.1_s1000_m2.0_from-1_approx_orc_k25_d8 seed9: probe_last=75.2 knn=75.9 head=75.40000081062317 ricci_coef=None train 10s
+cylinders n1000/ceRS_lam1.0_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed9: probe_last=79.3 knn=96.1 head=50.0 ricci_coef=None train 49s
+tori n16/ceRS_lam1.0_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed9: probe_last=70.5 knn=70.9 head=70.3000009059906 ricci_coef=None train 9s
+cylinders n1000/ceB_lam0.1_s1000_m2.0_from-1_approx_orc_k25_d8 seed9: probe_last=97.1 knn=97.1 head=97.10000157356262 ricci_coef=None train 62s
+exists results/ricci_training_lc/tori/n32/ce_d8/seed9.json
+tori n16/ceB_lam1.0_s1000_m2.0_from-1_approx_orc_k25_d8 seed9: probe_last=75.0 knn=75.0 head=74.90000128746033 ricci_coef=None train 7s
+cylinders n1000/ceB_lam1.0_s1000_m2.0_from-1_approx_orc_k25_d8 seed9: probe_last=96.5 knn=96.7 head=50.0 ricci_coef=None train 61s
+tori n32/ceRS_lam0.1_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed9: probe_last=90.5 knn=90.8 head=90.2999997138977 ricci_coef=None train 6s
+tori n32/ceB_lam0.1_s1000_m2.0_from-1_approx_orc_k25_d8 seed9: probe_last=92.2 knn=91.9 head=92.40000247955322 ricci_coef=None train 7s
+tori n32/ceRS_lam1.0_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed9: probe_last=91.8 knn=91.7 head=91.69999957084656 ricci_coef=None train 5s
+exists results/ricci_training_lc/tori/n64/ce_d8/seed9.json
+tori n64/ceRS_lam0.1_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed9: probe_last=96.1 knn=96.1 head=96.10000252723694 ricci_coef=None train 6s
+tori n32/ceB_lam1.0_s1000_m2.0_from-1_approx_orc_k25_d8 seed9: probe_last=90.9 knn=91.1 head=91.10000133514404 ricci_coef=None train 7s
+tori n64/ceRS_lam1.0_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed9: probe_last=93.4 knn=93.7 head=93.59999895095825 ricci_coef=None train 6s
+tori n64/ceB_lam0.1_s1000_m2.0_from-1_approx_orc_k25_d8 seed9: probe_last=97.7 knn=97.8 head=97.69999980926514 ricci_coef=None train 7s
+exists results/ricci_training_lc/tori/n128/ce_d8/seed9.json
+tori n64/ceB_lam1.0_s1000_m2.0_from-1_approx_orc_k25_d8 seed9: probe_last=77.8 knn=87.2 head=77.49999761581421 ricci_coef=None train 8s
+exists results/ricci_training_lc/tori/n256/ce_d8/seed9.json
+tori n128/ceRS_lam0.1_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed9: probe_last=96.8 knn=96.8 head=96.79999947547913 ricci_coef=None train 9s
+tori n128/ceRS_lam1.0_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed9: probe_last=95.4 knn=95.3 head=95.20000219345093 ricci_coef=None train 9s
+tori n128/ceB_lam0.1_s1000_m2.0_from-1_approx_orc_k25_d8 seed9: probe_last=98.5 knn=98.6 head=98.60000014305115 ricci_coef=None train 11s
+tori n128/ceB_lam1.0_s1000_m2.0_from-1_approx_orc_k25_d8 seed9: probe_last=97.2 knn=97.2 head=97.69999980926514 ricci_coef=None train 11s
+exists results/ricci_training_lc/tori/n1000/ce_d8/seed9.json
+tori n256/ceRS_lam0.1_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed9: probe_last=98.2 knn=98.2 head=98.19999933242798 ricci_coef=None train 15s
+tori n256/ceB_lam0.1_s1000_m2.0_from-1_approx_orc_k25_d8 seed9: probe_last=98.7 knn=98.7 head=98.50000143051147 ricci_coef=None train 21s
+tori n256/ceRS_lam1.0_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed9: probe_last=98.1 knn=98.1 head=98.1000006198883 ricci_coef=None train 18s
+tori n256/ceB_lam1.0_s1000_m2.0_from-1_approx_orc_k25_d8 seed9: probe_last=95.6 knn=95.9 head=95.80000042915344 ricci_coef=None train 23s
+exists results/ricci_training_lc/mnist17/n16/ce_d8/seed9.json
+mnist17 n16/ceRS_lam0.1_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed9: probe_last=97.0 knn=96.5 head=96.8999981880188 ricci_coef=None train 11s
+tori n1000/ceRS_lam0.1_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed9: probe_last=99.5 knn=99.5 head=99.50000047683716 ricci_coef=None train 47s
+mnist17 n16/ceB_lam0.1_s1000_m2.0_from-1_approx_orc_k25_d8 seed9: probe_last=97.0 knn=96.9 head=97.2000002861023 ricci_coef=None train 10s
+mnist17 n16/ceRS_lam1.0_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed9: probe_last=97.3 knn=96.4 head=97.39999771118164 ricci_coef=None train 9s
+tori n1000/ceRS_lam1.0_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed9: probe_last=99.1 knn=99.1 head=99.09999966621399 ricci_coef=None train 49s
+tori n1000/ceB_lam0.1_s1000_m2.0_from-1_approx_orc_k25_d8 seed9: probe_last=99.7 knn=99.7 head=99.59999918937683 ricci_coef=None train 62s
+exists results/ricci_training_lc/mnist17/n32/ce_d8/seed9.json
+mnist17 n16/ceB_lam1.0_s1000_m2.0_from-1_approx_orc_k25_d8 seed9: probe_last=97.2 knn=97.1 head=97.2000002861023 ricci_coef=None train 7s
+mnist17 n32/ceRS_lam0.1_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed9: probe_last=96.9 knn=96.8 head=96.8999981880188 ricci_coef=None train 7s
+tori n1000/ceB_lam1.0_s1000_m2.0_from-1_approx_orc_k25_d8 seed9: probe_last=99.4 knn=99.6 head=50.0 ricci_coef=None train 62s
+mnist17 n32/ceB_lam0.1_s1000_m2.0_from-1_approx_orc_k25_d8 seed9: probe_last=97.9 knn=97.5 head=97.60000109672546 ricci_coef=None train 7s
+mnist17 n32/ceRS_lam1.0_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed9: probe_last=95.6 knn=95.4 head=95.70000171661377 ricci_coef=None train 6s
+exists results/ricci_training_lc/mnist17/n64/ce_d8/seed9.json
+mnist17 n32/ceB_lam1.0_s1000_m2.0_from-1_approx_orc_k25_d8 seed9: probe_last=97.5 knn=97.5 head=97.79999852180481 ricci_coef=None train 6s
+mnist17 n64/ceRS_lam0.1_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed9: probe_last=96.9 knn=97.0 head=96.79999947547913 ricci_coef=None train 6s
+mnist17 n64/ceB_lam0.1_s1000_m2.0_from-1_approx_orc_k25_d8 seed9: probe_last=98.3 knn=98.3 head=98.4000027179718 ricci_coef=None train 8s
+exists results/ricci_training_lc/mnist17/n128/ce_d8/seed9.json
+mnist17 n64/ceRS_lam1.0_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed9: probe_last=97.4 knn=97.4 head=97.39999771118164 ricci_coef=None train 7s
+mnist17 n64/ceB_lam1.0_s1000_m2.0_from-1_approx_orc_k25_d8 seed9: probe_last=97.5 knn=97.4 head=97.69999980926514 ricci_coef=None train 8s
+exists results/ricci_training_lc/mnist17/n256/ce_d8/seed9.json
+mnist17 n128/ceRS_lam0.1_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed9: probe_last=97.9 knn=97.8 head=97.79999852180481 ricci_coef=None train 10s
+mnist17 n128/ceRS_lam1.0_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed9: probe_last=97.5 knn=97.4 head=97.29999899864197 ricci_coef=None train 10s
+mnist17 n128/ceB_lam0.1_s1000_m2.0_from-1_approx_orc_k25_d8 seed9: probe_last=97.1 knn=97.0 head=96.70000076293945 ricci_coef=None train 12s
+mnist17 n128/ceB_lam1.0_s1000_m2.0_from-1_approx_orc_k25_d8 seed9: probe_last=98.2 knn=98.2 head=98.29999804496765 ricci_coef=None train 13s
+exists results/ricci_training_lc/mnist17/n1024/ce_d8/seed9.json
+mnist17 n256/ceRS_lam0.1_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed9: probe_last=97.6 knn=97.6 head=97.69999980926514 ricci_coef=None train 16s
+mnist17 n256/ceB_lam0.1_s1000_m2.0_from-1_approx_orc_k25_d8 seed9: probe_last=98.5 knn=98.5 head=98.29999804496765 ricci_coef=None train 20s
+mnist17 n256/ceRS_lam1.0_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed9: probe_last=97.9 knn=97.9 head=97.69999980926514 ricci_coef=None train 18s
+mnist17 n256/ceB_lam1.0_s1000_m2.0_from-1_approx_orc_k25_d8 seed9: probe_last=98.3 knn=98.2 head=98.29999804496765 ricci_coef=None train 22s
+mnist17 n1024/ceRS_lam0.1_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed9: probe_last=97.9 knn=97.8 head=97.89999723434448 ricci_coef=None train 49s
+mnist17 n1024/ceRS_lam1.0_s1000_w0.1-0.5-0.8_from-1_approx_orc_k25_d8 seed9: probe_last=97.2 knn=97.3 head=84.60000157356262 ricci_coef=None train 48s
+mnist17 n1024/ceB_lam0.1_s1000_m2.0_from-1_approx_orc_k25_d8 seed9: probe_last=98.4 knn=98.3 head=98.19999933242798 ricci_coef=None train 60s
+mnist17 n1024/ceB_lam1.0_s1000_m2.0_from-1_approx_orc_k25_d8 seed9: probe_last=98.6 knn=98.6 head=50.0 ricci_coef=None train 57s
+SWEEP DONE 1200 / 1200
+=== ALL COMPLETE Mon Dec 14 22:12:54 UTC 2026

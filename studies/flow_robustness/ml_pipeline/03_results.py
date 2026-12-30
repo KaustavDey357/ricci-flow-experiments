@@ -6,7 +6,7 @@ app = marimo.App(width="medium")
 @app.cell
 def _():
     """Steps 9-13 on validation images: Parts B, C, D, and the figure for Part A. Reads saved measurements only."""
-    import json, sys
+    import json, os, sys
     from pathlib import Path
     import numpy as np, pandas as pd
     from scipy.stats import rankdata, spearmanr
@@ -15,7 +15,7 @@ def _():
     STATE = Path(__file__).resolve().parent; H = STATE.parent; RES = H / "results"
     sys.path[:0] = [str(STATE), str(H)]
     import guard
-    RUNS = Path.home() / "flow_robustness_runs"
+    RUNS = Path(__file__).resolve().parents[2] / "runs" / "flow_robustness"
     ARMS = {"standard": "standard", "noise": "noise added", "adv4": "adversarial 4/255", "adv8": "adversarial 8/255"}
     COL = dict(zip(ARMS, ("#4269d0", "#97bbf5", "#efb118", "#ff725c")))
     pd.set_option("display.width", 220)

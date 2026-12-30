@@ -21,7 +21,7 @@ import numpy as np
 import torch
 
 HERE = Path(__file__).resolve().parent
-REPO = Path(os.environ.get("RICCI_REPO", os.path.expanduser("~/projects/Ricci-Flow_Feature-Geometry")))
+REPO = Path(os.environ.get("RICCI_REPO", os.path.join(os.path.dirname(os.path.abspath(__file__)), "../..")))
 sys.path[:0] = [str(HERE), str(HERE / "shared"), str(REPO)]
 from cl_data import load_raw, task_split
 from flow_preserve import flow_signature, pdist, preserve_flow

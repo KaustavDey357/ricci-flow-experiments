@@ -1,0 +1,11 @@
+{
+ "mnist ewc": 10000.0,
+ "mnist si": 0.01,
+ "mnist lwf": 1.0,
+ "fmnist ewc": 10000.0,
+ "fmnist si": 10.0,
+ "fmnist lwf": 0.3,
+ "cifar10 ewc": 100.0,
+ "cifar10 si": 1.0,
+ "cifar10 lwf": 1.0
+}

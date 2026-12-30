@@ -1,20 +1,16 @@
-"""Tune (seed 100, validation only), then the 24 final runs. Resumable. Run in WSL: python sweep.py
-Before each run: wait until first_round.py (Windows) has ended, then hold ~/.ricciflow_gpu.lock for that one run
+"""Tune (seed 100, validation only), then the 24 final runs. Resumable. Run: python sweep.py
+Before each run: hold ~/.ricciflow_gpu.lock for that one run
 (same protocol as flow_regularizer/sweep.py), so the studies take turns on the GPU."""
-import fcntl, json, subprocess, sys, time
+import fcntl, json, os, subprocess, sys, time
 from pathlib import Path
 
-HERE = Path(__file__).resolve().parent; LOCK = Path.home() / ".ricciflow_gpu.lock"
+HERE = Path(__file__).resolve().parent; LOCK = Path(os.environ.get("RICCI_GPU_LOCK", Path.home() / ".ricciflow_gpu.lock"))
 GRID = {"resnet": [0.03, 0.1, 0.3], "plain": [0.03, 0.1, 0.3], "vit": [3e-4, 1e-3, 3e-3]}
 log = lambda *m: print(time.strftime("%Y-%m-%d %H:%M:%S"), *m, flush=True)
 
 
 def busy():
-    c = "@(Get-CimInstance Win32_Process -Filter \"name='python.exe'\" | Where-Object { $_.CommandLine -match 'first_round.py|run_sweep.py' }).Count"
-    try:
-        return int(subprocess.run(["powershell.exe", "-NoProfile", "-Command", c], capture_output=True, text=True, timeout=120, stdin=subprocess.DEVNULL).stdout.strip()) > 0
-    except Exception as e:
-        log("could not check the long run, waiting:", repr(e)); return True
+    return False  # on the laptop this waited for a Windows job; the GPU lock alone decides now
 
 
 def run(out, arch, seed, lr, *extra):

@@ -4,7 +4,7 @@ import numpy as np
 import torch
 from transformers import AutoModelForCausalLM, AutoTokenizer, ViTForImageClassification
 
-BASE = os.path.expanduser("~/attention_curvature")
+BASE = os.path.join(os.path.dirname(os.path.abspath(__file__)), "../../runs/attention_curvature")
 LANG = ["gpt2"] + [f"pythia-s{s}-{t}" for s in (1, 2, 3) for t in (143000, 0, 4000)]
 VIS = ["deit-tiny", "deit-small"] + [f"deit-untrained-{s}" for s in (1, 2, 3)]
 

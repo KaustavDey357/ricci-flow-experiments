@@ -1,0 +1,36 @@
+DONE /home/kaustav357/objective_flows_runs/smoke/untrained/seed999 probe accuracy 0.3408 248s
+mix50 999 epoch 1 train 0.9773 val 0.9400 acc 0.1918402777777778 15s mem 6.2GB
+mix50 999 epoch 2 train 0.8613 val 0.8364 acc 0.341796875 24s mem 6.2GB
+DONE /home/kaustav357/objective_flows_runs/smoke/mix50/seed999 probe accuracy 0.4606 270s
+ae 999 epoch 1 train 0.8319 val 0.9205 acc None 18s mem 6.2GB
+ae 999 epoch 2 train 0.4612 val 0.3851 acc None 29s mem 6.2GB
+DONE /home/kaustav357/objective_flows_runs/smoke/ae/seed999 probe accuracy 0.4096 272s
+ce 999 epoch 1 train 2.2181 val 2.0919 acc 0.23307291666666666 13s mem 6.2GB
+ce 999 epoch 2 train 1.8570 val 1.9866 acc 0.3415798611111111 22s mem 6.2GB
+DONE /home/kaustav357/objective_flows_runs/smoke/ce/lr0.1_seed999 probe accuracy 0.5092 32s
+simclr 999 epoch 1 train 6.3304 val 5.9236 acc None 11s mem 6.2GB
+simclr 999 epoch 2 train 5.2791 val 5.5267 acc None 18s mem 6.2GB
+DONE /home/kaustav357/objective_flows_runs/smoke/simclr/lr0.1_seed999 probe accuracy 0.5062 26s
+/home/kaustav357/projects/Ricci-Flow_Feature-Geometry/.venv/lib/python3.12/site-packages/torch/optim/lr_scheduler.py:182: UserWarning: Detected call of `lr_scheduler.step()` before `optimizer.step()`. In PyTorch 1.1.0 and later, you should call them in the opposite order: `optimizer.step()` before `lr_scheduler.step()`.  Failure to do this will result in PyTorch skipping the first value of the learning rate schedule. See more details at https://pytorch.org/docs/stable/optim.html#how-to-adjust-learning-rate
+  warnings.warn(
+vicreg 999 epoch 1 train 22.0726 val 21.2095 acc None 11s mem 6.2GB
+vicreg 999 epoch 2 train 20.5390 val 24.3900 acc None 18s mem 6.2GB
+DONE /home/kaustav357/objective_flows_runs/smoke/vicreg/lr0.1_seed999 probe accuracy 0.4902 26s
+/home/kaustav357/projects/Ricci-Flow_Feature-Geometry/.venv/lib/python3.12/site-packages/torch/optim/lr_scheduler.py:182: UserWarning: Detected call of `lr_scheduler.step()` before `optimizer.step()`. In PyTorch 1.1.0 and later, you should call them in the opposite order: `optimizer.step()` before `lr_scheduler.step()`.  Failure to do this will result in PyTorch skipping the first value of the learning rate schedule. See more details at https://pytorch.org/docs/stable/optim.html#how-to-adjust-learning-rate
+  warnings.warn(
+reg 999 epoch 1 train 1.2267 val 1.0487 acc None 11s mem 6.2GB
+reg 999 epoch 2 train 1.8965 val 2.0208 acc None 18s mem 6.2GB
+DONE /home/kaustav357/objective_flows_runs/smoke/reg/lr0.1_seed999 probe accuracy 0.3858 24s
+ce_randlab 999 epoch 1 train 2.3780 val 2.3258 acc 0.0998263888888889 11s mem 6.2GB
+ce_randlab 999 epoch 2 train 2.3286 val 2.3462 acc 0.10546875 19s mem 6.2GB
+DONE /home/kaustav357/objective_flows_runs/smoke/ce_randlab/lr0.1_seed999 probe accuracy 0.3952 25s
+simclr_randpair 999 epoch 1 train 7.0317 val 6.7749 acc None 12s mem 6.2GB
+simclr_randpair 999 epoch 2 train 6.9472 val 6.8609 acc None 20s mem 6.2GB
+DONE /home/kaustav357/objective_flows_runs/smoke/simclr_randpair/lr0.1_seed999 probe accuracy 0.4058 29s
+mix25 999 epoch 1 train 0.9652 val 0.9312 acc 0.1987847222222222 12s mem 6.2GB
+mix25 999 epoch 2 train 0.8577 val 0.8264 acc 0.3331163194444444 20s mem 6.2GB
+DONE /home/kaustav357/objective_flows_runs/smoke/mix25/lr0.1_seed999 probe accuracy 0.4644 28s
+mix75 999 epoch 1 train 0.9846 val 0.9503 acc 0.18836805555555555 11s mem 6.2GB
+mix75 999 epoch 2 train 0.8547 val 0.8241 acc 0.3500434027777778 19s mem 6.2GB
+DONE /home/kaustav357/objective_flows_runs/smoke/mix75/lr0.1_seed999 probe accuracy 0.46 27s
+SMOKE FINISHED

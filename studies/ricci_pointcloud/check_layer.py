@@ -3,7 +3,7 @@ import os, sys, time, csv
 import numpy as np, torch
 torch.set_num_threads(2)
 from ricci_layer import *
-sys.path.insert(0, os.path.expanduser("~/projects/Ricci-Flow_Feature-Geometry"))
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "../.."))
 sys.dont_write_bytecode = True
 from ricci_curvatures import Ricci_Curvature_Calculator
 from scipy.sparse import csr_matrix

@@ -8,7 +8,7 @@ from zoo_list import ZOO
 from zoo_arch.wide_resnet import WideResNet
 from zoo_arch.dm_wide_resnet import DMWideResNet
 
-DIR = Path(os.path.expanduser("~/flow_robustness_models"))
+DIR = Path(os.path.join(os.path.dirname(os.path.abspath(__file__)), "../../runs/flow_robustness_models"))
 
 
 class EasyDict(dict):

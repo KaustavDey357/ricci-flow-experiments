@@ -1,0 +1,13 @@
+{
+ "ce": 0.3,
+ "simclr": 0.3,
+ "vicreg": 0.1,
+ "ae": 0.3,
+ "reg": 0.1,
+ "ce_randlab": 0.3,
+ "untrained": 0.1,
+ "simclr_randpair": 0.3,
+ "mix25": 0.3,
+ "mix50": 0.3,
+ "mix75": 0.3
+}

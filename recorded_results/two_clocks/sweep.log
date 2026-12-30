@@ -1,0 +1,103 @@
+2026-12-16 21:55:01 start results/tuning/resnet_lr0.03
+done results/tuning/resnet_lr0.03 {'epoch': 30, 'step': 10530, 'loss': 0.1693725151214165, 'train_acc': 94.33092948717949, 'val_acc': 90.32} 277s
+2026-12-16 21:59:45 end results/tuning/resnet_lr0.03 exit code 0
+2026-12-16 22:03:42 start results/tuning/resnet_lr0.1
+done results/tuning/resnet_lr0.1 {'epoch': 30, 'step': 10530, 'loss': 0.14827685885959202, 'train_acc': 95.08769586894587, 'val_acc': 90.68} 277s
+2026-12-16 22:08:23 end results/tuning/resnet_lr0.1 exit code 0
+2026-12-16 22:12:19 start results/tuning/resnet_lr0.3
+done results/tuning/resnet_lr0.3 {'epoch': 30, 'step': 10530, 'loss': 0.20056428393067796, 'train_acc': 93.35603632478633, 'val_acc': 89.72} 276s
+2026-12-16 22:16:59 end results/tuning/resnet_lr0.3 exit code 0
+2026-12-16 22:20:55 start results/tuning/plain_lr0.03
+done results/tuning/plain_lr0.03 {'epoch': 30, 'step': 10530, 'loss': 0.22997886027366007, 'train_acc': 92.1741452991453, 'val_acc': 88.44} 260s
+2026-12-16 22:25:19 end results/tuning/plain_lr0.03 exit code 0
+2026-12-16 22:29:16 start results/tuning/plain_lr0.1
+done results/tuning/plain_lr0.1 {'epoch': 30, 'step': 10530, 'loss': 0.22818082282346197, 'train_acc': 92.09179131054131, 'val_acc': 88.14} 259s
+2026-12-16 22:33:39 end results/tuning/plain_lr0.1 exit code 0
+2026-12-16 22:37:35 start results/tuning/plain_lr0.3
+done results/tuning/plain_lr0.3 {'epoch': 30, 'step': 10530, 'loss': 0.25946081873358484, 'train_acc': 91.09464031339031, 'val_acc': 88.08} 260s
+2026-12-16 22:41:59 end results/tuning/plain_lr0.3 exit code 0
+2026-12-16 22:45:55 start results/tuning/vit_lr0.0003
+done results/tuning/vit_lr0.0003 {'epoch': 30, 'step': 10530, 'loss': 0.5250087205501024, 'train_acc': 81.25, 'val_acc': 77.64} 478s
+2026-12-16 22:53:56 end results/tuning/vit_lr0.0003 exit code 0
+2026-12-16 22:57:53 start results/tuning/vit_lr0.001
+done results/tuning/vit_lr0.001 {'epoch': 30, 'step': 10530, 'loss': 0.33356025891426283, 'train_acc': 88.14992877492878, 'val_acc': 81.72} 476s
+2026-12-16 23:05:52 end results/tuning/vit_lr0.001 exit code 0
+2026-12-16 23:09:48 start results/tuning/vit_lr0.003
+done results/tuning/vit_lr0.003 {'epoch': 30, 'step': 10530, 'loss': 0.3252577605070891, 'train_acc': 88.47711894586895, 'val_acc': 81.7} 475s
+2026-12-16 23:17:48 end results/tuning/vit_lr0.003 exit code 0
+2026-12-16 23:17:53 tuning resnet {0.03: 90.32, 0.1: 90.68, 0.3: 89.72} chosen 0.1
+2026-12-16 23:17:53 tuning plain {0.03: 88.44, 0.1: 88.14, 0.3: 88.08} chosen 0.03
+2026-12-16 23:17:53 tuning vit {0.0003: 77.64, 0.001: 81.72, 0.003: 81.7} chosen 0.001
+2026-12-16 23:21:43 start results/final/resnet/seed0
+done results/final/resnet/seed0 {'epoch': 30, 'step': 10530, 'loss': 0.14828778128338677, 'train_acc': 95.05876068376068, 'val_acc': 90.52} 276s
+2026-12-16 23:26:23 end results/final/resnet/seed0 exit code 0
+2026-12-16 23:30:28 start results/final/plain/seed0
+done results/final/plain/seed0 {'epoch': 30, 'step': 10530, 'loss': 0.22232427352514023, 'train_acc': 92.43011039886039, 'val_acc': 88.48} 285s
+2026-12-16 23:35:18 end results/final/plain/seed0 exit code 0
+2026-12-16 23:39:30 start results/final/vit/seed0
+done results/final/vit/seed0 {'epoch': 30, 'step': 10530, 'loss': 0.3588521799810252, 'train_acc': 87.2707443019943, 'val_acc': 81.06} 509s
+2026-12-16 23:48:04 end results/final/vit/seed0 exit code 0
+2026-12-16 23:52:15 start results/final/resnet_random/seed0
+done results/final/resnet_random/seed0 {'epoch': 30, 'step': 10530, 'loss': 2.3014324655560006, 'train_acc': 10.82843660968661, 'val_acc': 6.92} 312s
+2026-12-16 23:57:34 end results/final/resnet_random/seed0 exit code 0
+2026-12-17 00:01:02 start results/final/vit_random/seed0
+done results/final/vit_random/seed0 {'epoch': 30, 'step': 10530, 'loss': 2.302330256187678, 'train_acc': 10.102831196581196, 'val_acc': 7.22} 506s
+2026-12-17 00:09:32 end results/final/vit_random/seed0 exit code 0
+2026-12-17 00:13:43 start results/final/resnet_lrlow/seed0
+done results/final/resnet_lrlow/seed0 {'epoch': 30, 'step': 10530, 'loss': 0.1706799564198551, 'train_acc': 94.26415598290598, 'val_acc': 88.9} 311s
+2026-12-17 00:18:59 end results/final/resnet_lrlow/seed0 exit code 0
+2026-12-17 00:23:12 start results/final/resnet_lrhigh/seed0
+done results/final/resnet_lrhigh/seed0 {'epoch': 30, 'step': 10530, 'loss': 0.21068872957148105, 'train_acc': 92.82629985754986, 'val_acc': 89.5} 310s
+2026-12-17 00:28:26 end results/final/resnet_lrhigh/seed0 exit code 0
+2026-12-17 00:32:38 start results/final/resnet_constant/seed0
+done results/final/resnet_constant/seed0 {'epoch': 30, 'step': 10530, 'loss': 0.4531342596070379, 'train_acc': 84.33938746438747, 'val_acc': 79.48} 300s
+2026-12-17 00:37:42 end results/final/resnet_constant/seed0 exit code 0
+2026-12-17 00:41:52 start results/final/resnet/seed1
+done results/final/resnet/seed1 {'epoch': 30, 'step': 10530, 'loss': 0.1464628453268285, 'train_acc': 95.13443732193733, 'val_acc': 90.96} 311s
+2026-12-17 00:47:08 end results/final/resnet/seed1 exit code 0
+2026-12-17 00:50:36 start results/final/plain/seed1
+done results/final/plain/seed1 {'epoch': 30, 'step': 10530, 'loss': 0.22712633616564282, 'train_acc': 92.32995014245014, 'val_acc': 87.96} 285s
+2026-12-17 00:55:25 end results/final/plain/seed1 exit code 0
+2026-12-17 00:59:38 start results/final/vit/seed1
+done results/final/vit/seed1 {'epoch': 30, 'step': 10530, 'loss': 0.364570726356615, 'train_acc': 86.96803774928775, 'val_acc': 80.84} 522s
+2026-12-17 01:08:24 end results/final/vit/seed1 exit code 0
+2026-12-17 01:12:29 start results/final/resnet_random/seed1
+done results/final/resnet_random/seed1 {'epoch': 30, 'step': 10530, 'loss': 2.3015840970552883, 'train_acc': 10.672631766381766, 'val_acc': 10.2} 314s
+2026-12-17 01:17:49 end results/final/resnet_random/seed1 exit code 0
+2026-12-17 01:22:01 start results/final/vit_random/seed1
+done results/final/vit_random/seed1 {'epoch': 30, 'step': 10530, 'loss': 2.3023700768451745, 'train_acc': 10.240829772079772, 'val_acc': 11.72} 519s
+2026-12-17 01:30:44 end results/final/vit_random/seed1 exit code 0
+2026-12-17 01:34:57 start results/final/resnet_lrlow/seed1
+done results/final/resnet_lrlow/seed1 {'epoch': 30, 'step': 10530, 'loss': 0.16779418684478498, 'train_acc': 94.37321937321937, 'val_acc': 89.1} 308s
+2026-12-17 01:40:09 end results/final/resnet_lrlow/seed1 exit code 0
+2026-12-17 01:43:37 start results/final/resnet_lrhigh/seed1
+done results/final/resnet_lrhigh/seed1 {'epoch': 30, 'step': 10530, 'loss': 0.19133725940671742, 'train_acc': 93.58529202279202, 'val_acc': 90.18} 295s
+2026-12-17 01:48:37 end results/final/resnet_lrhigh/seed1 exit code 0
+2026-12-17 01:52:42 start results/final/resnet_constant/seed1
+done results/final/resnet_constant/seed1 {'epoch': 30, 'step': 10530, 'loss': 0.445320151130698, 'train_acc': 84.6710292022792, 'val_acc': 81.78} 301s
+2026-12-17 01:57:48 end results/final/resnet_constant/seed1 exit code 0
+2026-12-17 02:02:01 start results/final/resnet/seed2
+done results/final/resnet/seed2 {'epoch': 30, 'step': 10530, 'loss': 0.14873532895688657, 'train_acc': 95.10995370370371, 'val_acc': 90.32} 305s
+2026-12-17 02:07:12 end results/final/resnet/seed2 exit code 0
+2026-12-17 02:11:24 start results/final/plain/seed2
+done results/final/plain/seed2 {'epoch': 30, 'step': 10530, 'loss': 0.2271095558449074, 'train_acc': 92.3633368945869, 'val_acc': 87.8} 286s
+2026-12-17 02:16:15 end results/final/plain/seed2 exit code 0
+2026-12-17 02:20:27 start results/final/vit/seed2
+done results/final/vit/seed2 {'epoch': 30, 'step': 10530, 'loss': 0.3594923100919805, 'train_acc': 87.1772613960114, 'val_acc': 81.1} 515s
+2026-12-17 02:29:06 end results/final/vit/seed2 exit code 0
+2026-12-17 02:38:31 start results/final/resnet_random/seed2
+done results/final/resnet_random/seed2 {'epoch': 30, 'step': 10530, 'loss': 2.3018040670628563, 'train_acc': 10.596955128205128, 'val_acc': 7.86} 299s
+2026-12-17 02:43:34 end results/final/resnet_random/seed2 exit code 0
+2026-12-17 02:53:03 start results/final/vit_random/seed2
+done results/final/vit_random/seed2 {'epoch': 30, 'step': 10530, 'loss': 2.3020948100293803, 'train_acc': 10.56579415954416, 'val_acc': 9.58} 520s
+2026-12-17 03:01:47 end results/final/vit_random/seed2 exit code 0
+2026-12-17 03:11:17 start results/final/resnet_lrlow/seed2
+done results/final/resnet_lrlow/seed2 {'epoch': 30, 'step': 10530, 'loss': 0.16495666069182915, 'train_acc': 94.49341168091168, 'val_acc': 89.66} 314s
+2026-12-17 03:16:37 end results/final/resnet_lrlow/seed2 exit code 0
+2026-12-17 03:26:07 start results/final/resnet_lrhigh/seed2
+done results/final/resnet_lrhigh/seed2 {'epoch': 30, 'step': 10530, 'loss': 0.20274824702162347, 'train_acc': 93.20913461538461, 'val_acc': 89.48} 297s
+2026-12-17 03:31:09 end results/final/resnet_lrhigh/seed2 exit code 0
+2026-12-17 03:40:29 start results/final/resnet_constant/seed2
+done results/final/resnet_constant/seed2 {'epoch': 30, 'step': 10530, 'loss': 0.44883162887008105, 'train_acc': 84.64209401709402, 'val_acc': 78.06} 302s
+2026-12-17 03:45:36 end results/final/resnet_constant/seed2 exit code 0
+2026-12-17 03:45:41 ALL RUNS FINISHED

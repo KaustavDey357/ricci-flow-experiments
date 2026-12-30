@@ -11,7 +11,7 @@ sys.path[:0] = [str(STATE.parent)]
 import flow_metrics as fm
 from backbone import ResNet18
 torch.set_num_threads(2)
-D = Path(os.path.expanduser("~/projects/Ricci-Flow_Feature-Geometry/data/cifar-10-batches-py"))
+D = Path(os.path.join(os.path.dirname(os.path.abspath(__file__)), "../../../data/cifar-10-batches-py"))
 ds = [pickle.load(open(D / f"data_batch_{i}", "rb"), encoding="bytes") for i in range(1, 6)]
 X = np.concatenate([d[b"data"] for d in ds]).reshape(-1, 3, 32, 32); y = np.concatenate([d[b"labels"] for d in ds])
 SETS = {"0.3": [.3], "0.05+0.3": [.05, .3], "0.1+0.5": [.1, .5], "0.05+0.3+0.9": [.05, .3, .9]}

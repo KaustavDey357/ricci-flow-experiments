@@ -13,7 +13,7 @@ def _():
     import matplotlib.pyplot as plt
     S = Path(__file__).resolve().parent; sys.path[:0] = [str(S), str(S.parent)]
     import guard, common as C
-    X, y = C.load_train(os.environ.get("CIFAR_ROOT", os.path.expanduser("~/projects/Ricci-Flow_Feature-Geometry/data")))
+    X, y = C.load_train(os.environ.get("CIFAR_ROOT", os.path.join(os.path.dirname(os.path.abspath(__file__)), "../../../data")))
     tr, va, pr = C.split_indices(y)
     assert not set(tr) & set(va) and set(pr) <= set(va) and len(pr) == 1000
     xt = X[tr] / 255.0

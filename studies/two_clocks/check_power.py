@@ -3,7 +3,7 @@ import sys, os, numpy as np, pandas as pd, torch
 import common as C
 from flow_test import *
 torch.set_num_threads(2)
-X, y = C.load_train(os.path.expanduser("~/projects/Ricci-Flow_Feature-Geometry/data")); _, _, p = C.split_indices(y)
+X, y = C.load_train(os.path.join(os.path.dirname(os.path.abspath(__file__)), "../../data")); _, _, p = C.split_indices(y)
 x = torch.tensor(X[p] / 255., dtype=torch.float32); x = (x - x.mean((0, 2, 3), keepdim=True)) / x.std((0, 2, 3), keepdim=True)
 def move(h, kind, eps, k, seed=0):
     A = knn_graph(h, k); K = curvature(A, "approx_orc")

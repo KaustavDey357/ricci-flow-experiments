@@ -1,0 +1,13 @@
+{'arm': 'standard', 'seed': 0, 'clean': 0.9345, 'pgd20_4': 0.0004, 'pgd20_8': 0.0} 81 s
+{'arm': 'noise', 'seed': 0, 'clean': 0.8674, 'pgd20_4': 0.3184, 'pgd20_8': 0.0399} 78 s
+{'arm': 'adv4', 'seed': 0, 'clean': 0.8788, 'pgd20_4': 0.6546, 'pgd20_8': 0.3584} 84 s
+{'arm': 'adv8', 'seed': 0, 'clean': 0.8143, 'pgd20_4': 0.6717, 'pgd20_8': 0.4885} 83 s
+{'arm': 'standard', 'seed': 1, 'clean': 0.9361, 'pgd20_4': 0.0007, 'pgd20_8': 0.0} 83 s
+{'arm': 'noise', 'seed': 1, 'clean': 0.8743, 'pgd20_4': 0.3199, 'pgd20_8': 0.0445} 82 s
+{'arm': 'adv4', 'seed': 1, 'clean': 0.8846, 'pgd20_4': 0.6625, 'pgd20_8': 0.3586} 83 s
+{'arm': 'adv8', 'seed': 1, 'clean': 0.8152, 'pgd20_4': 0.6738, 'pgd20_8': 0.4946} 83 s
+{'arm': 'standard', 'seed': 2, 'clean': 0.9338, 'pgd20_4': 0.0005, 'pgd20_8': 0.0} 82 s
+{'arm': 'noise', 'seed': 2, 'clean': 0.8715, 'pgd20_4': 0.3297, 'pgd20_8': 0.0458} 83 s
+{'arm': 'adv4', 'seed': 2, 'clean': 0.88, 'pgd20_4': 0.6627, 'pgd20_8': 0.3694} 83 s
+{'arm': 'adv8', 'seed': 2, 'clean': 0.8103, 'pgd20_4': 0.6719, 'pgd20_8': 0.4938} 82 s
+OFFICIAL SCORING FINISHED

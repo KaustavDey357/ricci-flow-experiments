@@ -1,0 +1,35 @@
+Sehwag2020Hydra: clean 0.885 flow +0.066 mismatch {'missing': [], 'unexpected': []} forward 119s total 497s
+Carmon2019Unlabeled: clean 0.892 flow +0.055 mismatch {'missing': [], 'unexpected': []} forward 2s total 191s
+Sehwag2020Hydra: clean 0.885 flow +0.069 mismatch {'missing': [], 'unexpected': []} forward 2s total 174s
+Wang2020Improving: clean 0.875 flow +0.041 mismatch {'missing': [], 'unexpected': []} forward 133s total 455s
+Hendrycks2019Using: clean 0.870 flow -0.014 mismatch {'missing': [], 'unexpected': []} forward 137s total 478s
+Wu2020Adversarial_extra: clean 0.876 flow +0.057 mismatch {'missing': [], 'unexpected': []} forward 158s total 534s
+Gowal2020Uncovering_28_10_extra: clean 0.892 flow +0.033 mismatch {'missing': [], 'unexpected': []} forward 183s total 546s
+Zhang2020Geometry: clean 0.892 flow +0.056 mismatch {'missing': [], 'unexpected': []} forward 143s total 457s
+Rebuffi2021Fixing_28_10_cutmix_ddpm: clean 0.868 flow +0.016 mismatch {'missing': [], 'unexpected': []} forward 115s total 394s
+Sridhar2021Robust: clean 0.887 flow +0.041 mismatch {'missing': [], 'unexpected': []} forward 118s total 382s
+Rade2021Helper_ddpm: clean 0.877 flow -0.008 mismatch {'missing': [], 'unexpected': []} forward 100s total 352s
+Gowal2021Improving_28_10_ddpm_100m: clean 0.873 flow +0.024 mismatch {'missing': [], 'unexpected': []} forward 101s total 325s
+Standard: clean 0.942 flow -0.097 mismatch {'missing': [], 'unexpected': []} forward 91s total 299s
+Pang2022Robustness_WRN28_10: clean 0.881 flow +0.046 mismatch {'missing': [], 'unexpected': []} forward 93s total 298s
+Wang2023Better_WRN-28-10: clean 0.927 flow -0.009 mismatch {'missing': [], 'unexpected': []} forward 114s total 355s
+Xu2023Exploring_WRN-28-10: clean 0.940 flow -0.014 mismatch {'missing': [], 'unexpected': []} forward 93s total 322s
+Cui2023Decoupled_WRN-28-10: clean 0.919 flow -0.027 mismatch {'missing': [], 'unexpected': []} forward 85s total 266s
+Zhang2019Theoretically: clean 0.844 flow +0.058 mismatch {'missing': [], 'unexpected': []} forward 98s total 313s
+Huang2020Self: clean 0.834 flow +0.077 mismatch {'missing': [], 'unexpected': []} forward 105s total 317s
+Zhang2019You: clean 0.868 flow +0.020 mismatch {'missing': [], 'unexpected': []} forward 103s total 320s
+Zhang2020Attacks: clean 0.845 flow +0.059 mismatch {'missing': [], 'unexpected': []} forward 101s total 324s
+Wu2020Adversarial: clean 0.856 flow +0.043 mismatch {'missing': [], 'unexpected': []} forward 102s total 318s
+FAILED Sehwag2021Proxy UnpicklingError Weights only load failed. This file can still be loaded, to do so you have two options, [1mdo those steps only if you trust the source of the checkpoint[0m. 
+	(1) In PyTorch 2.6, we changed the default value of the `weights_only` argument in `torch.load` from `False` to `True`. Re-running `torch.l
+Sitawarin2020Improving: clean 0.862 flow +0.040 mismatch {'missing': [], 'unexpected': []} forward 112s total 332s
+Chen2020Efficient: clean 0.855 flow +0.071 mismatch {'missing': [], 'unexpected': []} forward 87s total 287s
+Cui2020Learnable_34_10: clean 0.884 flow +0.023 mismatch {'missing': [], 'unexpected': []} forward 87s total 269s
+Rade2021Helper_extra: clean 0.912 flow +0.032 mismatch {'missing': [], 'unexpected': []} forward 90s total 275s
+Addepalli2021Towards_WRN34: clean 0.848 flow +0.090 mismatch {'missing': [], 'unexpected': []} forward 85s total 266s
+Chen2021LTD_WRN34_10: clean 0.850 flow +0.018 mismatch {'missing': [], 'unexpected': []} forward 87s total 270s
+Jia2022LAS-AT_34_10: clean 0.844 flow +0.082 mismatch {'missing': [], 'unexpected': []} forward 88s total 272s
+Addepalli2022Efficient_WRN_34_10: clean 0.886 flow +0.043 mismatch {'missing': [], 'unexpected': []} forward 88s total 269s
+Cui2023Decoupled_WRN-34-10: clean 0.843 flow +0.056 mismatch {'missing': [], 'unexpected': []} forward 88s total 271s
+Chen2024Data_WRN_34_10: clean 0.863 flow +0.046 mismatch {'missing': [], 'unexpected': []} forward 88s total 272s
+ZOO FINISHED

@@ -4,7 +4,7 @@ import flow_metrics as fm
 import gram_flow as gf
 torch.set_num_threads(2); torch.manual_seed(0)
 import os, pickle, numpy as np
-d = pickle.load(open(os.path.expanduser("~/projects/Ricci-Flow_Feature-Geometry/data/cifar-10-batches-py/data_batch_1"), "rb"), encoding="latin1")
+d = pickle.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "../../data/cifar-10-batches-py/data_batch_1"), "rb"), encoding="latin1")
 h = torch.tensor(d["data"][:600] / 255.0, dtype=torch.float32)
 h = torch.relu(h @ torch.randn(3072, 512) / 50); k = 30
 A = fm.knn_graph(h, k); K = fm.edge_curvature(A); K = K / K[A > 0].abs().mean()

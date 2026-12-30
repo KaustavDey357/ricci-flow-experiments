@@ -5,7 +5,7 @@ import numpy as np
 import torch
 import torch.nn.functional as F
 
-DATA = Path(os.environ.get("RICCI_DATA", os.path.expanduser("~/projects/Ricci-Flow_Feature-Geometry/data"))) / "cifar-10-batches-py"
+DATA = Path(os.environ.get("RICCI_DATA", os.path.join(os.path.dirname(os.path.abspath(__file__)), "../../data"))) / "cifar-10-batches-py"
 MEAN, STD = (0.4914, 0.4822, 0.4465), (0.2470, 0.2435, 0.2616)  # usual CIFAR-10 constants, nothing fitted here
 
 

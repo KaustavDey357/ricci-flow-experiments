@@ -1,0 +1,45 @@
+linked_rings 8 25 0 true train 1.000 val 1.000 cut [0, 0, 0, 0, 0, 0, 0, 0] dup 0.00 3+30s
+touching_spheres 8 25 0 true train 0.994 val 0.991 cut [0, 0, 0, 0, 0, 0, 0, 0] dup 0.00 4+31s
+mnist_1v7 8 25 0 true train 0.999 val 0.996 cut [0, 0, 0, 0, 0, 0, 0, 0] dup 0.00 7+73s
+linked_rings 8 25 1 true train 1.000 val 1.000 cut [0, 0, 0, 0, 0, 0, 0, 0] dup 0.00 10+74s
+touching_spheres 8 25 1 true train 0.996 val 0.995 cut [0, 0, 0, 0, 0, 0, 0, 0] dup 0.00 17+82s
+mnist_1v7 8 25 1 true train 0.998 val 0.997 cut [0, 0, 0, 0, 0, 0, 0, 0] dup 0.00 12+124s
+linked_rings 8 25 2 true train 1.000 val 1.000 cut [0, 0, 0, 0, 0, 0, 0, 0] dup 0.00 14+86s
+touching_spheres 8 25 2 true train 0.988 val 0.989 cut [0, 0, 0, 0, 0, 0, 0, 0] dup 0.00 22+104s
+mnist_1v7 8 25 2 true train 1.000 val 0.997 cut [0, 0, 0, 0, 0, 0, 0, 0] dup 0.00 22+165s
+linked_rings 4 25 0 true train 1.000 val 1.000 cut [0, 0, 0, 0] dup 0.00 16+25s
+touching_spheres 4 25 0 true train 0.995 val 0.991 cut [0, 0, 0, 0] dup 0.00 12+27s
+mnist_1v7 4 25 0 true train 0.999 val 0.995 cut [0, 0, 0, 0] dup 0.00 13+43s
+linked_rings 4 25 1 true train 1.000 val 1.000 cut [0, 0, 0, 0] dup 0.00 8+15s
+touching_spheres 4 25 1 true train 0.996 val 0.996 cut [0, 0, 0, 0] dup 0.00 7+17s
+mnist_1v7 4 25 1 true train 0.999 val 0.998 cut [0, 0, 0, 0] dup 0.00 9+41s
+linked_rings 4 25 2 true train 1.000 val 1.000 cut [0, 0, 0, 0] dup 0.00 8+17s
+touching_spheres 4 25 2 true train 0.992 val 0.992 cut [0, 0, 0, 0] dup 0.00 10+23s
+mnist_1v7 4 25 2 true train 0.999 val 0.996 cut [0, 0, 0, 0] dup 0.00 12+45s
+linked_rings 16 25 0 true train 1.000 val 1.000 cut [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0] dup 0.00 18+61s
+touching_spheres 16 25 0 true train 0.995 val 0.992 cut [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0] dup 0.00 15+68s
+mnist_1v7 16 25 0 true train 0.999 val 0.996 cut [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0] dup 0.00 26+113s
+linked_rings 16 25 1 true train 1.000 val 1.000 cut [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0] dup 0.00 19+61s
+touching_spheres 16 25 1 true train 0.993 val 0.993 cut [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0] dup 0.00 20+81s
+mnist_1v7 16 25 1 true train 0.999 val 0.997 cut [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0] dup 0.00 23+89s
+linked_rings 16 25 2 true train 1.000 val 1.000 cut [0, 0, 3, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0] dup 0.00 18+83s
+touching_spheres 16 25 2 true train 0.985 val 0.987 cut [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0] dup 0.00 26+70s
+mnist_1v7 16 25 2 true train 0.999 val 0.995 cut [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 10, 0, 0, 0, 0, 0] dup 0.00 21+98s
+linked_rings 8 100 0 true train 1.000 val 1.000 cut [0, 0, 0, 0, 0, 0, 0, 0] dup 0.00 20+50s
+touching_spheres 8 100 0 true train 0.997 val 0.992 cut [0, 0, 0, 0, 0, 0, 0, 0] dup 0.00 21+53s
+mnist_1v7 8 100 0 true train 1.000 val 0.998 cut [0, 0, 0, 0, 0, 0, 0, 0] dup 0.00 21+80s
+linked_rings 8 100 1 true train 1.000 val 1.000 cut [0, 0, 0, 0, 0, 0, 0, 0] dup 0.00 20+46s
+touching_spheres 8 100 1 true train 0.997 val 0.993 cut [0, 0, 0, 0, 0, 0, 0, 0] dup 0.00 17+55s
+mnist_1v7 8 100 1 true train 1.000 val 0.998 cut [0, 0, 0, 0, 0, 0, 0, 0] dup 0.00 24+110s
+linked_rings 8 100 2 true train 1.000 val 1.000 cut [0, 0, 0, 0, 0, 0, 0, 0] dup 0.00 29+57s
+touching_spheres 8 100 2 true train 0.996 val 0.994 cut [0, 0, 0, 0, 0, 0, 0, 0] dup 0.00 26+63s
+mnist_1v7 8 100 2 true train 1.000 val 0.999 cut [0, 0, 0, 0, 0, 0, 0, 0] dup 0.00 30+104s
+linked_rings 8 25 0 random train 0.558 val 0.426 cut [0, 0, 0, 0, 0, 0, 0, 0] dup 0.00 17+44s
+touching_spheres 8 25 0 random train 0.574 val 0.567 cut [0, 0, 0, 0, 0, 0, 0, 0] dup 0.00 14+43s
+mnist_1v7 8 25 0 random train 0.609 val 0.554 cut [0, 0, 0, 0, 0, 0, 0, 0] dup 0.00 20+92s
+linked_rings 8 25 1 random train 0.527 val 0.701 cut [0, 0, 0, 0, 0, 0, 0, 0] dup 0.00 18+63s
+touching_spheres 8 25 1 random train 0.577 val 0.542 cut [0, 0, 0, 0, 0, 0, 0, 0] dup 0.00 17+42s
+mnist_1v7 8 25 1 random train 0.642 val 0.493 cut [0, 0, 0, 0, 0, 0, 0, 0] dup 0.00 16+80s
+linked_rings 8 25 2 random train 0.557 val 0.498 cut [0, 0, 0, 0, 0, 0, 0, 0] dup 0.00 14+57s
+touching_spheres 8 25 2 random train 0.594 val 0.403 cut [0, 0, 0, 0, 0, 0, 0, 0] dup 0.00 20+59s
+mnist_1v7 8 25 2 random train 0.619 val 0.565 cut [0, 0, 0, 0, 0, 0, 0, 0] dup 0.00 18+87s

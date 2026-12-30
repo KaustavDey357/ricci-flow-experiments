@@ -1,0 +1,36 @@
+train (50000, 3072) uint8 0 255 per class [5000, 5000, 5000, 5000, 5000, 5000, 5000, 5000, 5000, 5000] exact duplicates 0
+official (10000, 3072) uint8 0 255 per class [1000, 1000, 1000, 1000, 1000, 1000, 1000, 1000, 1000, 1000] exact duplicates 0
+images in both splits 0
+{'n_rows': 60000, 'n_features': 4, 'task': 'multiclass', 'minority_frac': 0.1, 'has_datetime': False, 'has_groups': False, 'small_data': False, 'imbalanced': False, 'high_card_categoricals': []}
+leakage suspects []
+models 99
+PreActResNet-18 n 6 with robust acc > 5: 6 robust range 43.21 58.63 clean range 79.84 89.02 spearman(clean, robust) among those 0.89 extra data 1
+ResNet-18 n 7 with robust acc > 5: 6 robust range 38.5 55.54 clean range 80.24 87.32 spearman(clean, robust) among those 0.26 extra data 0
+WRN-28-10 n 21 with robust acc > 5: 19 robust range 29.35 67.73 clean range 86.46 93.69 spearman(clean, robust) among those 0.15 extra data 9
+WRN-34-10 n 22 with robust acc > 5: 21 robust range 34.22 62.83 clean range 83.48 91.51 spearman(clean, robust) among those -0.18 extra data 1
+done 0 0 14.8 27.1
+done 0 1 15.6 20.7
+done 1 0 13.9 19.7
+done 1 1 13.4 20.3
+done 2 0 13.3 28.0
+done 2 1 16.8 21.1
+seconds: forward 1000 images 14.6 measurement with null 23.9
+     coef   null  excess  used  overlap
+k                                      
+20 -0.472 -0.460  -0.012   1.0    0.666
+50 -0.485 -0.447  -0.038   1.0    0.712
+        coef   null  excess  overlap  used  purity
+layer                                             
+1     -0.368 -0.493   0.125    0.892   1.0   0.153
+2     -0.485 -0.506   0.021    0.669   1.0   0.154
+3     -0.341 -0.520   0.178    0.861   1.0   0.158
+4     -0.462 -0.510   0.048    0.793   1.0   0.159
+5     -0.341 -0.435   0.094    0.904   1.0   0.155
+6     -0.639 -0.516  -0.123    0.707   1.0   0.154
+7     -0.559 -0.489  -0.071    0.877   1.0   0.149
+8     -0.689 -0.501  -0.188    0.407   1.0   0.147
+9     -0.446 -0.352  -0.094    0.865   1.0   0.119
+10    -0.519 -0.151  -0.367    0.146   1.0   0.118
+coef layer mean: SD over image draws {20: 0.0092, 50: 0.0053} SD over networks {20: 0.0121, 50: 0.0142}
+excess layer mean: SD over image draws {20: 0.0135, 50: 0.0108} SD over networks {20: 0.0113, 50: 0.0242}
+maps pooled to 4x4 [-0.363 -0.533 -0.254 -0.454 -0.321 -0.669 -0.559 -0.67  -0.401 -0.466] 8x8 [-0.315 -0.5   -0.35  -0.529 -0.394 -0.627 -0.191 -0.323 -0.401 -0.466]

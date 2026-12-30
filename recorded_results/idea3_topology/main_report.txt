@@ -1,0 +1,138 @@
+90 networks; 90 usable
+                                     train    val
+labels data             depth width              
+random cifar_plane_car  8     25     0.526  0.547
+       linked_rings     8     25     0.547  0.542
+       mnist_1v7        8     25     0.623  0.537
+       nested_spirals   8     25     0.525  0.454
+       ring_in_sphere   8     25     0.575  0.490
+       touching_spheres 8     25     0.582  0.504
+true   cifar_plane_car  4     25     0.900  0.845
+                        8     25     0.899  0.846
+                              100    0.932  0.847
+                        16    25     0.912  0.850
+       linked_rings     4     25     1.000  1.000
+                        8     25     1.000  1.000
+                              100    1.000  1.000
+                        16    25     1.000  1.000
+       mnist_1v7        4     25     0.999  0.996
+                        8     25     0.999  0.997
+                              100    1.000  0.998
+                        16    25     0.999  0.996
+       nested_spirals   4     25     1.000  1.000
+                        8     25     1.000  1.000
+                              100    1.000  1.000
+                        16    25     0.994  0.995
+       ring_in_sphere   4     25     1.000  1.000
+                        8     25     1.000  1.000
+                              100    1.000  1.000
+                        16    25     1.000  1.000
+       touching_spheres 4     25     0.994  0.993
+                        8     25     0.992  0.992
+                              100    0.996  0.993
+                        16    25     0.991  0.991
+excluded: Empty DataFrame
+Columns: [data, depth, width, seed, labels]
+Index: []
+
+layer transitions left out for collapsed points: 46 of 4320
+
+=== TORN LINKS (primary)
+                                mean    low   high  cells
+curvature AUC                  0.836  0.821  0.850   18.0
+Forman AUC                     0.816  0.794  0.838   18.0
+length AUC                     0.852  0.827  0.877   18.0
+overlap AUC                    0.835  0.821  0.850   18.0
+1a curvature - length         -0.016 -0.047  0.014   18.0
+Forman - length               -0.036 -0.068 -0.003   18.0
+curvature - overlap            0.000 -0.002  0.002   18.0
+1b curvature | equal length    0.741  0.715  0.765   18.0
+length | equal curvature       0.765  0.721  0.807   18.0
+curvature | equal overlap      0.631  0.606  0.656   18.0
+1c curvature among lost        0.734  0.706  0.761   18.0
+length among lost              0.799  0.775  0.823   18.0
+curvature among between-class  0.727  0.653  0.799   13.0
+length among between-class     0.759  0.680  0.835   13.0
+precision=recall curvature     0.142  0.103  0.184   18.0
+precision=recall length        0.093  0.075  0.114   18.0
+avg precision curvature        0.125  0.084  0.172   18.0
+avg precision length           0.083  0.067  0.101   18.0
+                  transitions  scored    links  between  torn_auc_orc  torn_auc_length   diff
+data                                                                                         
+cifar_plane_car           108      54  101.148    0.433         0.810            0.825 -0.015
+linked_rings              108      14   15.565    0.080         0.832            0.930 -0.099
+mnist_1v7                 108      42  321.352    0.084         0.813            0.800  0.014
+nested_spirals            108      37   34.417    0.379         0.815            0.891 -0.076
+ring_in_sphere            108      37   76.407    0.433         0.867            0.811  0.057
+touching_spheres          108      20   15.241    0.361         0.875            0.853  0.022
+
+=== CUT LINKS (original outcome)
+                                mean    low   high  cells
+curvature AUC                  0.987  0.978  0.996    6.0
+Forman AUC                     0.987  0.977  0.996    6.0
+length AUC                     0.974  0.957  0.990    6.0
+overlap AUC                    0.987  0.978  0.995    6.0
+1a curvature - length          0.013 -0.007  0.032    6.0
+Forman - length                0.014 -0.009  0.033    6.0
+curvature - overlap            0.000 -0.002  0.002    6.0
+1b curvature | equal length    0.957  0.931  0.982    6.0
+length | equal curvature       0.868  0.771  0.955    6.0
+curvature | equal overlap      0.907  0.826  0.972    6.0
+1c curvature among lost        0.969  0.946  0.988    5.0
+length among lost              0.926  0.878  0.975    5.0
+curvature among between-class    NaN    NaN    NaN    0.0
+length among between-class       NaN    NaN    NaN    0.0
+precision=recall curvature     0.561  0.330  0.780    6.0
+precision=recall length        0.142  0.063  0.250    6.0
+avg precision curvature        0.629  0.455  0.812    6.0
+avg precision length           0.176  0.116  0.261    6.0
+                  transitions  scored   links  between  auc_orc  auc_length   diff
+data                                                                              
+cifar_plane_car           108       0   0.000      NaN      NaN         NaN    NaN
+linked_rings              108       0   0.037      1.0      NaN         NaN    NaN
+mnist_1v7                 108       1   0.093      0.5    1.000       0.996  0.004
+nested_spirals            108       3   0.796      1.0    0.984       0.997 -0.013
+ring_in_sphere            108      12  19.037      1.0    0.985       0.951  0.034
+touching_spheres          108       0   0.000      NaN      NaN         NaN    NaN
+
+torn links per transition, real vs matched noise vs before training
+                   real  noise  before
+data                                  
+cifar_plane_car   101.1    0.0     4.2
+linked_rings       15.6    0.0     4.8
+mnist_1v7         321.4    0.0     7.4
+nested_spirals     34.4    0.1     8.9
+ring_in_sphere     76.4    0.0    10.5
+touching_spheres   15.2    0.0     0.7
+
+=== torn links, other conditions: mean [low, high] of curvature - length, curvature AUC, curvature | equal length
+before training        +0.012 [-0.017, +0.039] n=15 | +0.926 [+0.877, +0.968] n=15 | +0.870 [+0.806, +0.925] n=15 |
+random labels          +0.026 [-0.009, +0.064] n=15 | +0.860 [+0.832, +0.884] n=15 | +0.780 [+0.746, +0.811] n=15 |
+shuffled layers        -0.005 [-0.028, +0.016] n=18 | +0.659 [+0.649, +0.670] n=18 | +0.581 [+0.559, +0.602] n=18 |
+two layers ahead       -0.025 [-0.056, +0.004] n=18 | +0.755 [+0.740, +0.770] n=18 | +0.644 [+0.613, +0.674] n=18 |
+k=10                   -0.040 [-0.073, -0.011] n=18 | +0.783 [+0.764, +0.801] n=18 | +0.695 [+0.665, +0.723] n=18 |
+k=50                   +0.034 [-0.001, +0.066] n=16 | +0.877 [+0.841, +0.912] n=16 | +0.802 [+0.769, +0.836] n=16 |
+without input layer    -0.013 [-0.046, +0.019] n=18 | +0.853 [+0.839, +0.867] n=18 | +0.761 [+0.728, +0.794] n=18 |
+depth 4 width 25       -0.041 [-0.080, -0.006] n=18 | +0.805 [+0.783, +0.827] n=18 | +0.693 [+0.652, +0.732] n=18 |
+depth 8 width 25       -0.018 [-0.062, +0.024] n=18 | +0.846 [+0.822, +0.869] n=18 | +0.746 [+0.694, +0.786] n=18 |
+depth 16 width 25      -0.009 [-0.041, +0.025] n=18 | +0.850 [+0.818, +0.877] n=18 | +0.762 [+0.729, +0.793] n=18 |
+depth 8 width 100      +0.011 [-0.055, +0.062] n=16 | +0.840 [+0.793, +0.879] n=16 | +0.773 [+0.705, +0.820] n=16 |
+
+=== TIMING (primary: first row)
+                                 positions  spikes  events  after spike  after none  difference  chance      p
+1st percentile, topology change      576.0    51.0    90.0        0.490       0.124       0.366   0.207  0.005
+single most negative link            576.0    62.0    90.0        0.274       0.142       0.132   0.082  0.182
+Forman 1st percentile                576.0    50.0    90.0        0.480       0.125       0.355   0.184  0.002
+1st percentile, tearing burst        576.0    51.0   226.0        0.608       0.371       0.236  -0.015  0.000
+before training                      576.0    32.0    35.0        0.062       0.061       0.002   0.012  0.735
+random labels                        126.0    22.0    27.0        0.500       0.154       0.346   0.079  0.006
+
+layers with rising pieces / lost loops, by dataset
+                  pieces up  loops lost
+data                                   
+cifar_plane_car           0           0
+linked_rings              2          19
+mnist_1v7                 1           0
+nested_spirals           13           5
+ring_in_sphere           12          12
+touching_spheres          0           0

@@ -2,7 +2,7 @@
 real training steps and on changes planted into trained features. Two smoothing strengths removed, scored against the whole length change."""
 import numpy as np, pandas as pd, torch, os, common as C
 from flow_test import *; from analyse import R, H
-torch.set_num_threads(2); _, y = C.load_train(os.path.expanduser("~/projects/Ricci-Flow_Feature-Geometry/data")); _, _, p = C.split_indices(y); yp = torch.tensor(y[p])
+torch.set_num_threads(2); _, y = C.load_train(os.path.join(os.path.dirname(os.path.abspath(__file__)), "../../data")); _, _, p = C.split_indices(y); yp = torch.tensor(y[p])
 def uniq(a, b, A):
     i, j = torch.where(torch.triu(A) > 0); a, b = a.double(), b.double(); D = A.double(); ll = lambda h: torch.log((h[i] - h[j]).norm(dim=1) + 1e-12)
     la = ll(a); dl = ll(b) - la; sm = [ll(a + e * (D @ a / D.sum(1, keepdim=True) - a)) - la for e in (.05, .3)]
