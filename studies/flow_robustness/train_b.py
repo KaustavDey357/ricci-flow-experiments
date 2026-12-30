@@ -6,7 +6,7 @@ import torch
 import torch.nn.functional as F
 from data import split
 from preact_resnet import PreActResNet18
-OUT = Path(__file__).resolve().parents[1] / "runs" / "flow_robustness"; CKPT = (0, 1, 2, 3, 5, 8, 12, 18, 24, 30)
+OUT = Path(__file__).resolve().parents[2] / "runs" / "flow_robustness"; CKPT = (0, 1, 2, 3, 5, 8, 12, 18, 24, 30)
 EPS = {"adv4": 4 / 255, "adv8": 8 / 255}
 amp = lambda: torch.autocast("cuda", dtype=torch.bfloat16)
 

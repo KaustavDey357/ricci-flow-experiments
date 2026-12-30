@@ -12,7 +12,7 @@ from data import probe, split
 from gram_flow import dist2, edge_curvature, gram, graph, matched, neighbour_overlap, smoothed, step
 from preact_resnet import PreActResNet18
 torch.set_num_threads(2)
-RUNS = Path(__file__).resolve().parents[1] / "runs" / "flow_robustness"; RES = Path(__file__).parent / "results"
+RUNS = Path(__file__).resolve().parents[2] / "runs" / "flow_robustness"; RES = Path(__file__).parent / "results"
 EPOCHS = (0, 1, 2, 3, 5, 8, 12, 18, 24, 30); GRID = (1, 2, 3, 4, 6, 8, 10, 12, 16)
 PUBLIC = ("Standard", "Carmon2019Unlabeled", "Wang2023Better_WRN-28-10", "Zhang2019Theoretically")
 
