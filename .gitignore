@@ -1,4 +1,12 @@
 data/
 results/
+runs/
 .venv/
 __pycache__/
+*.pyc
+*.pt
+*.pth
+*.npz
+*.pkl
+.env
+*.lock
