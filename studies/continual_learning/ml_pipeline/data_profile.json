@@ -1,0 +1,141 @@
+{
+  "schema_version": "1",
+  "created": "2026-12-15",
+  "shape": {
+    "n_rows": 200000,
+    "n_cols": 8,
+    "memory_mb": 41.24,
+    "sampled": false,
+    "sample_rows": null
+  },
+  "target": {
+    "name": "class_in_task",
+    "task": "binary",
+    "n_classes": 2,
+    "class_balance": {
+      "1": 0.5029,
+      "0": 0.4971
+    },
+    "minority_frac": 0.4971
+  },
+  "columns": {
+    "dataset": {
+      "kind": "categorical",
+      "missing_frac": 0.0,
+      "n_unique": 3,
+      "unique_frac": 0.0,
+      "n_levels": 3,
+      "top": {
+        "mnist": 0.35,
+        "fmnist": 0.35,
+        "cifar10": 0.3
+      }
+    },
+    "split": {
+      "kind": "categorical",
+      "missing_frac": 0.0,
+      "n_unique": 2,
+      "unique_frac": 0.0,
+      "n_levels": 2,
+      "top": {
+        "train": 0.85,
+        "heldout": 0.15
+      }
+    },
+    "task": {
+      "kind": "numeric",
+      "missing_frac": 0.0,
+      "n_unique": 5,
+      "unique_frac": 0.0,
+      "min": 1.0,
+      "median": 3.0,
+      "max": 5.0,
+      "skew": 0.0068,
+      "outlier_frac": 0.0
+    },
+    "class_in_task": {
+      "kind": "numeric",
+      "missing_frac": 0.0,
+      "n_unique": 2,
+      "unique_frac": 0.0,
+      "min": 0.0,
+      "median": 1.0,
+      "max": 1.0,
+      "skew": -0.0116,
+      "outlier_frac": 0.0
+    },
+    "image_class": {
+      "kind": "categorical",
+      "missing_frac": 0.0,
+      "n_unique": 30,
+      "unique_frac": 0.0001,
+      "n_levels": 30,
+      "top": {
+        "mnist_1": 0.0394,
+        "mnist_7": 0.0365,
+        "mnist_3": 0.0357,
+        "fmnist_0": 0.035,
+        "fmnist_9": 0.035
+      }
+    },
+    "pixel_mean": {
+      "kind": "numeric",
+      "missing_frac": 0.0,
+      "n_unique": 119222,
+      "unique_frac": 0.5961,
+      "min": 4.9439,
+      "median": 61.9751,
+      "max": 252.2969,
+      "skew": 0.6318,
+      "outlier_frac": 0.001
+    },
+    "pixel_std": {
+      "kind": "numeric",
+      "missing_frac": 0.0,
+      "n_unique": 199985,
+      "unique_frac": 0.9999,
+      "min": 9.6256,
+      "median": 72.1378,
+      "max": 121.2862,
+      "skew": -0.0879,
+      "outlier_frac": 0.0001
+    },
+    "frac_zero": {
+      "kind": "numeric",
+      "missing_frac": 0.0,
+      "n_unique": 1192,
+      "unique_frac": 0.006,
+      "min": 0.0,
+      "median": 0.5306,
+      "max": 0.9566,
+      "skew": -0.2999,
+      "outlier_frac": 0.0
+    }
+  },
+  "duplicates": {
+    "exact_row_frac": 0.0
+  },
+  "constant_columns": [],
+  "high_cardinality_categoricals": [],
+  "datetime_columns": [],
+  "time_col": null,
+  "group_col": null,
+  "entity_candidates": [],
+  "leakage_suspects": [
+    {
+      "column": "image_class",
+      "reason": "predicts target with 100% purity"
+    }
+  ],
+  "traits": {
+    "n_rows": 200000,
+    "n_features": 7,
+    "task": "binary",
+    "minority_frac": 0.4971,
+    "has_datetime": false,
+    "has_groups": false,
+    "small_data": false,
+    "imbalanced": false,
+    "high_card_categoricals": []
+  }
+}
