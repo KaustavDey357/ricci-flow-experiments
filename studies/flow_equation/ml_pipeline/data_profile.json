@@ -1,0 +1,101 @@
+{
+  "schema_version": "1",
+  "created": "2026-12-16",
+  "shape": {
+    "n_rows": 8000,
+    "n_cols": 5,
+    "memory_mb": 0.68,
+    "sampled": false,
+    "sample_rows": null
+  },
+  "target": {
+    "name": "label",
+    "task": "binary",
+    "n_classes": 2,
+    "class_balance": {
+      "0": 0.5206,
+      "1": 0.4794
+    },
+    "minority_frac": 0.4794
+  },
+  "columns": {
+    "surface": {
+      "kind": "categorical",
+      "missing_frac": 0.0,
+      "n_unique": 4,
+      "unique_frac": 0.0005,
+      "n_levels": 4,
+      "top": {
+        "sphere": 0.25,
+        "torus": 0.25,
+        "linked_tori": 0.25,
+        "swiss_roll": 0.25
+      }
+    },
+    "label": {
+      "kind": "numeric",
+      "missing_frac": 0.0,
+      "n_unique": 2,
+      "unique_frac": 0.0003,
+      "min": 0.0,
+      "median": 0.0,
+      "max": 1.0,
+      "skew": 0.0826,
+      "outlier_frac": 0.0
+    },
+    "x": {
+      "kind": "numeric",
+      "missing_frac": 0.0,
+      "n_unique": 8000,
+      "unique_frac": 1.0,
+      "min": -1.3982,
+      "median": 0.2358,
+      "max": 2.3993,
+      "skew": 0.1307,
+      "outlier_frac": 0.0
+    },
+    "y": {
+      "kind": "numeric",
+      "missing_frac": 0.0,
+      "n_unique": 8000,
+      "unique_frac": 1.0,
+      "min": -1.3998,
+      "median": 0.0186,
+      "max": 1.3986,
+      "skew": -0.0241,
+      "outlier_frac": 0.0
+    },
+    "z": {
+      "kind": "numeric",
+      "missing_frac": 0.0,
+      "n_unique": 8000,
+      "unique_frac": 1.0,
+      "min": -1.3982,
+      "median": -0.0036,
+      "max": 1.7666,
+      "skew": 0.1361,
+      "outlier_frac": 0.0169
+    }
+  },
+  "duplicates": {
+    "exact_row_frac": 0.0
+  },
+  "constant_columns": [],
+  "high_cardinality_categoricals": [],
+  "datetime_columns": [],
+  "time_col": null,
+  "group_col": null,
+  "entity_candidates": [],
+  "leakage_suspects": [],
+  "traits": {
+    "n_rows": 8000,
+    "n_features": 4,
+    "task": "binary",
+    "minority_frac": 0.4794,
+    "has_datetime": false,
+    "has_groups": false,
+    "small_data": false,
+    "imbalanced": false,
+    "high_card_categoricals": []
+  }
+}
