@@ -8,5 +8,7 @@ __pycache__/
 *.pth
 *.npz
 *.pkl
+*.log
 .env
 *.lock
+!recorded_results/**

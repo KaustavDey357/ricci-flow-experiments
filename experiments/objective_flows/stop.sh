@@ -1,0 +1,4 @@
+#!/bin/bash
+# Stops Idea 1 completely and nothing else. Start again with start.ps1; interrupted runs continue from their last checkpoint.
+R=~/objective_flows_runs; touch $R/STOP; p=$(cat $R/driver.pid 2>/dev/null)
+if [ -n "$p" ] && grep -qa "objective_flows/run_all.sh" /proc/$p/cmdline 2>/dev/null; then kill -TERM -- -$p; sleep 3; kill -KILL -- -$p 2>/dev/null; echo "Idea 1 stopped"; else echo "Idea 1 was not running"; fi
